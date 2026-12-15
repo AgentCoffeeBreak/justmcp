@@ -1,7 +1,7 @@
 {
   "name": "oxylabs-oxylabs-mcp",
   "repo": "https://github.com/oxylabs/oxylabs-mcp",
-  "summary_en": "Fetch and process content from specified URLs using the Oxylabs Web Scraper API.",
+  "summary_en": "Scrape a URL, a Google or Amazon result, or an AI Studio extraction through Oxylabs.",
   "categories": [
     "search-scraping"
   ],
@@ -16,5 +16,73 @@
   "registry_name": "ai.smithery/oxylabs-oxylabs-mcp",
   "thin": true,
   "status": "active",
-  "added": "2025-09-18"
+  "added": "2025-09-18",
+  "description_en": "The Oxylabs README documents a hosted endpoint and a local uvx server. This listing keeps the hosted install URL. Hosted calls pass credentials in request headers. Local runs use OXYLABS_API_TOKEN or a username and password for the classic scraper tools, and OXYLABS_AI_STUDIO_API_KEY for the AI Studio tools. The README says the classic Web Scraper API tools are for existing customers and points new integrations at a separate Web API server. This directory has not called the server.",
+  "tools": [
+    {
+      "name": "universal_scraper",
+      "description": "Scrape one URL. JavaScript rendering and country targeting are optional."
+    },
+    {
+      "name": "google_search_scraper",
+      "description": "Read a Google Search results page, with optional structured parsing."
+    },
+    {
+      "name": "amazon_search_scraper",
+      "description": "Read an Amazon search results page, with optional structured parsing."
+    },
+    {
+      "name": "amazon_product_scraper",
+      "description": "Read one Amazon product page."
+    },
+    {
+      "name": "ai_scraper",
+      "description": "Extract one URL with AI Studio into JSON, CSV, or Markdown."
+    },
+    {
+      "name": "ai_crawler",
+      "description": "Crawl from a start URL using a prompt and collect data across pages."
+    },
+    {
+      "name": "ai_browser_agent",
+      "description": "Drive a browser from a prompt and return the result."
+    },
+    {
+      "name": "ai_search",
+      "description": "Search the web. Markdown for each result is optional."
+    },
+    {
+      "name": "ai_map",
+      "description": "List URLs on a site, filtered by keywords or a prompt."
+    },
+    {
+      "name": "generate_schema",
+      "description": "Build a JSON schema for the AI Studio extraction tools."
+    }
+  ],
+  "example_prompts": [
+    "Scrape this documentation URL to Markdown with the universal scraper.",
+    "Map the URLs on this site that mention pricing, then extract the pricing page."
+  ],
+  "faq": [
+    {
+      "q": "Which credentials does the README name?",
+      "a": "Classic scraper tools need an API token or a username and password. AI Studio tools need OXYLABS_AI_STUDIO_API_KEY. Hosted mode sends those as headers, not as a local env block."
+    },
+    {
+      "q": "Do I have to install anything?",
+      "a": "No for the hosted URL in the install block. Local use needs uv and the environment variables the README lists."
+    },
+    {
+      "q": "Has JustMCP run this server?",
+      "a": "No. Tool names come from the repository README."
+    }
+  ],
+  "limits_en": [
+    "The README says the four classic Web Scraper API tools are for existing customers.",
+    "Calling a tool without the credential it needs returns an error that names what to set.",
+    "Do not put placeholder credentials in the client. The README says those make calls fail."
+  ],
+  "docs_url": "https://github.com/oxylabs/oxylabs-mcp",
+  "license": "MIT"
 }

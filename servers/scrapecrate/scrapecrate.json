@@ -1,0 +1,26 @@
+{
+  "name": "ScrapeCrate",
+  "repo": "https://github.com/scrapecrate/mcp-server",
+  "summary_en": "Read YouTube transcripts, metadata, and comments through ScrapeCrate.",
+  "description_en": "Read YouTube transcripts, metadata, and comments through ScrapeCrate. Local clients start it with uvx and the package scrapecrate-mcp. This directory has not run the server.",
+  "categories": [
+    "social-content"
+  ],
+  "tasks": [
+    "social content research"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "scrapecrate-mcp",
+    "command": "uvx",
+    "args": [
+      "scrapecrate-mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/scrapecrate/mcp-server",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.scrapecrate/scrapecrate"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Safari MCP",
+  "repo": "https://github.com/achiya-automation/safari-mcp",
+  "summary_en": "Control the logged-in Safari browser on macOS, without launching a separate Chrome instance.",
+  "description_en": "Control the logged-in Safari browser on macOS, without launching a separate Chrome instance. Local clients start it with npx and the package safari-mcp. This directory has not run the server.",
+  "categories": [
+    "browser-automation"
+  ],
+  "tasks": [
+    "browser automation"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "safari-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "safari-mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/achiya-automation/safari-mcp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "io.github.achiya-automation/safari-mcp"
+}

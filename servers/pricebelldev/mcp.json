@@ -1,0 +1,27 @@
+{
+  "name": "PriceBell",
+  "repo": "https://github.com/pricebelldev/pricebell-mcp",
+  "summary_en": "Track Google Shopping prices through the PriceBell API.",
+  "description_en": "Track Google Shopping prices through the PriceBell API. Local clients start it with npx and the package @pricebell/mcp. This directory has not run the server.",
+  "categories": [
+    "ecommerce-sourcing"
+  ],
+  "tasks": [
+    "product research"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@pricebell/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@pricebell/mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/pricebelldev/pricebell-mcp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "dev.pricebell/mcp"
+}

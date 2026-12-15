@@ -3,7 +3,7 @@
   "repo": "https://github.com/modelcontextprotocol/servers",
   "subfolder": "src/memory",
   "summary_en": "Store and search a local knowledge graph of entities and relations.",
-  "description_en": "The reference memory server keeps a local knowledge graph. The README names create_entities, create_relations, add_observations, search_nodes, and read_graph. The file path can be set with MEMORY_FILE_PATH. The npm package is @modelcontextprotocol/server-memory.",
+  "description_en": "The reference memory server in modelcontextprotocol/servers keeps a local knowledge graph in a JSONL file. Nine tools create, search, read, open, and delete entities, observations, and relations. The npm package is @modelcontextprotocol/server-memory. Claude Desktop and Cursor take the npx command in mcpServers. The README also shows the same command for VS Code. Set MEMORY_FILE_PATH to an absolute path you own. The default file sits in the server directory, which under npx is inside a cache npm can clear.",
   "categories": [
     "developer-tools"
   ],
@@ -23,40 +23,94 @@
         "name": "MEMORY_FILE_PATH",
         "secret": false,
         "required": false,
-        "description": "Optional path of the JSONL graph file. The README default is memory.jsonl in the server directory."
+        "description": "Absolute path of the JSONL graph file. A leading ~ expands to the home directory. Unset, the file is memory.jsonl in the server directory."
+      },
+      {
+        "name": "MEMORY_MAX_ENTITIES",
+        "secret": false,
+        "required": false,
+        "description": "Most entities the graph may hold. Unset means no limit. A call that would pass the cap is refused and nothing is saved."
+      },
+      {
+        "name": "MEMORY_MAX_RELATIONS",
+        "secret": false,
+        "required": false,
+        "description": "Most relations the graph may hold. Unset means no limit."
+      },
+      {
+        "name": "MEMORY_MAX_FILE_BYTES",
+        "secret": false,
+        "required": false,
+        "description": "Most bytes the memory file may hold, including unreadable lines. Unset means no limit."
       }
     ]
   },
   "tools": [
     {
       "name": "create_entities",
-      "description": "Create entities in the local knowledge graph."
+      "description": "Create entities. Each item has name, entityType, and observations. Existing names are skipped."
     },
     {
       "name": "create_relations",
-      "description": "Create relations between existing entities."
+      "description": "Create relations. Each item has from, to, and relationType. Fails if either entity is missing."
     },
     {
       "name": "add_observations",
-      "description": "Add notes to an entity that already exists."
+      "description": "Add observation strings to an existing entity, named by entityName."
     },
     {
-      "name": "search_nodes",
-      "description": "Search entity names, types, and observation text."
+      "name": "delete_entities",
+      "description": "Remove entities by entityNames, and every relation that points to or from them."
+    },
+    {
+      "name": "delete_observations",
+      "description": "Remove listed observation strings from an entity. Missing observations are reported, not errors."
+    },
+    {
+      "name": "delete_relations",
+      "description": "Remove relations whose from, to, and relationType all match. The entities stay."
     },
     {
       "name": "read_graph",
-      "description": "Read the stored graph, with optional type and observation limits."
+      "description": "Read the graph. Optional entityTypes and observationLimit. 0 returns names, types, and counts."
+    },
+    {
+      "name": "search_nodes",
+      "description": "Search names, types, and observations. query is at most 2048 characters. Optional limit and observationLimit."
+    },
+    {
+      "name": "open_nodes",
+      "description": "Read entities by names, plus relations between those entities. Unknown names are skipped."
     }
   ],
+  "example_prompts": [
+    "Remember that the billing service depends on the invoices database.",
+    "Search the memory graph for anything about the invoices database.",
+    "Add a note to the billing service that it deploys from the main branch."
+  ],
   "limits_en": [
-    "The graph is a local file. This directory has not run the server.",
-    "MEMORY_MAX_ENTITIES, MEMORY_MAX_RELATIONS, and MEMORY_MAX_FILE_BYTES are optional caps."
+    "The graph is one local JSONL file. This directory has not run the server.",
+    "Create the parent directory yourself. The server creates the file, not the folders above it.",
+    "Two clients that share one MEMORY_FILE_PATH are two processes. Writes take a lock file beside the memory file.",
+    "MEMORY_MAX_ENTITIES, MEMORY_MAX_RELATIONS, and MEMORY_MAX_FILE_BYTES are optional. A write that would pass a cap is refused as a whole."
+  ],
+  "faq": [
+    {
+      "q": "Where does the graph live?",
+      "a": "In the JSONL file named by MEMORY_FILE_PATH. The README default is memory.jsonl in the server directory. Under npx that directory is inside a cache, so set an absolute path you own, such as a file under your home directory."
+    },
+    {
+      "q": "How do Claude Desktop, Cursor, and VS Code start it?",
+      "a": "The README uses command npx and args -y @modelcontextprotocol/server-memory, with MEMORY_FILE_PATH in env. The config tabs on this page are that command for Claude Desktop, Cursor, Claude Code, and Codex."
+    },
+    {
+      "q": "What if a name already exists?",
+      "a": "create_entities skips names that already exist and lists them in skipped. Use add_observations to extend an existing entity."
+    }
   ],
   "license": "MIT",
   "registry_name": "io.github.modelcontextprotocol/server-memory",
   "docs_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
-  "thin": true,
   "status": "active",
   "added": "2026-12-15"
 }

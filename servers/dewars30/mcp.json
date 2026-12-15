@@ -1,0 +1,27 @@
+{
+  "name": "ShownForm",
+  "repo": "https://github.com/Dewars30/shownform-mcp",
+  "summary_en": "Create a ShownForm and submit it with a signed receipt the client can check offline.",
+  "description_en": "Create a ShownForm and submit it with a signed receipt the client can check offline. Local clients start it with npx and the package @shownform/mcp. This directory has not run the server.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@shownform/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@shownform/mcp"
+    ]
+  },
+  "license": "Apache-2.0",
+  "docs_url": "https://github.com/Dewars30/shownform-mcp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.shownform/mcp"
+}

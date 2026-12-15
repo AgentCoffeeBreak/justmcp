@@ -1,0 +1,21 @@
+{
+  "name": "HProxy",
+  "repo": "https://github.com/hproxy-com/free-proxy-list",
+  "summary_en": "Look up HTTP and SOCKS proxies from the HProxy list, with country and latency.",
+  "description_en": "Look up HTTP and SOCKS proxies from the HProxy list, with country and latency. The client connects to the HTTPS endpoint in the install block. This directory has not run the server.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.hproxy.com/mcp"
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/hproxy-com/free-proxy-list",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15"
+}

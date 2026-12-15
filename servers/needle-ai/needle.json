@@ -1,7 +1,7 @@
 {
   "name": "Needle",
   "repo": "https://github.com/needle-ai/needle-mcp",
-  "summary_en": "Find perfect leads and run outreach campaigns on Linkedin, email, Instagram and more.",
+  "summary_en": "Build Needle lead lists and draft LinkedIn, Instagram, or email outreach for a person to approve.",
   "categories": [
     "social-content"
   ],
@@ -15,5 +15,75 @@
   "registry_name": "app.needle/needle",
   "thin": true,
   "status": "active",
-  "added": "2026-11-06"
+  "added": "2026-11-06",
+  "description_en": "Needle hosts this server at the URL in the install block. The README says each app signs in with OAuth in the browser, and that an API key in the Authorization header also works. The public tools list names lead, campaign, LinkedIn, Instagram, places, file, suppression, and webhook operations. Sending a message is a tool the user must approve in the client. This directory has not called the server.",
+  "tools": [
+    {
+      "name": "needleSearchLeads",
+      "description": "Find leads already in the workspace by name, email, company, title, or handle."
+    },
+    {
+      "name": "needleCreateLeads",
+      "description": "Add leads in bulk. The README says lists can come from LinkedIn or Places."
+    },
+    {
+      "name": "needleListCampaigns",
+      "description": "List outreach campaigns in the workspace."
+    },
+    {
+      "name": "needleEnrollCampaignLeads",
+      "description": "Add existing leads to a campaign."
+    },
+    {
+      "name": "needleSearchLinkedinPeople",
+      "description": "Search LinkedIn people from a connected account."
+    },
+    {
+      "name": "needleGetLinkedinProfile",
+      "description": "Read one LinkedIn profile."
+    },
+    {
+      "name": "needleSendLinkedinMessage",
+      "description": "Send a LinkedIn message from a connected account. A person should approve the send."
+    },
+    {
+      "name": "needleGetInstagramProfile",
+      "description": "Read one Instagram profile."
+    },
+    {
+      "name": "needleSearchPlaces",
+      "description": "Find companies and locations to source a list."
+    },
+    {
+      "name": "needleCheckSuppressions",
+      "description": "Check people and companies against the do-not-contact list."
+    },
+    {
+      "name": "needleSearchDocs",
+      "description": "Search Needle's own docs from the server."
+    }
+  ],
+  "example_prompts": [
+    "Search my Needle leads at the company I name and draft a first message for the best fits. Do not send it.",
+    "Find places that match this ideal customer and add the new ones as leads, skipping anyone already in the workspace."
+  ],
+  "faq": [
+    {
+      "q": "How does sign-in work?",
+      "a": "The README says the apps use OAuth in the browser. An API key in the Authorization header is the other option it documents."
+    },
+    {
+      "q": "Where is the full tool list?",
+      "a": "The README says the tools endpoint on the hosted server lists every tool without sign-in. This page names a subset."
+    },
+    {
+      "q": "Has JustMCP run this server?",
+      "a": "No. Tool names come from Needle's public tools list and the repository README."
+    }
+  ],
+  "limits_en": [
+    "Message and invitation tools send from a connected LinkedIn or Instagram account. Approve those calls in the client.",
+    "This page lists a subset of the tools Needle publishes."
+  ],
+  "docs_url": "https://github.com/needle-ai/needle-mcp"
 }

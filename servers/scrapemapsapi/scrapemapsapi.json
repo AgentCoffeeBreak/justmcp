@@ -1,0 +1,26 @@
+{
+  "name": "ScrapeMapsAPI",
+  "repo": "https://github.com/scrapemapsapi/mcp-server",
+  "summary_en": "Search Google Maps places and read their reviews through ScrapeMapsAPI.",
+  "description_en": "Search Google Maps places and read their reviews through ScrapeMapsAPI. Local clients start it with uvx and the package scrapemapsapi-mcp. This directory has not run the server.",
+  "categories": [
+    "travel-maps-property"
+  ],
+  "tasks": [
+    "travel search"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "scrapemapsapi-mcp",
+    "command": "uvx",
+    "args": [
+      "scrapemapsapi-mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/scrapemapsapi/mcp-server",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.scrapemapsapi/scrapemapsapi"
+}

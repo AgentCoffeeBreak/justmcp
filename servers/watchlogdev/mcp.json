@@ -1,0 +1,27 @@
+{
+  "name": "Watchlog",
+  "repo": "https://github.com/watchlogdev/watchlog-mcp",
+  "summary_en": "Track wristwatch prices through the Watchlog API.",
+  "description_en": "Track wristwatch prices through the Watchlog API. Local clients start it with npx and the package @watchlogdev/mcp. This directory has not run the server.",
+  "categories": [
+    "ecommerce-sourcing"
+  ],
+  "tasks": [
+    "product research"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@watchlogdev/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@watchlogdev/mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/watchlogdev/watchlog-mcp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "dev.watchlog/mcp"
+}

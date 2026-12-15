@@ -1,0 +1,27 @@
+{
+  "name": "OhSpotted",
+  "repo": "https://github.com/ohspotted/ohspotted-mcp",
+  "summary_en": "Track LinkedIn profile changes through the OhSpotted API.",
+  "description_en": "Track LinkedIn profile changes through the OhSpotted API. Local clients start it with npx and the package @ohspotted/mcp. This directory has not run the server.",
+  "categories": [
+    "social-content"
+  ],
+  "tasks": [
+    "social content research"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@ohspotted/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@ohspotted/mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/ohspotted/ohspotted-mcp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.ohspotted/mcp"
+}

@@ -8,7 +8,13 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*", "/mcp", "/mcp/", "/sitemap-pages.xml"],
+    "run_worker_first": [
+      "/api/*",
+      "/mcp",
+      "/mcp/",
+      "/sitemap-pages.xml",
+      "/servers/midplaneai/*"
+    ],
     "html_handling": "force-trailing-slash",
     "not_found_handling": "404-page"
   },

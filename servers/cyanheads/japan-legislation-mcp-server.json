@@ -1,0 +1,16 @@
+{
+  "name": "Japan legislation",
+  "repo": "https://github.com/cyanheads/japan-legislation-mcp-server",
+  "summary_en": "Search Japanese national laws and read a provision as of a date.",
+  "categories": ["research-knowledge"],
+  "tasks": ["search laws"],
+  "transport": "stdio",
+  "install": {
+    "npm": "@cyanheads/japan-legislation-mcp-server",
+    "command": "npx",
+    "args": ["-y", "@cyanheads/japan-legislation-mcp-server"]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15"
+}

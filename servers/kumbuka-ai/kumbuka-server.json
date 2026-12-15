@@ -2,6 +2,7 @@
   "name": "Kumbuka",
   "repo": "https://github.com/kumbuka-ai/kumbuka",
   "summary_en": "Look up governed, auditable knowledge your team curates for its AI assistants, self-hostable.",
+  "description_en": "The listing points at a hosted MCP endpoint. That endpoint did not answer the directory HTTPS check, and the README does not document a different public URL, so this listing is deprecated until the host responds.",
   "categories": [
     "other"
   ],
@@ -13,7 +14,7 @@
     "url": "https://mcp.kumbuka.ai/mcp"
   },
   "thin": true,
-  "status": "active",
+  "status": "deprecated",
   "added": "2026-12-15",
   "registry_name": "ai.kumbuka/kumbuka-server"
 }

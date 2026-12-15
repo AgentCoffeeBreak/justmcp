@@ -1,0 +1,27 @@
+{
+  "name": "Kineticist",
+  "repo": "https://github.com/colinize/kineticist-mcp",
+  "summary_en": "Read pinball news, games, designers, and places to play from Kineticist.",
+  "description_en": "Read pinball news, games, designers, and places to play from Kineticist. Local clients start it with npx and the package @kineticist/mcp-server. This directory has not run the server.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@kineticist/mcp-server",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@kineticist/mcp-server"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/colinize/kineticist-mcp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.kineticist/mcp-server"
+}

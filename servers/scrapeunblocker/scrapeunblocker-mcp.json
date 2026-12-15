@@ -1,0 +1,28 @@
+{
+  "name": "ScrapeUnblocker",
+  "repo": "https://github.com/ScrapeUnblocker/scrapeunblocker-mcp",
+  "summary_en": "Fetch a public page as Markdown or structured JSON through ScrapeUnblocker.",
+  "description_en": "Fetch a public page as Markdown or structured JSON through ScrapeUnblocker. Local clients start it with npx and the package scrapeunblocker-mcp. This directory has not run the server.",
+  "categories": [
+    "search-scraping"
+  ],
+  "tasks": [
+    "web search",
+    "page extraction"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "scrapeunblocker-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "scrapeunblocker-mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/ScrapeUnblocker/scrapeunblocker-mcp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.scrapeunblocker/scrapeunblocker-mcp"
+}

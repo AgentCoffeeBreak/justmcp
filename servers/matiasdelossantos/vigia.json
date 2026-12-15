@@ -2,6 +2,7 @@
   "name": "Vigía",
   "repo": "https://github.com/MatiasDelosSantos/vigia",
   "summary_en": "Read what breaks between versions, vulnerabilities, compatible versions, EOL dates: npm, PyPI, Rust, PHP.",
+  "description_en": "The README documents a hosted MCP endpoint. That endpoint did not answer the directory HTTPS check, so this listing is deprecated until the host responds.",
   "categories": [
     "developer-tools"
   ],
@@ -14,6 +15,6 @@
   },
   "registry_name": "cloud.coredls.vigia/vigia",
   "thin": true,
-  "status": "active",
+  "status": "deprecated",
   "added": "2026-10-10"
 }

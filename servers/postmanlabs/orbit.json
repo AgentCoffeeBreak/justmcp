@@ -1,9 +1,9 @@
 {
   "name": "Orbit",
   "repo": "https://github.com/postmanlabs/orbit-mcp-server",
-  "summary_en": "Turn any task into the right API calls: discover, evaluate, and integrate public APIs.",
+  "summary_en": "Find a public API for a task, then get a short brief for how to call it.",
   "categories": [
-    "other"
+    "developer-tools"
   ],
   "tasks": [
     "developer tools"
@@ -15,5 +15,39 @@
   "thin": true,
   "status": "active",
   "added": "2026-12-15",
-  "registry_name": "ai.buildwithorbit/orbit"
+  "registry_name": "ai.buildwithorbit/orbit",
+  "description_en": "Orbit is Postman's hosted MCP server for finding public API endpoints and MCP servers. The README says the hosted URL needs no API key. Claude Code can add it with claude mcp add --transport http. Codex can add it with codex mcp add. Cursor and VS Code put the URL in their MCP config. A local stdio build is documented with pnpm for people who run it from source. This directory has not called the server.",
+  "tools": [
+    {
+      "name": "search",
+      "description": "Find public API endpoints and MCP servers for a query. Results can include an evaluateGuide. The README says to paginate with the returned cursor, up to 40 results."
+    },
+    {
+      "name": "integrate",
+      "description": "Turn a task plus up to 10 search hits into a brief that covers auth, base URLs, and request steps."
+    }
+  ],
+  "example_prompts": [
+    "Search for a public API that creates a PayPal invoice and summarize the evaluate notes.",
+    "From those search hits, write the request steps to send an SMS with Twilio."
+  ],
+  "faq": [
+    {
+      "q": "Does the hosted server need a key?",
+      "a": "The README says no. It does not ask for, store, or forward credentials."
+    },
+    {
+      "q": "How should a query be written?",
+      "a": "The README says to name the product and the action, such as Twilio send SMS, and to split unrelated tasks into separate searches."
+    },
+    {
+      "q": "Has JustMCP run this server?",
+      "a": "No. Tool names and the client commands come from the repository README."
+    }
+  ],
+  "limits_en": [
+    "search paginates up to 40 results. integrate accepts up to 10 resources from search.",
+    "The hosted transport is streamable HTTP. The README says GET and DELETE on the local HTTP path return 405."
+  ],
+  "docs_url": "https://github.com/postmanlabs/orbit-mcp-server"
 }

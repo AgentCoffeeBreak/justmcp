@@ -2,6 +2,7 @@
   "name": "Marketing Intelligence & Optimization",
   "repo": "https://github.com/Saify-Technologies/saifs-ai-mcps-docs",
   "summary_en": "Read analyze Product performance on Platforms like youtube, instagram etc. To optimize Marketing.",
+  "description_en": "The listing points at a hosted MCP endpoint. That endpoint did not answer the directory HTTPS check, and the README does not document a different public URL, so this listing is deprecated until the host responds.",
   "categories": [
     "social-content"
   ],
@@ -14,7 +15,7 @@
   },
   "registry_name": "ai.saifs/marketing-intelligence",
   "thin": true,
-  "status": "active",
+  "status": "deprecated",
   "added": "2026-10-21",
   "subfolder": "servers/marketing-intelligence"
 }

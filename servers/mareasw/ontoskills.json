@@ -1,0 +1,26 @@
+{
+  "name": "OntoSkills",
+  "repo": "https://github.com/mareasw/ontoskills",
+  "summary_en": "Compile a SKILL.md file into an OWL ontology and check it with SHACL.",
+  "description_en": "Compile a SKILL.md file into an OWL ontology and check it with SHACL. Local clients start it with npx and the package ontoskills. This directory has not run the server.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "ontoskills",
+    "command": "npx",
+    "args": [
+      "-y",
+      "ontoskills"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/mareasw/ontoskills",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15"
+}

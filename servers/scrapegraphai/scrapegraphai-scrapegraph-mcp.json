@@ -1,7 +1,7 @@
 {
   "name": "scrapegraphai-scrapegraph-mcp",
   "repo": "https://github.com/ScrapeGraphAI/scrapegraph-mcp",
-  "summary_en": "Read enable language models to perform advanced AI-powered web scraping with enterprise-grade reliabili….",
+  "summary_en": "Scrape, extract, search, and crawl pages through the ScrapeGraph API.",
   "categories": [
     "search-scraping"
   ],
@@ -11,10 +11,85 @@
   ],
   "transport": "streamable-http",
   "install": {
-    "url": "https://server.smithery.ai/@ScrapeGraphAI/scrapegraph-mcp/mcp"
+    "url": "https://server.smithery.ai/@ScrapeGraphAI/scrapegraph-mcp/mcp",
+    "env": [
+      {
+        "name": "SGAI_API_KEY",
+        "secret": true,
+        "required": true,
+        "description": "ScrapeGraph API key. The README also accepts it as scrapegraphApiKey or the X-API-Key header."
+      },
+      {
+        "name": "SGAI_TIMEOUT",
+        "secret": false,
+        "required": false,
+        "default": "120",
+        "description": "Request timeout in seconds. The README says the default is 120."
+      }
+    ]
   },
   "registry_name": "ai.smithery/ScrapeGraphAI-scrapegraph-mcp",
   "thin": true,
   "status": "active",
-  "added": "2025-10-25"
+  "added": "2025-10-25",
+  "description_en": "ScrapeGraph's MCP server calls its scraping API. The README names SGAI_API_KEY as the API key, also accepted as the scrapegraphApiKey config field or an X-API-Key header. SGAI_API_URL overrides the API base URL and SGAI_TIMEOUT sets the request timeout in seconds. The listing install URL is the one that still answers HTTPS. This directory has not called the server.",
+  "tools": [
+    {
+      "name": "scrape",
+      "description": "Fetch a page. Output formats in the README include markdown, html, screenshot, links, and images."
+    },
+    {
+      "name": "extract",
+      "description": "Extract structured fields from a page URL and a prompt. An output schema is optional."
+    },
+    {
+      "name": "search",
+      "description": "Run a search. The README allows 1 to 20 results, plus country and time filters."
+    },
+    {
+      "name": "crawl_start",
+      "description": "Start a crawl. Extraction modes include markdown, html, links, and images."
+    },
+    {
+      "name": "crawl_get_status",
+      "description": "Poll a crawl until the README's completed status is returned."
+    },
+    {
+      "name": "schema",
+      "description": "Generate or extend a JSON schema from a prompt."
+    },
+    {
+      "name": "credits",
+      "description": "Read the remaining API credits."
+    },
+    {
+      "name": "history",
+      "description": "List past calls, with a service filter and pagination."
+    }
+  ],
+  "example_prompts": [
+    "Extract the product names and prices from this store URL.",
+    "Search for recent pages about this library and scrape the official docs to Markdown."
+  ],
+  "faq": [
+    {
+      "q": "What secret does the README name?",
+      "a": "SGAI_API_KEY. The same value can be passed as scrapegraphApiKey or in an X-API-Key header."
+    },
+    {
+      "q": "Which endpoint does this listing use?",
+      "a": "The install URL that still answers HTTPS. The README also describes a replacement host that did not answer when this page was checked."
+    },
+    {
+      "q": "Has JustMCP run this server?",
+      "a": "No. Tool names and the key name come from the repository README."
+    }
+  ],
+  "limits_en": [
+    "search accepts 1 to 20 results.",
+    "The README says markdownify was removed. Use scrape with a markdown output format instead.",
+    "SGAI_TIMEOUT defaults to 120 seconds."
+  ],
+  "docs_url": "https://github.com/ScrapeGraphAI/scrapegraph-mcp",
+  "license": "MIT"
 }

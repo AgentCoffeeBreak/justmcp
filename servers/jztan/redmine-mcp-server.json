@@ -1,0 +1,37 @@
+{
+  "name": "Redmine",
+  "repo": "https://github.com/jztan/redmine-mcp-server",
+  "summary_en": "Read and update issues, projects, and time entries on a Redmine server.",
+  "categories": ["productivity"],
+  "tasks": ["track issues"],
+  "transport": "stdio",
+  "install": {
+    "pypi": "redmine-mcp-server",
+    "command": "uvx",
+    "args": ["redmine-mcp-server"],
+    "env": [
+      {
+        "name": "REDMINE_URL",
+        "secret": false,
+        "required": true,
+        "description": "Base URL of the Redmine instance."
+      },
+      {
+        "name": "REDMINE_API_KEY",
+        "secret": true,
+        "required": true,
+        "description": "Redmine API key for the default legacy auth mode."
+      },
+      {
+        "name": "REDMINE_MCP_TRANSPORT",
+        "secret": false,
+        "required": false,
+        "default": "stdio",
+        "description": "Set stdio so the client starts the process. The README default is http."
+      }
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15"
+}

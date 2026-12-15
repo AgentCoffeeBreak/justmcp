@@ -1,0 +1,27 @@
+{
+  "name": "Onyxcine PDF",
+  "repo": "https://github.com/THANGHYPER/onyxcine-pdf-mcp",
+  "summary_en": "Render a PDF or a social card from a JSON template, Markdown, or HTML.",
+  "description_en": "Render a PDF or a social card from a JSON template, Markdown, or HTML. Local clients start it with npx and the package onyxcine-pdf-mcp. This directory has not run the server.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "onyxcine-pdf-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "onyxcine-pdf-mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/THANGHYPER/onyxcine-pdf-mcp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "io.github.THANGHYPER/onyxcine-pdf-mcp"
+}

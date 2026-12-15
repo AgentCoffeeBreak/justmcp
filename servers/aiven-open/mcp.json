@@ -1,0 +1,27 @@
+{
+  "name": "Aiven",
+  "repo": "https://github.com/Aiven-Open/mcp-aiven",
+  "summary_en": "Query Aiven services from the Aiven MCP server.",
+  "description_en": "Query Aiven services from the Aiven MCP server. Local clients start it with npx and the package mcp-aiven. This directory has not run the server.",
+  "categories": [
+    "databases-analytics"
+  ],
+  "tasks": [
+    "database query"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "mcp-aiven",
+    "command": "npx",
+    "args": [
+      "-y",
+      "mcp-aiven"
+    ]
+  },
+  "license": "Apache-2.0",
+  "docs_url": "https://github.com/Aiven-Open/mcp-aiven",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "io.aiven/mcp"
+}

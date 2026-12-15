@@ -1,0 +1,24 @@
+{
+  "name": "Smithsonian Open Access",
+  "repo": "https://github.com/cyanheads/smithsonian-mcp-server",
+  "summary_en": "Search Smithsonian Open Access objects, images, and 3D models.",
+  "categories": ["research-knowledge"],
+  "tasks": ["search museum records"],
+  "transport": "stdio",
+  "install": {
+    "npm": "@cyanheads/smithsonian-mcp-server",
+    "command": "npx",
+    "args": ["-y", "@cyanheads/smithsonian-mcp-server@latest"],
+    "env": [
+      {
+        "name": "SMITHSONIAN_API_KEY",
+        "secret": true,
+        "required": true,
+        "description": "Free api.data.gov key. The README says a local run requires it."
+      }
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15"
+}

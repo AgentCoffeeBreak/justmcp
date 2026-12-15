@@ -1,0 +1,27 @@
+{
+  "name": "Pokemon TCG",
+  "repo": "https://github.com/pokemontcgapi/mcp-server",
+  "summary_en": "Look up Pokemon TCG cards, sets, and prices, with the source and date the API returns.",
+  "description_en": "Look up Pokemon TCG cards, sets, and prices, with the source and date the API returns. Local clients start it with npx and the package @pokemontcgapi/mcp. This directory has not run the server.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@pokemontcgapi/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@pokemontcgapi/mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/pokemontcgapi/mcp-server",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.pokemontcgapi/mcp"
+}

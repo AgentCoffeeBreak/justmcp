@@ -1,0 +1,28 @@
+{
+  "name": "Scrapeer",
+  "repo": "https://github.com/Scrapeer/scrapeer-mcp-server",
+  "summary_en": "Start a Scrapeer scraping flow from the agent.",
+  "description_en": "Start a Scrapeer scraping flow from the agent. Local clients start it with npx and the package @scrapeer/mcp-server. This directory has not run the server.",
+  "categories": [
+    "search-scraping"
+  ],
+  "tasks": [
+    "web search",
+    "page extraction"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@scrapeer/mcp-server",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@scrapeer/mcp-server"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/Scrapeer/scrapeer-mcp-server",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.scrapeer/mcp-server"
+}

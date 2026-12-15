@@ -1,0 +1,25 @@
+{
+  "name": "OfficeAgent.NET",
+  "repo": "https://github.com/ilia-sokolov/OfficeAgent.NET",
+  "summary_en": "Edit Word, PowerPoint, and Excel files through the OfficeAgent.NET server.",
+  "description_en": "Edit Word, PowerPoint, and Excel files through the OfficeAgent.NET server. Local clients start it with uvx and the package officeagent-mcp. This directory has not run the server.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "officeagent-mcp",
+    "command": "uvx",
+    "args": [
+      "officeagent-mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/ilia-sokolov/OfficeAgent.NET",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15"
+}

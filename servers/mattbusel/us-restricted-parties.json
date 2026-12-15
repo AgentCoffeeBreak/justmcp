@@ -1,0 +1,26 @@
+{
+  "name": "US Restricted Parties",
+  "repo": "https://github.com/Mattbusel/us-restricted-parties",
+  "summary_en": "Screen a name against US restricted-party lists, including lists beyond the common sanctions files.",
+  "description_en": "Screen a name against US restricted-party lists, including lists beyond the common sanctions files. Local clients start it with uvx and the package us-restricted-parties. This directory has not run the server.",
+  "categories": [
+    "research-knowledge"
+  ],
+  "tasks": [
+    "reference lookup"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "us-restricted-parties",
+    "command": "uvx",
+    "args": [
+      "us-restricted-parties"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/Mattbusel/us-restricted-parties",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.tensorust/us-restricted-parties"
+}

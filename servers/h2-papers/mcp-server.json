@@ -1,0 +1,27 @@
+{
+  "name": "H2 Papers",
+  "repo": "https://github.com/h2-papers/h2-papers-mcp-server",
+  "summary_en": "Look up PubMed papers on molecular hydrogen, including each paper's safety note.",
+  "description_en": "Look up PubMed papers on molecular hydrogen, including each paper's safety note. Local clients start it with npx and the package @h2-papers/mcp-server. This directory has not run the server.",
+  "categories": [
+    "research-knowledge"
+  ],
+  "tasks": [
+    "reference lookup"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@h2-papers/mcp-server",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@h2-papers/mcp-server"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/h2-papers/h2-papers-mcp-server",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "io.github.h2-papers/mcp-server"
+}

@@ -2,6 +2,7 @@
   "name": "Nimrod",
   "repo": "https://github.com/mixelpixx/Nimrod",
   "summary_en": "Read web search with quality scores; web pages are read on your computer by the local server.",
+  "description_en": "The README documents a hosted MCP endpoint. That endpoint did not answer the directory HTTPS check, so this listing is deprecated until the host responds.",
   "categories": [
     "search-scraping"
   ],
@@ -15,6 +16,6 @@
   },
   "registry_name": "ai.orchis/nimrod",
   "thin": true,
-  "status": "active",
+  "status": "deprecated",
   "added": "2026-11-15"
 }

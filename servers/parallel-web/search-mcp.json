@@ -1,7 +1,7 @@
 {
   "name": "Parallel Search MCP",
   "repo": "https://github.com/parallel-web/search-mcp",
-  "summary_en": "Read the web search for your AI Agent.",
+  "summary_en": "Search the web and fetch a page with Parallel's hosted MCP server.",
   "categories": [
     "search-scraping"
   ],
@@ -11,10 +11,45 @@
   ],
   "transport": "streamable-http",
   "install": {
-    "url": "https://search-mcp.parallel.ai/mcp"
+    "url": "https://mcp.parallel.ai/mcp"
   },
   "registry_name": "ai.parallel/search-mcp",
   "thin": true,
   "status": "active",
-  "added": "2026-01-09"
+  "added": "2026-01-09",
+  "description_en": "Parallel hosts web search and page fetch. The README says the current endpoint is the URL in the install block and that an older Search MCP host should be updated to it. Anonymous use needs no account. The README says that free tier is rate limited and that higher limits, Research, and custom settings need a Parallel account with OAuth or an API key on a separate connection. This directory has not called the server.",
+  "tools": [
+    {
+      "name": "web_search",
+      "description": "Search the web and return excerpts with source links."
+    },
+    {
+      "name": "web_fetch",
+      "description": "Read specific URLs and return the page content."
+    }
+  ],
+  "example_prompts": [
+    "Find the official FastAPI docs for response models and link the source.",
+    "Fetch the Node.js release notes for the latest stable version and cite the page."
+  ],
+  "faq": [
+    {
+      "q": "Does anonymous search need a key?",
+      "a": "The README says this connection works without an account, API key, or login."
+    },
+    {
+      "q": "How do higher limits work?",
+      "a": "Create a Parallel account and add a separate connection with OAuth or an API key. The README says authenticated use is billed after included usage."
+    },
+    {
+      "q": "Has JustMCP run this server?",
+      "a": "No. Tool names and the endpoint change come from the repository README."
+    }
+  ],
+  "limits_en": [
+    "The README says the free tier is rate limited and meant for personal agents and exploration.",
+    "Parallel receives the queries and URLs the agent sends."
+  ],
+  "docs_url": "https://github.com/parallel-web/search-mcp",
+  "license": "MIT"
 }

@@ -1,0 +1,27 @@
+{
+  "name": "Paprika3D",
+  "repo": "https://github.com/Keeno-Corp/paprika3d",
+  "summary_en": "Build and playtest a Three.js game from the agent with Paprika3D.",
+  "description_en": "Build and playtest a Three.js game from the agent with Paprika3D. Local clients start it with npx and the package paprika3d. This directory has not run the server.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "paprika3d",
+    "command": "npx",
+    "args": [
+      "-y",
+      "paprika3d"
+    ]
+  },
+  "license": "Apache-2.0",
+  "docs_url": "https://github.com/Keeno-Corp/paprika3d",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "io.github.Keeno-Corp/paprika3d"
+}

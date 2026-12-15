@@ -1,0 +1,20 @@
+{
+  "name": "File search",
+  "repo": "https://github.com/RJTPP/mcp-server-file-search-tool",
+  "summary_en": "Search and read files in folders you name, including PDF and Office files.",
+  "categories": ["developer-tools"],
+  "tasks": ["search files"],
+  "transport": "stdio",
+  "install": {
+    "command": "uvx",
+    "args": [
+      "--from",
+      "git+https://github.com/RJTPP/mcp-server-file-search-tool",
+      "mcp-server-file-search-tool"
+    ]
+  },
+  "limits_en": ["The README passes one or more folder paths after the package name. The server is read-only."],
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15"
+}

@@ -1,7 +1,7 @@
 {
   "name": "Alchemy MCP Server",
   "repo": "https://github.com/alchemyplatform/alchemy-mcp-server",
-  "summary_en": "Read blockchain data across 100+ chains: token prices, NFTs, transfers, simulation, traces, Solana DAS.",
+  "summary_en": "Query Alchemy onchain data from the hosted endpoint after signing in with an Alchemy account.",
   "categories": [
     "finance-crypto"
   ],
@@ -15,5 +15,30 @@
   "registry_name": "com.alchemy/mcp",
   "thin": true,
   "status": "active",
-  "added": "2026-11-11"
+  "added": "2026-11-11",
+  "description_en": "Alchemy hosts this server. The README says the older local package is retired and that clients should use the hosted URL in the install block, with OAuth through an Alchemy account instead of an API key in the client config. Claude Code can add it with claude mcp add --transport http. Codex can add it with codex mcp add. Cursor, Windsurf, VS Code, and Claude Desktop use a streamable HTTP entry with that URL. This directory has not called the server.",
+  "example_prompts": [
+    "Look up the recent transfers for this token contract on the chain I name.",
+    "Show the NFT metadata Alchemy returns for this contract address."
+  ],
+  "faq": [
+    {
+      "q": "Do I put an API key in the client config?",
+      "a": "The README says the hosted server signs you in with an Alchemy account. Drop ALCHEMY_API_KEY from a config that still points at the retired local package."
+    },
+    {
+      "q": "Which URL should the client use?",
+      "a": "The hosted URL in the install block. The README says the local npx server is retired."
+    },
+    {
+      "q": "Has JustMCP run this server?",
+      "a": "No. Setup details come from the repository README."
+    }
+  ],
+  "limits_en": [
+    "The README says the legacy local package stops working on September 30, 2026.",
+    "This directory has not called the server."
+  ],
+  "docs_url": "https://github.com/alchemyplatform/alchemy-mcp-server",
+  "license": "MIT"
 }

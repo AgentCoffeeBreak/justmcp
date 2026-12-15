@@ -1,0 +1,27 @@
+{
+  "name": "Endform",
+  "repo": "https://github.com/endformdev/skills",
+  "summary_en": "Run and maintain Playwright tests on Endform from the agent.",
+  "description_en": "Run and maintain Playwright tests on Endform from the agent. Local clients start it with npx and the package endform. This directory has not run the server.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "endform",
+    "command": "npx",
+    "args": [
+      "-y",
+      "endform"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/endformdev/skills",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "dev.endform/mcp"
+}

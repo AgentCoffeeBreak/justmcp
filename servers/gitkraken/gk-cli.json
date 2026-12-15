@@ -1,7 +1,7 @@
 {
   "name": "gk-cli",
   "repo": "https://github.com/gitkraken/gk-cli",
-  "summary_en": "Read the GitKraken MCP Server for managing repos, PRs, issues across GitHub, GitLab, Bitbucket and more.",
+  "summary_en": "Work with git history, issues, and pull requests through the GitKraken CLI's local MCP server.",
   "categories": [
     "developer-tools"
   ],
@@ -20,5 +20,28 @@
   "registry_name": "com.gitkraken/gk-cli",
   "thin": true,
   "status": "active",
-  "added": "2026-10-14"
+  "added": "2026-10-14",
+  "description_en": "The GitKraken CLI includes a local MCP server for git plus issue and pull-request work on the hosting providers it supports. Install uses npx with the @gitkraken/gk package. The README's workflow starts with gk auth login in a git repository before work-item commands. This directory has not called the server.",
+  "example_prompts": [
+    "Authenticate GitKraken, then summarize the open pull requests in this repository.",
+    "Draft a commit message from the current diff using the GitKraken work-item flow."
+  ],
+  "faq": [
+    {
+      "q": "How is it installed?",
+      "a": "The install block runs npx with @gitkraken/gk. The README points each AI app at GitKraken's CLI help for the exact client config."
+    },
+    {
+      "q": "What sign-in does the README show?",
+      "a": "gk auth login for the GitKraken platform, then provider tokens for the git host you use."
+    },
+    {
+      "q": "Has JustMCP run this server?",
+      "a": "No. These notes come from the repository README."
+    }
+  ],
+  "limits_en": [
+    "The README describes the MCP server as part of the GitKraken CLI. It does not paste a separate tool table in the sections reviewed here."
+  ],
+  "docs_url": "https://github.com/gitkraken/gk-cli"
 }

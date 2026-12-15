@@ -1,0 +1,28 @@
+{
+  "name": "ArtifactSend",
+  "repo": "https://github.com/LLM-preneur/skills",
+  "summary_en": "Share a document, deck, or HTML file as a tracked ArtifactSend link.",
+  "description_en": "Share a document, deck, or HTML file as a tracked ArtifactSend link. Local clients start it with npx and the package artifactsend. This directory has not run the server.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "artifactsend",
+    "command": "npx",
+    "args": [
+      "-y",
+      "artifactsend"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/LLM-preneur/skills",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.artifactsend/mcp",
+  "subfolder": "artifactsend"
+}

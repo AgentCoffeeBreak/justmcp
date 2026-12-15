@@ -1,0 +1,17 @@
+{
+  "name": "Open Food Facts",
+  "repo": "https://github.com/cyanheads/openfoodfacts-mcp-server",
+  "summary_en": "Look up a food product by barcode and search Open Food Facts.",
+  "categories": ["media-food-hobby"],
+  "tasks": ["look up food"],
+  "transport": "stdio",
+  "install": {
+    "npm": "@cyanheads/openfoodfacts-mcp-server",
+    "command": "npx",
+    "args": ["-y", "@cyanheads/openfoodfacts-mcp-server"]
+  },
+  "limits_en": ["The README says no API key is required. The identifying User-Agent is built in."],
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15"
+}

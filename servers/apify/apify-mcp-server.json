@@ -1,8 +1,8 @@
 {
   "name": "Apify MCP",
   "repo": "https://github.com/apify/apify-mcp-server",
-  "summary_en": "Call Apify Actors from Apify's hosted MCP endpoint.",
-  "description_en": "The README recommends the hosted endpoint, which signs in with OAuth or a bearer token. It also documents a local process, npx @apify/actors-mcp-server, which reads APIFY_TOKEN. Actors still run on Apify in both modes.",
+  "summary_en": "Search Apify Actors, run them, and read the datasets they store.",
+  "description_en": "Apify's MCP server is a hosted endpoint. The README recommends it and a configurator that prints setup for Claude Desktop, Cursor, Codex, and VS Code. Sign-in is OAuth, or a Bearer token when the client cannot use OAuth. A local process, npx @apify/actors-mcp-server, reads APIFY_TOKEN. Actors still run on Apify in both modes. The default tool set is the actors and docs categories, plus the Web Search and Web Fetch Actors. call-actor waits 30 seconds by default and at most 45, then returns run status and storage ids. Scraped items stay in the run's dataset.",
   "categories": [
     "search-scraping"
   ],
@@ -12,16 +12,100 @@
   ],
   "transport": "streamable-http",
   "install": {
-    "url": "https://mcp.apify.com/"
+    "url": "https://mcp.apify.com/",
+    "npm": "@apify/actors-mcp-server"
   },
+  "tools": [
+    {
+      "name": "search-actors",
+      "description": "Search Apify Store. The README says results are free and pay-per-event Actors that pass the agent-safety filters."
+    },
+    {
+      "name": "fetch-actor-details",
+      "description": "Read an Actor's input schema, README, pricing, and, for a Server Actor, its HTTP operations."
+    },
+    {
+      "name": "call-actor",
+      "description": "Start an Actor run. Returns status, storage ids, and output links. callOptions can set maxTotalChargeUsd, maxItems, timeout, and memory."
+    },
+    {
+      "name": "fetch-actor-mcp-tool-list",
+      "description": "List tools on an Actor that runs its own MCP server, with schemas and annotations."
+    },
+    {
+      "name": "call-actor-mcp-tool",
+      "description": "Call one tool on an Actor's MCP server. Arguments are actor, tool, and arguments."
+    },
+    {
+      "name": "send-server-actor-request",
+      "description": "Send one HTTP request to a Server Actor's API, using method, path, and query."
+    },
+    {
+      "name": "get-actor-run",
+      "description": "Read one Actor run. Loaded automatically when call-actor or an Actor tool is loaded."
+    },
+    {
+      "name": "get-dataset-items",
+      "description": "Read dataset items, with filtering and pagination. Accepts a dataset id or name, or a runId."
+    },
+    {
+      "name": "get-key-value-store-record",
+      "description": "Read one key. A missing key in an existing store returns value null rather than an error."
+    },
+    {
+      "name": "abort-actor-run",
+      "description": "Abort a running Actor run. The README says this can be graceful."
+    },
+    {
+      "name": "search-apify-docs",
+      "description": "Search the Apify and Crawlee documentation."
+    },
+    {
+      "name": "fetch-apify-docs",
+      "description": "Fetch one documentation page by its URL."
+    },
+    {
+      "name": "apify--web-search",
+      "description": "Web Search Actor as one HTTP request. Arguments include method, path, query, and body for POST."
+    },
+    {
+      "name": "apify--web-fetch",
+      "description": "Fetch a URL through the Web Fetch Actor and return Markdown, text, HTML, or another format."
+    }
+  ],
+  "example_prompts": [
+    "Compare the current pricing plans of Notion, Coda, and Airtable for a 10-person team.",
+    "Find dentists in Austin, Texas on Google Maps with phone numbers, websites, and ratings.",
+    "Show the next 10 results from that Actor run."
+  ],
   "limits_en": [
-    "The hosted endpoint uses OAuth or a bearer token. This directory has not called it.",
-    "Actor runs and their stored results stay on the Apify platform."
+    "Connecting to the MCP server is free. Actor runs bill to the Apify account. The README says the free plan includes $5 of monthly platform usage.",
+    "The hosted server accepts up to 20 requests per second per account.",
+    "call-actor waits 30 seconds by default and at most 45. Longer runs are read later with get-actor-run and get-dataset-items.",
+    "search-actors does not list rental or pay-per-result Actors. Full-permission Actors need a one-time approval before call-actor succeeds.",
+    "This directory has not called the endpoint."
+  ],
+  "faq": [
+    {
+      "q": "How do Claude Desktop, Cursor, Codex, and VS Code connect?",
+      "a": "The README points each of those clients at the hosted endpoint on this page. The configurator prints the client-specific block. Claude Code uses claude mcp add with transport http. VS Code can add the same URL as an HTTP server, or run apify mcp install vscode."
+    },
+    {
+      "q": "What token does it need?",
+      "a": "The hosted endpoint uses OAuth, or an Authorization Bearer header with an Apify API token when the client cannot use OAuth. The local process reads APIFY_TOKEN. A few tools, including search-actors, fetch-actor-details, and the docs tools, accept a connection with no token if only those tools are selected."
+    },
+    {
+      "q": "Where do the scraped rows go?",
+      "a": "call-actor returns run status, storage ids, and output links. The items stay in the run's dataset on Apify. get-dataset-items reads them."
+    },
+    {
+      "q": "How do I turn telemetry off?",
+      "a": "Set telemetry-enabled=false on the URL, pass --telemetry-enabled false to the CLI, or set TELEMETRY_ENABLED=false. The README says CLI flags take precedence over the environment variable."
+    }
   ],
   "license": "MIT",
   "registry_name": "com.apify/apify-mcp-server",
   "docs_url": "https://github.com/apify/apify-mcp-server",
   "status": "active",
-  "added": "2026-12-07",
-  "thin": true
+  "added": "2026-12-07"
 }

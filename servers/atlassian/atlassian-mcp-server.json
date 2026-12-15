@@ -1,7 +1,7 @@
 {
   "name": "Atlassian Rovo MCP Server",
   "repo": "https://github.com/atlassian/atlassian-mcp-server",
-  "summary_en": "Read connect to Atlassian Jira, Confluence, Loom, and more to search, create, and manage your work.",
+  "summary_en": "Search and update Jira, Confluence, Bitbucket, and Loom from Atlassian's hosted endpoint.",
   "categories": [
     "productivity"
   ],
@@ -15,5 +15,31 @@
   "registry_name": "com.atlassian/atlassian-mcp-server",
   "thin": true,
   "status": "active",
-  "added": "2026-09-09"
+  "added": "2026-09-09",
+  "description_en": "Atlassian hosts this server for Jira, Confluence, Jira Service Management, Bitbucket, Compass, Loom, and related project data. The README says new setups should use the v2 endpoint in the install block, and that sign-in is OAuth 2.1 or an API token so each call stays inside the user's existing permissions. Claude Code can add it with claude mcp add --transport http. Codex can add it with codex mcp add and the same URL. This directory has not called the server.",
+  "example_prompts": [
+    "Summarize the open Jira issues assigned to me in the current sprint.",
+    "Find the Confluence page about the launch checklist and quote the section on owners.",
+    "Create a Jira work item from these meeting notes, then link it to the parent epic."
+  ],
+  "faq": [
+    {
+      "q": "How does a client connect?",
+      "a": "Point the client at the HTTPS endpoint in the install block. The README shows claude mcp add --transport http for Claude Code and codex mcp add for Codex."
+    },
+    {
+      "q": "What sign-in does the README describe?",
+      "a": "OAuth 2.1 or an API token. Actions use the permissions the signed-in user already has."
+    },
+    {
+      "q": "Has JustMCP run this server?",
+      "a": "No. The setup notes come from the repository README."
+    }
+  ],
+  "limits_en": [
+    "The README says v2 is the setup to use and that older clients may need cached credentials cleared.",
+    "This directory has not called the server or listed its tool identifiers."
+  ],
+  "docs_url": "https://github.com/atlassian/atlassian-mcp-server",
+  "license": "Apache-2.0"
 }

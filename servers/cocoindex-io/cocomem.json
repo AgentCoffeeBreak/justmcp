@@ -1,0 +1,26 @@
+{
+  "name": "Cocomem",
+  "repo": "https://github.com/cocoindex-io/cocomem",
+  "summary_en": "Search an agent memory log that Cocomem stores on disk.",
+  "description_en": "Search an agent memory log that Cocomem stores on disk. Local clients start it with uvx and the package cocomem. This directory has not run the server.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "cocomem",
+    "command": "uvx",
+    "args": [
+      "cocomem"
+    ]
+  },
+  "license": "Apache-2.0",
+  "docs_url": "https://github.com/cocoindex-io/cocomem",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "io.github.cocoindex-io/cocomem"
+}

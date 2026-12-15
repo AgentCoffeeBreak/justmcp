@@ -1,0 +1,27 @@
+{
+  "name": "Wahlu",
+  "repo": "https://github.com/wahlu/agent-examples",
+  "summary_en": "Schedule social posts through the Wahlu server.",
+  "description_en": "Schedule social posts through the Wahlu server. Local clients start it with npx and the package @wahlu/mcp-server. This directory has not run the server.",
+  "categories": [
+    "social-content"
+  ],
+  "tasks": [
+    "social content research"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@wahlu/mcp-server",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@wahlu/mcp-server"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/wahlu/agent-examples",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.wahlu/mcp-server"
+}

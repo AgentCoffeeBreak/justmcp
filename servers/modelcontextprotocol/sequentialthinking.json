@@ -3,7 +3,7 @@
   "repo": "https://github.com/modelcontextprotocol/servers",
   "subfolder": "src/sequentialthinking",
   "summary_en": "Break a problem into numbered thoughts the client can revise.",
-  "description_en": "The reference sequential thinking server exposes one tool, sequentialthinking. The README says the thought history lasts for the client's connection. The npm package is @modelcontextprotocol/server-sequential-thinking.",
+  "description_en": "The reference sequential thinking server exposes one tool, sequentialthinking. Each call records one step: thought, thoughtNumber, totalThoughts, and nextThoughtNeeded, plus optional revision and branch fields. The README says the thought history lasts for the client's connection. The npm package is @modelcontextprotocol/server-sequential-thinking. Node.js 24 or later is required for npx. The README shows the npx command for Claude Desktop and a VS Code install link, and a Docker image mcp/sequentialthinking.",
   "categories": [
     "developer-tools"
   ],
@@ -22,16 +22,36 @@
   "tools": [
     {
       "name": "sequentialthinking",
-      "description": "Record one thinking step, including revisions and branches."
+      "description": "Record one step. Required: thought, nextThoughtNeeded, thoughtNumber, totalThoughts. Optional: isRevision, revisesThought, branchFromThought, branchId, needsMoreThoughts."
     }
   ],
+  "example_prompts": [
+    "Plan a database migration and revise the plan if downtime would pass five minutes.",
+    "Debug why a deployment fails only in production and show the reasoning step by step.",
+    "Compare three designs for a file sync engine and branch if one assumption is wrong."
+  ],
   "limits_en": [
-    "The thought history lasts as long as the client connection."
+    "The thought history lasts only as long as the client connection.",
+    "npx and a source checkout need Node.js 24 or later.",
+    "This directory has not run the server."
+  ],
+  "faq": [
+    {
+      "q": "What does one tool call contain?",
+      "a": "The README lists thought, nextThoughtNeeded, thoughtNumber, and totalThoughts as inputs. Optional fields are isRevision, revisesThought, branchFromThought, branchId, and needsMoreThoughts."
+    },
+    {
+      "q": "How do Claude Desktop, Cursor, and VS Code start it?",
+      "a": "The README's Claude Desktop block uses command npx and args -y @modelcontextprotocol/server-sequential-thinking. The same command is what the config tabs use. The README also links a VS Code install for that npx command, and a Docker run of mcp/sequentialthinking."
+    },
+    {
+      "q": "Does the server keep the thoughts?",
+      "a": "Only for the current client connection. A new connection starts without the previous thought history."
+    }
   ],
   "license": "MIT",
   "registry_name": "io.github.modelcontextprotocol/server-sequential-thinking",
   "docs_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
-  "thin": true,
   "status": "active",
   "added": "2026-12-15"
 }

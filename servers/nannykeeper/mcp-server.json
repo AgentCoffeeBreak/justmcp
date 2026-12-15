@@ -1,0 +1,27 @@
+{
+  "name": "NannyKeeper",
+  "repo": "https://github.com/NannyKeeper/mcp-server",
+  "summary_en": "Calculate US household-employer payroll taxes for a chosen state.",
+  "description_en": "Calculate US household-employer payroll taxes for a chosen state. Local clients start it with npx and the package @nannykeeper/mcp-server. This directory has not run the server.",
+  "categories": [
+    "finance-crypto"
+  ],
+  "tasks": [
+    "market data"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@nannykeeper/mcp-server",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@nannykeeper/mcp-server"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/NannyKeeper/mcp-server",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.nannykeeper.www/mcp-server"
+}

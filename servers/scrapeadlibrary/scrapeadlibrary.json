@@ -1,0 +1,26 @@
+{
+  "name": "ScrapeAdLibrary",
+  "repo": "https://github.com/scrapeadlibrary/mcp-server",
+  "summary_en": "Search the public Meta ad library for Facebook and Instagram ads.",
+  "description_en": "Search the public Meta ad library for Facebook and Instagram ads. Local clients start it with uvx and the package scrapeadlibrary-mcp. This directory has not run the server.",
+  "categories": [
+    "social-content"
+  ],
+  "tasks": [
+    "social content research"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "scrapeadlibrary-mcp",
+    "command": "uvx",
+    "args": [
+      "scrapeadlibrary-mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/scrapeadlibrary/mcp-server",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.scrapeadlibrary/scrapeadlibrary"
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Last9",
+  "repo": "https://github.com/last9/last9-mcp-server",
+  "summary_en": "Query Last9 logs, traces, metrics, and alerts, or run the server locally with npx.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "query telemetry"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@last9/mcp-server",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@last9/mcp-server@latest"
+    ],
+    "env": [
+      {
+        "name": "LAST9_REFRESH_TOKEN",
+        "secret": true,
+        "required": true,
+        "description": "Refresh token from the Last9 API Access settings page."
+      },
+      {
+        "name": "LAST9_TOOLSETS",
+        "secret": false,
+        "required": false,
+        "description": "Comma-separated tool groups to expose, such as logs, traces, metrics, or alerts. The README says the default is all tools."
+      },
+      {
+        "name": "LAST9_MCP_READ_ONLY",
+        "secret": false,
+        "required": false,
+        "default": "false",
+        "description": "Set to true to expose only read-only tools. The README says a non-boolean value is a startup error."
+      }
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "description_en": "Last9 documents a hosted connector and a local server. The local install in this listing is npx with @last9/mcp-server. The README says only an admin can create the refresh token, from the Last9 API Access page, and that LAST9_TOOLSETS can limit which groups of tools are exposed. Set LAST9_MCP_READ_ONLY to true to hide write tools. This directory has not called the server.",
+  "tools": [
+    {
+      "name": "get_workspace_overview",
+      "description": "First look at environments, recent signals, service counts, and firing alerts."
+    },
+    {
+      "name": "get_service_summary",
+      "description": "Rank services by request count, throughput, and error counts."
+    },
+    {
+      "name": "get_service_environments",
+      "description": "List environments. Other service tools need an env from here."
+    },
+    {
+      "name": "get_exceptions",
+      "description": "List server exceptions, with service and span filters."
+    },
+    {
+      "name": "get_logs",
+      "description": "Fetch log entries. The README caps a chunked request at the configured max."
+    },
+    {
+      "name": "get_databases",
+      "description": "List databases seen in traces or host metrics, with latency and error rate."
+    },
+    {
+      "name": "prometheus_instant_query",
+      "description": "Run one PromQL instant query."
+    },
+    {
+      "name": "prometheus_range_query",
+      "description": "Run a PromQL range query."
+    }
+  ],
+  "example_prompts": [
+    "Give me a workspace overview, then the services with the highest error counts.",
+    "Fetch the slowest database queries in the last hour and include the trace ids."
+  ],
+  "faq": [
+    {
+      "q": "What secret does the local server need?",
+      "a": "LAST9_REFRESH_TOKEN. The README says an admin creates it on the Last9 API Access page."
+    },
+    {
+      "q": "How do I hide write tools?",
+      "a": "Set LAST9_MCP_READ_ONLY to true. LAST9_TOOLSETS can also limit the groups that are exposed, such as logs or traces."
+    },
+    {
+      "q": "Has JustMCP run this server?",
+      "a": "No. Tool names and environment variables come from the repository README."
+    }
+  ],
+  "limits_en": [
+    "The README says a chunked get_logs call defaults to 5000 entries.",
+    "Destructive deletes ask for confirmation when the client supports MCP form elicitation."
+  ],
+  "docs_url": "https://github.com/last9/last9-mcp-server",
+  "license": "Apache-2.0"
+}

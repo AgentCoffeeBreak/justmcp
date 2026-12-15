@@ -1,0 +1,26 @@
+{
+  "name": "Rootly",
+  "repo": "https://github.com/rootlyhq/rootly-mcp-server",
+  "summary_en": "Query incidents and related records in the Rootly API.",
+  "description_en": "Query incidents and related records in the Rootly API. Local clients start it with uvx and the package rootly-mcp-server. This directory has not run the server.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "rootly-mcp-server",
+    "command": "uvx",
+    "args": [
+      "rootly-mcp-server"
+    ]
+  },
+  "license": "Apache-2.0",
+  "docs_url": "https://github.com/rootlyhq/rootly-mcp-server",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.rootly/mcp-server"
+}

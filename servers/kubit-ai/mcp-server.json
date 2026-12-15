@@ -1,12 +1,13 @@
 {
   "name": "Kubit",
   "repo": "https://github.com/Kubit-AI/mcp-server",
-  "summary_en": "Manage bring Kubit into your AI workflow — query your warehouse with natural language.",
+  "summary_en": "Query a Kubit warehouse: schemas, reports, CSV export, and saved dashboards.",
   "categories": [
-    "productivity"
+    "databases-analytics"
   ],
   "tasks": [
-    "documents and calendar"
+    "database query",
+    "sql"
   ],
   "transport": "streamable-http",
   "install": {
@@ -15,5 +16,51 @@
   "thin": true,
   "status": "active",
   "added": "2026-12-15",
-  "registry_name": "ai.kubit/mcp-server"
+  "registry_name": "ai.kubit/mcp-server",
+  "description_en": "Kubit hosts this server at the URL in the install block. The README says sign-in is OAuth 2.0 and that results stay inside the schemas the Kubit user can already access. Add the URL in the client, then complete the OAuth prompt. This directory has not called the server.",
+  "tools": [
+    {
+      "name": "getUserContext",
+      "description": "Start a session and list the schemas this user can query."
+    },
+    {
+      "name": "getSchema",
+      "description": "Read events, properties, and dimensions for one schema."
+    },
+    {
+      "name": "createReport",
+      "description": "Build and run an analytics report from the conversation."
+    },
+    {
+      "name": "getRawData",
+      "description": "Export CSV rows from a report that already exists."
+    },
+    {
+      "name": "searchKubit",
+      "description": "Find saved reports and dashboards in the organization."
+    }
+  ],
+  "example_prompts": [
+    "Which events and properties are in the mobile app schema?",
+    "Build a report of the top events by volume this week and export the rows as CSV."
+  ],
+  "faq": [
+    {
+      "q": "How does a client connect?",
+      "a": "Use the hosted URL in the install block, then finish the OAuth prompt. The README says you need a Kubit account and schema access."
+    },
+    {
+      "q": "Which tools does the README name?",
+      "a": "getUserContext, getSchema, createReport, getRawData, and searchKubit."
+    },
+    {
+      "q": "Has JustMCP run this server?",
+      "a": "No. Tool names and the OAuth note come from the repository README."
+    }
+  ],
+  "limits_en": [
+    "The README marks the server as beta and says you may hit bugs or rate limits.",
+    "You only see schemas your Kubit user can already access."
+  ],
+  "docs_url": "https://github.com/Kubit-AI/mcp-server"
 }

@@ -1,0 +1,26 @@
+{
+  "name": "Keboola",
+  "repo": "https://github.com/keboola/mcp-server",
+  "summary_en": "Query a Keboola project from the Keboola MCP server.",
+  "description_en": "Query a Keboola project from the Keboola MCP server. Local clients start it with uvx and the package keboola-mcp-server. This directory has not run the server.",
+  "categories": [
+    "databases-analytics"
+  ],
+  "tasks": [
+    "database query"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "keboola-mcp-server",
+    "command": "uvx",
+    "args": [
+      "keboola-mcp-server"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/keboola/mcp-server",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.keboola/mcp"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Steyble",
+  "repo": "https://github.com/steyble/steyble-mcp",
+  "summary_en": "Request a swap, bridge, or staking quote through the Steyble server.",
+  "description_en": "Request a swap, bridge, or staking quote through the Steyble server. Local clients start it with npx and the package @steyble/mcp-server. This directory has not run the server.",
+  "categories": [
+    "finance-crypto"
+  ],
+  "tasks": [
+    "market data"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@steyble/mcp-server",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@steyble/mcp-server"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/steyble/steyble-mcp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "com.steyble/mcp-server"
+}

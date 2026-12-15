@@ -3,7 +3,7 @@
   "repo": "https://github.com/modelcontextprotocol/servers",
   "subfolder": "src/time",
   "summary_en": "Read the current time and convert it between IANA timezones.",
-  "description_en": "The reference time server returns the current time and converts clock times between IANA timezones. The README shows uvx mcp-server-time. The package on PyPI is mcp-server-time.",
+  "description_en": "The reference time server returns the current time, converts a 24-hour clock time between IANA timezones, and can look back by days, hours, minutes, and seconds. The README shows uvx mcp-server-time. The package on PyPI is mcp-server-time. Timezone names must be exact IANA keys, including case. --local-timezone overrides the detected system zone. The Docker image reads LOCAL_TIMEZONE and uses UTC when that variable is unset. The README includes Claude Desktop, Cursor, and VS Code blocks for the uvx command.",
   "categories": [
     "developer-tools"
   ],
@@ -22,24 +22,45 @@
   "tools": [
     {
       "name": "get_current_time",
-      "description": "Get the current time in an IANA timezone or the server's local timezone."
+      "description": "Current time in an IANA timezone. timezone is optional and defaults to the server's local timezone."
     },
     {
       "name": "convert_time",
-      "description": "Convert a 24-hour clock time from one IANA timezone to another."
+      "description": "Convert a HH:MM time. source_timezone and target_timezone default to the local zone. A repeated wall-clock time is reported, not guessed."
     },
     {
       "name": "get_time_ago",
-      "description": "Get the time a given number of days, hours, minutes, and seconds ago."
+      "description": "Time a number of days, hours, minutes, and seconds ago. timezone defaults to the server's local timezone."
     }
   ],
+  "example_prompts": [
+    "What time is it now?",
+    "Convert 16:30 in America/New_York to Asia/Tokyo.",
+    "What time was it in Europe/Warsaw five hours ago?"
+  ],
   "limits_en": [
-    "Timezone names are IANA names. This directory has not called the server."
+    "Timezone names must be exact IANA keys. europe/warsaw is rejected. Europe/Warsaw is accepted.",
+    "An empty timezone is an error. Omitting the timezone uses the server's local zone.",
+    "The Docker image cannot see the host zone. It uses LOCAL_TIMEZONE, or UTC when that variable is unset.",
+    "This directory has not called the server."
+  ],
+  "faq": [
+    {
+      "q": "How do Claude Desktop, Cursor, and VS Code start it?",
+      "a": "The README's uvx blocks use command uvx and args mcp-server-time. The config tabs on this page are that command for Claude Desktop, Cursor, Claude Code, and Codex. The README also links a VS Code install for the same uvx command."
+    },
+    {
+      "q": "How do I set the server's local timezone?",
+      "a": "Add --local-timezone with an exact IANA name to the args, for example --local-timezone=America/New_York. That value is what a tool uses when the call omits timezone. For Docker, set LOCAL_TIMEZONE. A --local-timezone after the image name takes precedence."
+    },
+    {
+      "q": "What happens on a daylight-saving overlap?",
+      "a": "convert_time returns the first occurrence in source and target, and the second in later_occurrence, with a note that the time occurs twice. It does not pick one silently."
+    }
   ],
   "license": "MIT",
   "registry_name": "io.github.modelcontextprotocol/server-time",
   "docs_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/time",
-  "thin": true,
   "status": "active",
   "added": "2026-12-15"
 }

@@ -67,7 +67,7 @@ Cloudflare can still block crawlers outside this repository: AI Crawl Control, â
 
 ## Deploy
 
-The site is a static build in `dist/`, deployed to the existing Cloudflare Worker named `justmcp`. Static files are [Workers static assets](https://developers.cloudflare.com/workers/static-assets/). `worker/index.ts` runs only for `/api/*` (`assets.run_worker_first`) and records view counts in D1. `wrangler.jsonc` does not declare routes or a custom domain, so DNS is left as it is. `workers_dev` and `preview_urls` stay false. The custom domain `justmcp.openany.si` should stay attached to that Worker in the dashboard.
+The site is a static build in `dist/`, deployed to the existing Cloudflare Worker named `justmcp`. Static files are [Workers static assets](https://developers.cloudflare.com/workers/static-assets/). `worker/index.ts` runs for the paths in `assets.run_worker_first`: `/api/*`, `/mcp`, the old sitemap path, and `/servers/midplaneai/*`. It records view counts in D1 and redirects the old Midplane path. `wrangler.jsonc` does not declare routes or a custom domain, so DNS is left as it is. `workers_dev` and `preview_urls` stay false. The custom domain `justmcp.openany.si` should stay attached to that Worker in the dashboard.
 
 View counts use one D1 database. Create it in this account only, then paste the id into `wrangler.jsonc`:
 

@@ -1,0 +1,27 @@
+{
+  "name": "Asin",
+  "repo": "https://github.com/asindotdev/asin-mcp",
+  "summary_en": "Track Amazon prices through the Asin API server.",
+  "description_en": "Track Amazon prices through the Asin API server. Local clients start it with npx and the package @asindev/mcp. This directory has not run the server.",
+  "categories": [
+    "ecommerce-sourcing"
+  ],
+  "tasks": [
+    "product research"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@asindev/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@asindev/mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/asindotdev/asin-mcp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "dev.asin/mcp"
+}

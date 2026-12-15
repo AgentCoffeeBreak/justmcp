@@ -1,0 +1,27 @@
+{
+  "name": "Prism",
+  "repo": "https://github.com/SM4527/prism-mcp",
+  "summary_en": "Ask about a local FolioPrism portfolio. The README says the server stays on loopback.",
+  "description_en": "Ask about a local FolioPrism portfolio. The README says the server stays on loopback. Local clients start it with npx and the package @smnpm1/prism-mcp. This directory has not run the server.",
+  "categories": [
+    "finance-crypto"
+  ],
+  "tasks": [
+    "market data"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@smnpm1/prism-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@smnpm1/prism-mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/SM4527/prism-mcp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "io.github.SM4527/prism-mcp"
+}

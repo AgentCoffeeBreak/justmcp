@@ -1,0 +1,21 @@
+{
+  "name": "SentriSend",
+  "repo": "https://github.com/sentrisend/SentriSend",
+  "summary_en": "Check an outbound email and get a signed send receipt from SentriSend.",
+  "description_en": "Check an outbound email and get a signed send receipt from SentriSend. The client connects to the HTTPS endpoint in the install block. This directory has not run the server.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://sentrisend.com/mcp"
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/sentrisend/SentriSend",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15"
+}
