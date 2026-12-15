@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import test from "node:test";
 import { compareSkillsNewest } from "../src/lib/skill-order.ts";
+import { renderSkillMarkdown } from "../src/lib/skill-md.ts";
 
 const skills = JSON.parse(readFileSync(new URL("../src/data/skills.json", import.meta.url), "utf8")) as {
   slug: string;
@@ -48,4 +49,30 @@ test("skill entries point at a confirmed SKILL.md and a named license", () => {
     assert.equal(/marketplace/i.test(skill.summary_en + skill.summary_zh + skill.install + skill.install_command), false);
     assert.equal(/\b\d+\+?\s+skills\b/i.test(skill.summary_en), false);
   }
+});
+
+test("a table row after a wrapped cell still renders", () => {
+  const markdown = [
+    "| Criteria | Autopilot | Standard |",
+    "| --- | --- | --- |",
+    "| Pricing | Pay per pod | Pay per node |",
+    ": : request : :",
+    "| Node customization | Via ComputeClasses | Full control |",
+  ].join("\n");
+  const started = Date.now();
+  const html = renderSkillMarkdown(markdown, "https://example.com/skill/");
+  assert.ok(Date.now() - started < 1000);
+  assert.match(html, /Node customization/);
+  assert.match(html, /ComputeClasses/);
+});
+
+test("every copied SKILL.md renders without stalling", () => {
+  const started = Date.now();
+  for (const file of readdirSync(new URL("../src/data/skill-docs/", import.meta.url))) {
+    if (!file.endsWith(".md")) continue;
+    const markdown = readFileSync(new URL(`../src/data/skill-docs/${file}`, import.meta.url), "utf8");
+    const html = renderSkillMarkdown(markdown, "https://example.com/skill/");
+    assert.equal(html.length > 0, true, file);
+  }
+  assert.ok(Date.now() - started < 5000);
 });

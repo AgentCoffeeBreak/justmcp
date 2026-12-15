@@ -68,20 +68,24 @@ export function renderSkillMarkdown(markdown: string, linkBase: string): string 
       i += 1;
       continue;
     }
-    if (/^\|/.test(line) && /^\|/.test(lines[i + 1] ?? "") && /^\|?\s*:?-{3,}/.test((lines[i + 1] ?? "").replace(/\|/g, "|"))) {
-      const rows: string[][] = [];
-      while (i < lines.length && /^\|/.test(lines[i] ?? "")) {
-        const cells = (lines[i] ?? "")
-          .replace(/^\|/, "")
-          .replace(/\|$/, "")
-          .split("|")
-          .map((cell) => cell.trim());
-        rows.push(cells);
+    if (/^\|/.test(line)) {
+      const raw: string[] = [];
+      while (i < lines.length && (/^\|/.test(lines[i] ?? "") || /^:/.test(lines[i] ?? ""))) {
+        raw.push(lines[i] ?? "");
         i += 1;
       }
-      const bodyRows = rows.filter((row) => !row.every((cell) => /^:?-{3,}:?$/.test(cell)));
-      if (bodyRows.length > 0) {
-        const [head, ...rest] = bodyRows;
+      const rows = raw
+        .filter((row) => row.startsWith("|"))
+        .map((row) =>
+          row
+            .replace(/^\|/, "")
+            .replace(/\|$/, "")
+            .split("|")
+            .map((cell) => cell.trim()),
+        )
+        .filter((row) => !row.every((cell) => /^:?-{3,}:?$/.test(cell)));
+      if (rows.length > 0) {
+        const [head, ...rest] = rows;
         html.push(
           `<div class="table-wrap"><table><thead><tr>${head.map((cell) => `<th>${inline(cell, base)}</th>`).join("")}</tr></thead><tbody>${rest
             .map((row) => `<tr>${row.map((cell) => `<td>${inline(cell, base)}</td>`).join("")}</tr>`)
@@ -118,6 +122,7 @@ export function renderSkillMarkdown(markdown: string, linkBase: string): string 
       continue;
     }
     const para: string[] = [];
+    const paragraphStart = i;
     while (
       i < lines.length &&
       (lines[i] ?? "").trim() &&
@@ -130,6 +135,11 @@ export function renderSkillMarkdown(markdown: string, linkBase: string): string 
     ) {
       para.push(lines[i] ?? "");
       i += 1;
+    }
+    if (i === paragraphStart) {
+      html.push(`<p>${inline(line, base)}</p>`);
+      i += 1;
+      continue;
     }
     flushParagraph(para);
   }
