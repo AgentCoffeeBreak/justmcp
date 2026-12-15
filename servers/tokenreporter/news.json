@@ -1,0 +1,19 @@
+{
+  "name": "The Token Reporter",
+  "repo": "https://github.com/tokenreporter/token-reporter-skill",
+  "summary_en": "Look up aI news, open-source projects, models and events from the last 30 days, searchable by meaning.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://tokenreporter.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.tokenreporter/news"
+}

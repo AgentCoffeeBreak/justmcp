@@ -1,0 +1,24 @@
+{
+  "name": "claim-check",
+  "repo": "https://github.com/Skryvo/claim-check",
+  "summary_en": "Look up checks the factual claims in a text against sources and quotes the passage behind each verdict.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@skryvo/claim-check",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@skryvo/claim-check"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.skryvo/claim-check"
+}

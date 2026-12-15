@@ -1,0 +1,19 @@
+{
+  "name": "Pipedrive by Sprites",
+  "repo": "https://github.com/sprites-ai/pipedrive-mcp-server",
+  "summary_en": "Manage pipedrive for marketing agents: deals beside ad spend, CRM writes approved first.",
+  "categories": [
+    "leads-companies-jobs"
+  ],
+  "tasks": [
+    "company research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.sprites.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sprites/pipedrive"
+}

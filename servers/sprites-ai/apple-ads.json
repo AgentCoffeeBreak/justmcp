@@ -1,0 +1,19 @@
+{
+  "name": "Apple Ads (Sprites)",
+  "repo": "https://github.com/sprites-ai/apple-ads-mcp-server",
+  "summary_en": "Manage Apple Search Ads budgets, bids, keywords and negatives, with approvals.",
+  "categories": [
+    "social-content"
+  ],
+  "tasks": [
+    "social content research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.sprites.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sprites/apple-ads"
+}

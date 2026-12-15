@@ -1,0 +1,24 @@
+{
+  "name": "sendraven-mcp-server",
+  "repo": "https://github.com/CommonNinja/sendraven-mcp-server",
+  "summary_en": "Manage email infrastructure for AI agents: send, read replies as threads, campaigns, per-key limits.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@sendraven/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@sendraven/mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sendraven/mcp"
+}

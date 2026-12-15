@@ -1,0 +1,19 @@
+{
+  "name": "Switchbooks",
+  "repo": "https://github.com/drylandbeard/switchbooks-mcp",
+  "summary_en": "Look up bookkeeping and accounting: P&L, balance sheet, cash flow, transactions, accounts, payees, rules.",
+  "categories": [
+    "finance-crypto"
+  ],
+  "tasks": [
+    "market data"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://app.switchbooks.ai/api/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.switchbooks/switchbooks"
+}

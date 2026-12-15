@@ -1,0 +1,19 @@
+{
+  "name": "ReShare AI",
+  "repo": "https://github.com/reshareai/agents",
+  "summary_en": "Generate post your videos to your socials now or on a schedule, read analytics, and swap AI characters in.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://www.reshare.ai/api/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.reshare/reshare"
+}

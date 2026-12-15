@@ -1,0 +1,19 @@
+{
+  "name": "Punchneedle.ai",
+  "repo": "https://github.com/pyxlino/punchneedle-mcp",
+  "summary_en": "Generate make punch needle patterns from images, browse patterns, estimate yarn, resize and match materials.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://punchneedle.ai/api/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.punchneedle/punchneedle-ai"
+}

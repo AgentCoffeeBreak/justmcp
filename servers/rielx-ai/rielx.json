@@ -1,0 +1,19 @@
+{
+  "name": "Rielx — Chile & LatAm Public Data",
+  "repo": "https://github.com/rielx-ai/chile-open-data-mcp",
+  "summary_en": "Look up verified public data for Chile & 6 LatAm countries (companies, fuels, wages, health, macro).",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://rielx.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.rielx/rielx"
+}

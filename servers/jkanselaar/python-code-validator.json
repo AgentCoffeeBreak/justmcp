@@ -1,0 +1,19 @@
+{
+  "name": "Python Code Validator",
+  "repo": "https://github.com/jkanselaar/python-code-validator",
+  "summary_en": "Look up proves AI-generated Python does what you asked: lint, types, security, sandbox run, exact fixes.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.statemind.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.statemind/python-code-validator"
+}

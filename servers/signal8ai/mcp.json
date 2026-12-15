@@ -1,0 +1,24 @@
+{
+  "name": "Signal8",
+  "repo": "https://github.com/signal8ai/signal8-mcp",
+  "summary_en": "Look up sEC filings, dilution, insider & institutional ownership, and political-trade data for AI agents.",
+  "categories": [
+    "finance-crypto"
+  ],
+  "tasks": [
+    "market data"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@signal8ai/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@signal8ai/mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.signal8/mcp"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Team0 Living Understanding",
+  "repo": "https://github.com/Team0-ai/team0-plugins",
+  "summary_en": "Look up second brain your AI agents share.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.team0.ai/v1/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.team0/living-understanding"
+}

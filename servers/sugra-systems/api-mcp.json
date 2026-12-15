@@ -1,0 +1,23 @@
+{
+  "name": "Sugra MCP",
+  "repo": "https://github.com/Sugra-Systems/sugra-api-mcp",
+  "summary_en": "Look up connect AI agents to primary sources - markets, macro, news, earth, network, entities and research.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "sugra-api-mcp",
+    "command": "uvx",
+    "args": [
+      "sugra-api-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sugra/api-mcp"
+}

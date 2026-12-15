@@ -1,0 +1,24 @@
+{
+  "name": "sentfromai-mcp",
+  "repo": "https://github.com/sentfromai/sentfromai-mcp",
+  "summary_en": "Manage email for AI agents: inboxes, send/reply/forward, search, threads, webhooks — 21 SentFromAI tools.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "sentfromai-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "sentfromai-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sentfrom/mcp"
+}

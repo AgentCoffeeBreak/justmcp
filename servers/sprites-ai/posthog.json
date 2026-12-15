@@ -1,0 +1,19 @@
+{
+  "name": "PostHog by Sprites",
+  "repo": "https://github.com/sprites-ai/posthog-mcp-server",
+  "summary_en": "Look up postHog for marketing agents: funnels and retention by campaign, beside the ad spend.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.sprites.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sprites/posthog"
+}

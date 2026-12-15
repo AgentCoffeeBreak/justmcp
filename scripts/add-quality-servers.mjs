@@ -352,7 +352,7 @@ async function worker() {
   }
 }
 
-await Promise.all(Array.from({ length: 4 }, () => worker()));
+await Promise.all(Array.from({ length: 8 }, () => worker()));
 fs.writeFileSync(
   "/tmp/justmcp-add-servers.json",
   JSON.stringify({ written: written.length, skips, scanned: candidates.length }, null, 2),

@@ -1,0 +1,19 @@
+{
+  "name": "Google Business Profile by Sprites",
+  "repo": "https://github.com/sprites-ai/google-business-profile-mcp-server",
+  "summary_en": "Look up google Business Profile for AI agents: per-location performance, listing fixes and posts.",
+  "categories": [
+    "ecommerce-sourcing"
+  ],
+  "tasks": [
+    "product research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.sprites.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sprites/google-business-profile"
+}

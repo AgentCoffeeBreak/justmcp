@@ -1,0 +1,19 @@
+{
+  "name": "Timefire",
+  "repo": "https://github.com/timefire-ai/timefire-plugin",
+  "summary_en": "Search timefire's public record of AI stock forecasts: graded books, track record and proof.",
+  "categories": [
+    "finance-crypto"
+  ],
+  "tasks": [
+    "market data"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.timefire.ai/mcp/"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.timefire/record"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "miru-code",
+  "repo": "https://github.com/takara-ai/miru-code",
+  "summary_en": "Look up hybrid semantic and keyword code search for coding agents.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@takara-ai/miru-code",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@takara-ai/miru-code"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.takara/miru"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Search Console (Sprites)",
+  "repo": "https://github.com/sprites-ai/google-search-console-mcp-server",
+  "summary_en": "Read Search Console queries, clicks and positions, and inspect URLs for indexing.",
+  "categories": [
+    "seo-keywords"
+  ],
+  "tasks": [
+    "keyword research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.sprites.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sprites/search-console"
+}

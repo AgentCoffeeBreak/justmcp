@@ -1,0 +1,19 @@
+{
+  "name": "Taskfolk",
+  "repo": "https://github.com/taskfolk/mcp",
+  "summary_en": "Look up project management for teams and their AI agents.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://taskfolk.ai/api/mcp/v1"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.taskfolk/mcp"
+}

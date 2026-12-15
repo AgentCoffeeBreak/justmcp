@@ -1,0 +1,19 @@
+{
+  "name": "TargetWise — B2B Prospecting & Enrichment",
+  "repo": "https://github.com/sens663/targetwise-mcp",
+  "summary_en": "Find companies and B2B contacts, enrich profiles, and look up work emails and business phones.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://targetwise.ai/api/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.targetwise/targetwise"
+}

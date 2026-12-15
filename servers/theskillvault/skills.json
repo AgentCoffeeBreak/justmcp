@@ -1,0 +1,19 @@
+{
+  "name": "TheSkillVault",
+  "repo": "https://github.com/TheSkillVault/theskillvault-mcp",
+  "summary_en": "Search and fetch vibe-coding Agent Skills (SKILL.md files) and prompts from TheSkillVault library.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://theskillvault.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.theskillvault/skills"
+}

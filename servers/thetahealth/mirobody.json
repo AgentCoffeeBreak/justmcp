@@ -1,0 +1,23 @@
+{
+  "name": "Mirobody",
+  "repo": "https://github.com/thetahealth/mirobody",
+  "summary_en": "Look up lab results to LOINC codes and UCUM units, symptoms and diagnoses to ICPC-3.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "mirobody",
+    "command": "uvx",
+    "args": [
+      "mirobody"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.thetahealth/mirobody"
+}

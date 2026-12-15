@@ -1,0 +1,19 @@
+{
+  "name": "Togo AI",
+  "repo": "https://github.com/togohq/plugins",
+  "summary_en": "Query product analytics your coding agent can set up, read and govern.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.togohq.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.togohq/togo"
+}

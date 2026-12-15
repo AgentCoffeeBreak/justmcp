@@ -1,0 +1,19 @@
+{
+  "name": "ScreenWeaver",
+  "repo": "https://github.com/OUTERFRAME-STUDIO/screenweaver-mcp",
+  "summary_en": "Generate screenplay and storyboard in your AI assistant: import scripts, edit scenes, build shots.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://app.screenweaver.ai/api/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.screenweaver/screenweaver"
+}

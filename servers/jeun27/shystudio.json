@@ -1,0 +1,19 @@
+{
+  "name": "Shystudio Video Editor",
+  "repo": "https://github.com/jeun27/shystudio-mcp",
+  "summary_en": "Generate clean up video speech, remove background noise, add captions and export.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://shystudio.ai/app/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.shystudio/shystudio"
+}

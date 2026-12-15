@@ -1,0 +1,19 @@
+{
+  "name": "LegalSearch",
+  "repo": "https://github.com/Roop-World/LegalSearch",
+  "summary_en": "Look up public Indian legal search MCP for Roop judgments, statutes, and corpus grounding.",
+  "categories": [
+    "research-knowledge"
+  ],
+  "tasks": [
+    "reference lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.roopslaw.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.roopslaw/legalsearch"
+}

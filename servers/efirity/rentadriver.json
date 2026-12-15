@@ -1,0 +1,20 @@
+{
+  "name": "RentADriver",
+  "repo": "https://github.com/efirity/rentadriver-integrations",
+  "summary_en": "Look up book real same-day package deliveries with vetted drivers: quote, book, track, proof of delivery.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.rentadriver.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.rentadriver/rentadriver",
+  "subfolder": "mcp"
+}

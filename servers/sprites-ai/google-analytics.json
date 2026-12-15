@@ -1,0 +1,19 @@
+{
+  "name": "Google Analytics 4 (Sprites)",
+  "repo": "https://github.com/sprites-ai/google-analytics-mcp-server",
+  "summary_en": "Look up ask GA4 about sessions, conversions and revenue by channel from your AI client.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.sprites.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sprites/google-analytics"
+}

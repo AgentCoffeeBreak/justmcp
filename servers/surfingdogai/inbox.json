@@ -1,0 +1,19 @@
+{
+  "name": "Surfing Dog Inbox",
+  "repo": "https://github.com/surfingdogai/inbox",
+  "summary_en": "Look up message, ask for a quote or book a call with Surfing Dog, through its open-source inbox.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://inbox.surfingdog.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.surfingdog/inbox"
+}

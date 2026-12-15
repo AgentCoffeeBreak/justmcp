@@ -1,0 +1,19 @@
+{
+  "name": "RocketList",
+  "repo": "https://github.com/rocketlist-ai/startup-jobs",
+  "summary_en": "Search current startup jobs and hiring companies through RocketList's public read-only data.",
+  "categories": [
+    "leads-companies-jobs"
+  ],
+  "tasks": [
+    "company research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://rocketlist.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.rocketlist/rocketlist"
+}

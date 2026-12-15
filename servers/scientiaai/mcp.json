@@ -1,0 +1,24 @@
+{
+  "name": "Textile Designer AI",
+  "repo": "https://github.com/ScientiaAI/textile-designer-ai-claude",
+  "summary_en": "Look up textile design AI: print-ready upscaling, seamless repeats, colourways, screen separation.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@textile-designer-ai/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@textile-designer-ai/mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.textile-designer/mcp"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Telenow — AI Phone Calls & Voice Agents",
+  "repo": "https://github.com/TelenowAI/Telenow-AI-MCP",
+  "summary_en": "Look up place phone calls, run calling campaigns and build voice agents from your own Telenow numbers.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.telenow.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.telenow/telenow"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Tegas AI",
+  "repo": "https://github.com/ITtegasai/tegas-mcp",
+  "summary_en": "Generate aI video generator: turns an idea or product photo into a video with voice, music and subtitles.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.tegas.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.tegas/video"
+}

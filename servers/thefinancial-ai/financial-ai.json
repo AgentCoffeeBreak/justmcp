@@ -1,0 +1,19 @@
+{
+  "name": "Financial AI®",
+  "repo": "https://github.com/thefinancial-ai/financial-ai",
+  "summary_en": "Look up financial research, forecasts, stock screens and strategy backtests from thefinancial.ai.",
+  "categories": [
+    "finance-crypto"
+  ],
+  "tasks": [
+    "market data"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://thefinancial.ai/api/finai-mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.thefinancial/financial-ai"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Tokenomat Account",
+  "repo": "https://github.com/Tokenomat-ai/mcp",
+  "summary_en": "Read-only Tokenomat account tools: balance, LLM prices, usage by key, bills, cost estimates.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://tokenomat.ai/api/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.tokenomat/account"
+}

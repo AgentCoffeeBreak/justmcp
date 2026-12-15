@@ -1,0 +1,19 @@
+{
+  "name": "ref-tools-mcp",
+  "repo": "https://github.com/ref-tools/ref-tools-mcp",
+  "summary_en": "Look up provide your AI coding tools with token-efficient access to up-to-date technical documentation for….",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://server.smithery.ai/@ref-tools/ref-tools-mcp/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.smithery/ref-tools-ref-tools-mcp"
+}

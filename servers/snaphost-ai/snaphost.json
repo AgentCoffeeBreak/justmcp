@@ -1,0 +1,19 @@
+{
+  "name": "SnapHost",
+  "repo": "https://github.com/snaphost-ai/snaphost",
+  "summary_en": "Send a live, private link to a client from Claude.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://app.snaphost.ai/api/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.snaphost/snaphost"
+}

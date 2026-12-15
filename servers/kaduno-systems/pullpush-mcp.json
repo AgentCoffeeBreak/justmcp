@@ -1,0 +1,24 @@
+{
+  "name": "pullpush-mcp",
+  "repo": "https://github.com/Kaduno-systems/pullpush-mcp",
+  "summary_en": "Sync connect any two APIs and keep them in sync — 50 MCP tools with shadow previews and diagnostics.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "kaduno-pullpush-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "kaduno-pullpush-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.pullpush/pullpush-mcp"
+}

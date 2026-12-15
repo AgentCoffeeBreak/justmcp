@@ -1,0 +1,19 @@
+{
+  "name": "ProductNow",
+  "repo": "https://github.com/ProductNowAI/productnow-mcp",
+  "summary_en": "Look up connect AI agents to ProductNow's context engine to search, create, review, and act.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.productnow-prod.com/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.productnow/productnow"
+}

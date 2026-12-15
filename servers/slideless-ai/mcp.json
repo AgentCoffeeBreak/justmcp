@@ -1,0 +1,19 @@
+{
+  "name": "Slideless",
+  "repo": "https://github.com/slideless-ai/mcp",
+  "summary_en": "List, share, upload, and manage Slideless HTML presentations from any MCP host.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.slideless.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.slideless/mcp"
+}

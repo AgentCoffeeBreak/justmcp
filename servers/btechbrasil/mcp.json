@@ -1,0 +1,19 @@
+{
+  "name": "ragjur-mcp",
+  "repo": "https://github.com/btechbrasil/ragjur-mcp",
+  "summary_en": "Search brazilian legal search and jurimetria: 115M+ court decisions from 90+ courts across 14 MCP tools.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.ragjur.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.ragjur/mcp"
+}

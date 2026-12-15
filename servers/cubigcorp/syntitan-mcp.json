@@ -1,0 +1,19 @@
+{
+  "name": "syntitan-mcp",
+  "repo": "https://github.com/cubigcorp/syntitan-mcp",
+  "summary_en": "Look up aI-Ready Data Platform that fills the missing layer between data management and AI execution.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.syntitan.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.syntitan/syntitan-mcp"
+}

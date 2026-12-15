@@ -1,0 +1,19 @@
+{
+  "name": "Google Ads (Sprites)",
+  "repo": "https://github.com/sprites-ai/google-ads-mcp-server",
+  "summary_en": "Read and change Google Ads campaigns, keywords and budgets.",
+  "categories": [
+    "social-content"
+  ],
+  "tasks": [
+    "social content research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.sprites.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sprites/google-ads"
+}

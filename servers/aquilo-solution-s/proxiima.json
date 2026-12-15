@@ -1,0 +1,19 @@
+{
+  "name": "Proxiima",
+  "repo": "https://github.com/Aquilo-Solution-S/proxiima-plugin",
+  "summary_en": "Sync agentic memory shared across all your AI tools — source-grounded, EU-hosted, to start.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://app.proxiima.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.proxiima.app/proxiima"
+}

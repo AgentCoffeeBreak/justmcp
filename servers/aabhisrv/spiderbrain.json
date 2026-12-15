@@ -1,0 +1,25 @@
+{
+  "name": "Spiderbrain",
+  "repo": "https://github.com/aabhisrv/Spiderbrain.ai-Coremind",
+  "summary_en": "Look up deterministic context layer for your codebase: change impact, blast radius, answers with receipts.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "spiderbrain",
+    "command": "npx",
+    "args": [
+      "-y",
+      "spiderbrain"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.spiderbrain/spiderbrain",
+  "subfolder": "spiderbrain"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "SlashML (/ ml) Persistent Agent Memory, Redaction & Code",
+  "repo": "https://github.com/slashml-ai/ml-memory",
+  "summary_en": "Sync persistent memory, inline redaction, per-agent access, and code localization for AI agents.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.slashml.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.slashml/ml-memory"
+}

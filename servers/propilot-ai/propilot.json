@@ -1,0 +1,19 @@
+{
+  "name": "Propilot",
+  "repo": "https://github.com/propilot-ai/propilot-skill",
+  "summary_en": "Look up verified public data for Chile & LatAm: companies, finance, meds, housing, jobs & macro via MCP.",
+  "categories": [
+    "leads-companies-jobs"
+  ],
+  "tasks": [
+    "company research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://propilot.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.propilot/propilot"
+}

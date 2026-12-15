@@ -1,0 +1,19 @@
+{
+  "name": "RoboLedger",
+  "repo": "https://github.com/RoboFinSystems/robosystems",
+  "summary_en": "Look up general ledger built on RoboSystems: close, consolidation, schedules, bank feeds, reconciliations.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.robosystems.ai/v1/mcp/roboledger"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.robosystems/roboledger"
+}

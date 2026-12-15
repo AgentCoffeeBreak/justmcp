@@ -1,0 +1,19 @@
+{
+  "name": "Say It Again",
+  "repo": "https://github.com/sayitagainai/mcp",
+  "summary_en": "Generate aI UGC videos of your store's products: read a product, write 3 scripts, make the video.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://app.sayitagain.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sayitagain/sayitagain"
+}

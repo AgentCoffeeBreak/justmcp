@@ -1,0 +1,19 @@
+{
+  "name": "blog-mcp",
+  "repo": "https://github.com/radixia/blog-mcp",
+  "summary_en": "Search and read the Radixia blog (enterprise AI, cloud, open source) via MCP.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.radixia.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.radixia/blog"
+}

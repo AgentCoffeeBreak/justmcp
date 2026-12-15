@@ -1,0 +1,19 @@
+{
+  "name": "Povver — Strength Training",
+  "repo": "https://github.com/bvatech/povver-mcp",
+  "summary_en": "Look up your strength-training data for any AI assistant: workouts, progress, muscle volume, routines.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.povver.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.povver/mcp-server"
+}

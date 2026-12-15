@@ -1,0 +1,24 @@
+{
+  "name": "Relay Cut",
+  "repo": "https://github.com/missiver/relay-cut-mcp",
+  "summary_en": "Drive the Relay Cut desktop video editor: timeline edits, captions, sound, color and export.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "relay-cut-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "relay-cut-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.relaycut/relay-cut"
+}

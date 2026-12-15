@@ -1,0 +1,24 @@
+{
+  "name": "Taasky Common ground",
+  "repo": "https://github.com/taasky/taasky",
+  "summary_en": "Look up coding agents (Claude Code, Codex) reach shared understanding: findings agreed, disputed or open.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@taasky/taasky",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@taasky/taasky"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.taasky/common-ground"
+}

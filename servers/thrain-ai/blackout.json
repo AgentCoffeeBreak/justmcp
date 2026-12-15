@@ -1,0 +1,24 @@
+{
+  "name": "blackout-pdf",
+  "repo": "https://github.com/thrain-ai/blackout-pdf",
+  "summary_en": "Look up permanent local PDF redaction: text is removed and verified gone, not covered.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@thrain/blackout-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@thrain/blackout-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.thrain/blackout"
+}

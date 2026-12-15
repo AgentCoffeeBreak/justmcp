@@ -1,0 +1,19 @@
+{
+  "name": "Teammates.ai",
+  "repo": "https://github.com/Teammates-AI/ai-teammates",
+  "summary_en": "Look up aI teammates that build, staff, and autonomously run your business on one shared company brain.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api-hq.teammates.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.teammates/workforce"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Sessionist",
+  "repo": "https://github.com/sessionist/sessionist",
+  "summary_en": "Look up debug AI agents from local OpenTelemetry traces: each run's exact prompts, replies and tool results.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "sessionist",
+    "command": "npx",
+    "args": [
+      "-y",
+      "sessionist"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sessionist/sessionist"
+}

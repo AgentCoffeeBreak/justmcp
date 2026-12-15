@@ -1,0 +1,19 @@
+{
+  "name": "QuillHub",
+  "repo": "https://github.com/Tim-nocode/quillhub-mcp",
+  "summary_en": "Look up meeting transcripts for AI agents: search calls, read who said what, transcribe files and links.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.quillhub.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.quillhub/mcp"
+}

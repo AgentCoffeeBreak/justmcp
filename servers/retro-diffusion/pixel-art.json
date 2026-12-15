@@ -1,0 +1,19 @@
+{
+  "name": "Retro Diffusion Pixel Art & Low-Poly 3D",
+  "repo": "https://github.com/Retro-Diffusion/retro-diffusion-mcp",
+  "summary_en": "Look up pixel art sprites, animations, tilesets, Retro Craft & Low-Poly 3D models via OAuth 2.1 MCP.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.retrodiffusion.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.retrodiffusion/pixel-art"
+}

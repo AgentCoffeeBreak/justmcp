@@ -1,0 +1,19 @@
+{
+  "name": "Searcher OS",
+  "repo": "https://github.com/Searcher-OS/searcher-os-mcp",
+  "summary_en": "Look up aI agent access to your Searcher OS deal feed, pipeline, buy boxes, CIM analysis, and broker CRM.",
+  "categories": [
+    "leads-companies-jobs"
+  ],
+  "tasks": [
+    "company research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://searcheros.ai/api/mcp/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.searcheros/searcher-os"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Syntropi O++",
+  "repo": "https://github.com/Syntropi-ai/o-plus-plus-mcp",
+  "summary_en": "Look up private Spaces, versioned knowledge, reusable skills, Community methods and optional scoped agents.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://agent.syntropi.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.syntropi/o-plus-plus"
+}

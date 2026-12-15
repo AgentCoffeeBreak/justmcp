@@ -1,0 +1,19 @@
+{
+  "name": "runx",
+  "repo": "https://github.com/runxhq/runx",
+  "summary_en": "Look up governed runtime for agent skills.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.runx.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.runx/runx"
+}

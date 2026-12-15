@@ -1,0 +1,24 @@
+{
+  "name": "Raven",
+  "repo": "https://github.com/rhinocap/raven-mcp",
+  "summary_en": "Look up design intelligence for coding agents: audits, design systems, and a taste profile agents consult.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "raven-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "raven-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.ravenmcp/raven-mcp"
+}

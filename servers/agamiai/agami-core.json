@@ -1,0 +1,24 @@
+{
+  "name": "Agami",
+  "repo": "https://github.com/AgamiAI/agami-core",
+  "summary_en": "Look up governed semantic model for AI-to-database access.",
+  "categories": [
+    "databases-analytics"
+  ],
+  "tasks": [
+    "database query",
+    "sql"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "agami-core",
+    "command": "uvx",
+    "args": [
+      "agami-core"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.agami/agami-core"
+}

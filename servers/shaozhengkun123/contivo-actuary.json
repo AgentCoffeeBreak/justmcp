@@ -1,0 +1,19 @@
+{
+  "name": "insurance-actuary-mcp",
+  "repo": "https://github.com/shaozhengkun123/insurance-actuary-mcp",
+  "summary_en": "Look up contivo 精算师：《精算制度汇编5.0》225份中国保险监管文件的检索与原文服务：按关键词返回相关文件、要点、关键数字、发文字号与效力状态。.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://contivo-actuary.supersubject.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.supersubject/contivo-actuary"
+}

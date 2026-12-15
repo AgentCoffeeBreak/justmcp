@@ -1,0 +1,19 @@
+{
+  "name": "Spala Public MCP",
+  "repo": "https://github.com/spala-ai/spala-public-mcp",
+  "summary_en": "Look up discovery, OAuth, project operations, and exact project MCP handoff for Spala backend projects.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.spala.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.spala/public-mcp"
+}

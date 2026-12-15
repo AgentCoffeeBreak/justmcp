@@ -1,0 +1,19 @@
+{
+  "name": "Scoutfly",
+  "repo": "https://github.com/scoutfly/mcp",
+  "summary_en": "Look up recruiting workspace: candidates and jobs from your ATS, call transcripts.",
+  "categories": [
+    "leads-companies-jobs"
+  ],
+  "tasks": [
+    "company research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://app.scoutfly.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.scoutfly/scoutfly"
+}

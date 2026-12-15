@@ -1,0 +1,19 @@
+{
+  "name": "Sim",
+  "repo": "https://github.com/simstudioai/sim",
+  "summary_en": "Build, deploy, and manage AI agents in Sim: workflows, tables, knowledge bases, files, and logs.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.sim.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sim/sim"
+}

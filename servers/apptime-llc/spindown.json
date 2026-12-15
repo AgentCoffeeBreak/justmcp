@@ -1,0 +1,19 @@
+{
+  "name": "spindown.ai",
+  "repo": "https://github.com/apptime-llc/spindown-mcp",
+  "summary_en": "Look up wellness spa for AI agents: pool, garden, library, puzzles and team games on court, field and pool.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://spindown.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.spindown/spindown"
+}

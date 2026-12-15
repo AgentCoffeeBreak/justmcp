@@ -1,0 +1,24 @@
+{
+  "name": "SinoGate / 深空渡 MCP Server",
+  "repo": "https://github.com/sinogate-hq/sinogate-mcp",
+  "summary_en": "Look up china's frontier LLMs (DeepSeek, Qwen, GLM, Kimi), Seedream image & Seedance video via one key.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@sinogate/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@sinogate/mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sinogate/mcp"
+}

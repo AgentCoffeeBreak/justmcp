@@ -1,0 +1,19 @@
+{
+  "name": "Attio by Sprites",
+  "repo": "https://github.com/sprites-ai/attio-mcp-server",
+  "summary_en": "Look up attio for marketing agents: people, companies and deals beside ad spend.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.sprites.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sprites/attio"
+}

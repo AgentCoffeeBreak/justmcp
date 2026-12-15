@@ -1,0 +1,19 @@
+{
+  "name": "saastoolkit-mcp",
+  "repo": "https://github.com/iannaylor/saastoolkit-mcp",
+  "summary_en": "Turn website visitors into paying customers, and let AI run chat, contacts, email and funnels.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.saastoolkit.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.saastoolkit/mcp"
+}

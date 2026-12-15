@@ -1,0 +1,19 @@
+{
+  "name": "Stav",
+  "repo": "https://github.com/stavhq/customer-skills",
+  "summary_en": "Look up eU-sovereign AI gateway: find models, set where requests run, manage keys and costs.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://stav.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.stav/stav"
+}

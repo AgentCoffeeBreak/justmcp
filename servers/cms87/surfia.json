@@ -1,0 +1,19 @@
+{
+  "name": "Surfia",
+  "repo": "https://github.com/CMS87/surfia-mcp",
+  "summary_en": "Look up connect an AI agent to a Surfia business.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://app.surfia.ai/api/agent/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.surfia/surfia"
+}

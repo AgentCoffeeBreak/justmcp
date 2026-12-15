@@ -1,0 +1,19 @@
+{
+  "name": "Seedara",
+  "repo": "https://github.com/seedara-ai/seedara-mcp",
+  "summary_en": "Generate aI video, image and audio generation with 140+ AI models from any MCP agent.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://seedara.ai/api/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.seedara/mcp"
+}

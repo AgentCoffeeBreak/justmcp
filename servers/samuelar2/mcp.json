@@ -1,0 +1,24 @@
+{
+  "name": "sentvia-mcp",
+  "repo": "https://github.com/samuelar2/sentvia-mcp",
+  "summary_en": "Manage email for AI agents: inboxes, send/reply/forward, search, threads, webhooks — 21 SentVia tools.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "sentvia-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "sentvia-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sentvia/mcp"
+}

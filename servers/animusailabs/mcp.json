@@ -1,0 +1,19 @@
+{
+  "name": "Sozee",
+  "repo": "https://github.com/AnimusAILabs/sozee-mcp-plugins",
+  "summary_en": "Generate make photos and video of your AI character, schedule posts and read results in a Sozee account.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.sozee.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sozee/mcp"
+}

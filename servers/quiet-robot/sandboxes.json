@@ -1,0 +1,20 @@
+{
+  "name": "Quiet Robot Sandboxes",
+  "repo": "https://github.com/quiet-robot/sandboxes-sdk",
+  "summary_en": "Look up firecracker microVM sandboxes for AI agents: run code, pause, snapshot, rewind, share previews.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.quietrobot.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.quietrobot/sandboxes",
+  "subfolder": "mcp"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Realtimer",
+  "repo": "https://github.com/aryzh/realtimer-mcp",
+  "summary_en": "Read your saved Realtimer sales call transcripts and AI summaries.",
+  "categories": [
+    "leads-companies-jobs"
+  ],
+  "tasks": [
+    "company research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://realtimer.ai/api/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.realtimer/calls"
+}

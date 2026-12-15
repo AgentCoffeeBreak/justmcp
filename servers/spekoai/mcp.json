@@ -1,0 +1,19 @@
+{
+  "name": "Speko",
+  "repo": "https://github.com/SpekoAI/mcp",
+  "summary_en": "Manage Speko voice-AI agents, sessions, calls, phone numbers, knowledge bases, evals, and docs.",
+  "categories": [
+    "research-knowledge"
+  ],
+  "tasks": [
+    "reference lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.speko.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.speko/mcp"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "TensorFeed x402 Base Reader",
+  "repo": "https://github.com/RipperMercs/tensorfeed-x402-base-mcp",
+  "summary_en": "Read-only Base mainnet reader.",
+  "categories": [
+    "finance-crypto"
+  ],
+  "tasks": [
+    "market data"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@tensorfeed/x402-base-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@tensorfeed/x402-base-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.tensorfeed/x402-base-mcp"
+}

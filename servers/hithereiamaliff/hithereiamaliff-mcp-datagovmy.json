@@ -1,0 +1,20 @@
+{
+  "name": "mcp-datagovmy",
+  "repo": "https://github.com/hithereiamaliff/mcp-datagovmy",
+  "summary_en": "Look up this MCP server provides seamless access to Malaysia's government open data, including datasets, w….",
+  "categories": [
+    "databases-analytics"
+  ],
+  "tasks": [
+    "database query",
+    "sql"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://server.smithery.ai/@hithereiamaliff/mcp-datagovmy/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.smithery/hithereiamaliff-mcp-datagovmy"
+}

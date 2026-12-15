@@ -1,0 +1,19 @@
+{
+  "name": "bgg-mcp",
+  "repo": "https://github.com/kkjdaniel/bgg-mcp",
+  "summary_en": "Look up bGG MCP provides access to the BoardGameGeek API through the Model Context Protocol, enabling retr….",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://server.smithery.ai/@kkjdaniel/bgg-mcp/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.smithery/kkjdaniel-bgg-mcp"
+}

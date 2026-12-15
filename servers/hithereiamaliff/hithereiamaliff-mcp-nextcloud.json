@@ -1,0 +1,19 @@
+{
+  "name": "mcp-nextcloud",
+  "repo": "https://github.com/hithereiamaliff/mcp-nextcloud",
+  "summary_en": "Look up comprehensive Model Context Protocol (MCP) server that enables AI assistants to interact with yo….",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://server.smithery.ai/@hithereiamaliff/mcp-nextcloud/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.smithery/hithereiamaliff-mcp-nextcloud"
+}

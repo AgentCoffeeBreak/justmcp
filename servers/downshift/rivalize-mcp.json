@@ -1,0 +1,24 @@
+{
+  "name": "Rivalize",
+  "repo": "https://github.com/Downshift/rivalize-mcp",
+  "summary_en": "Look up competitive intelligence for agents: competitor teardowns, pricing, ads, reviews and momentum.",
+  "categories": [
+    "social-content"
+  ],
+  "tasks": [
+    "social content research"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@rivalize/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@rivalize/mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.rivalize/rivalize-mcp"
+}

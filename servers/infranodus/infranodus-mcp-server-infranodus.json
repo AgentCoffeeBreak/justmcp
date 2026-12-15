@@ -1,0 +1,19 @@
+{
+  "name": "mcp-server-infranodus",
+  "repo": "https://github.com/infranodus/mcp-server-infranodus",
+  "summary_en": "Map text into knowledge graphs to create a structured representation of conceptual relations and t….",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://server.smithery.ai/@infranodus/mcp-server-infranodus/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.smithery/infranodus-mcp-server-infranodus"
+}

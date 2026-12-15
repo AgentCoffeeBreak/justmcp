@@ -1,0 +1,24 @@
+{
+  "name": "Tokonomix Council",
+  "repo": "https://github.com/TokonoMix/tokonomix-council-mcp",
+  "summary_en": "Look up multi-model consensus: 2-6 frontier LLMs answer, an independent judge synthesises one answer.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "tokonomix-council-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "tokonomix-council-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.tokonomix/council"
+}

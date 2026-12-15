@@ -1,0 +1,19 @@
+{
+  "name": "Tommos",
+  "repo": "https://github.com/TommosCRM/tommos-mcp",
+  "summary_en": "Manage cRM with AI agents that take B2B inquiries to a signed contract.",
+  "categories": [
+    "leads-companies-jobs"
+  ],
+  "tasks": [
+    "company research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://app.tommos.ai/api/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.tommos/tommos"
+}

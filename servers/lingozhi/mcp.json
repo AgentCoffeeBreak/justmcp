@@ -1,0 +1,24 @@
+{
+  "name": "Scenepond Studio CLI & Progressive MCP",
+  "repo": "https://github.com/lingozhi/scenepond-mcp",
+  "summary_en": "Generate progressive AI video (Seedance 2.5, HappyWan 45s), 4K image retouch & storyboard CLI + MCP.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "scenepond",
+    "command": "npx",
+    "args": [
+      "-y",
+      "scenepond"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.scenepond/mcp"
+}

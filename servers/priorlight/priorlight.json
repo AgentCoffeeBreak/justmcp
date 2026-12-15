@@ -1,0 +1,19 @@
+{
+  "name": "Priorlight",
+  "repo": "https://github.com/priorlight/priorlight-mcp",
+  "summary_en": "Search patent search reports and application drafts, with a first look.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://priorlight.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.priorlight/priorlight"
+}

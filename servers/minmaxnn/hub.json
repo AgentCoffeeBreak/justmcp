@@ -1,0 +1,19 @@
+{
+  "name": "spelunking-agent",
+  "repo": "https://github.com/minMAXnn/spelunking-agent",
+  "summary_en": "Look up structure for hard AI decisions, and a human to escalate to when the structure runs out.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://spelunking.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.spelunking/hub"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "radmail-mcp",
+  "repo": "https://github.com/radmail-ai/radmail-mcp",
+  "summary_en": "Manage email OS for agents - real-inbox search, triage, commitments, and a verifiable BEC hard-stop.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "radmail-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "radmail-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.radmail/radmail-mcp"
+}

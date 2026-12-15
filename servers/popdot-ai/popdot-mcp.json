@@ -1,0 +1,24 @@
+{
+  "name": "Popdot AI",
+  "repo": "https://github.com/popdot-ai/popdot-mcp",
+  "summary_en": "Look up rent verified subdomains by the hour, day, or month.",
+  "categories": [
+    "finance-crypto"
+  ],
+  "tasks": [
+    "market data"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "popdot-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "popdot-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.popdot/popdot-mcp"
+}

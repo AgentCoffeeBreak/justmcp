@@ -1,0 +1,24 @@
+{
+  "name": "shipeasy",
+  "repo": "https://github.com/shipeasy-ai/shipeasy",
+  "summary_en": "Look up feature flags, A/B experiments, kill switches, dynamic config & i18n — Shipeasy MCP server.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@shipeasy/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@shipeasy/mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.shipeasy/mcp"
+}

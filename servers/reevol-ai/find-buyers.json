@@ -1,0 +1,20 @@
+{
+  "name": "Reevi: find buyers, find and check suppliers",
+  "repo": "https://github.com/reevol-ai/mcp",
+  "summary_en": "Find buyers for exporters, or find factories and check a supplier before paying.",
+  "categories": [
+    "ecommerce-sourcing"
+  ],
+  "tasks": [
+    "product research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://reevi.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.reevi/find-buyers",
+  "subfolder": "servers/reevi"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Stackmint Memory",
+  "repo": "https://github.com/stackmint-ai/stackmint-memory-mcp",
+  "summary_en": "Sync shared, source-backed team memory for AI assistants, with OAuth Spaces and human sign-off.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp-memory.stackmint.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.stackmint/memory"
+}

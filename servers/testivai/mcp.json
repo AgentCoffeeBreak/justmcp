@@ -1,0 +1,25 @@
+{
+  "name": "TestivAI",
+  "repo": "https://github.com/testivai/testivai-oss",
+  "summary_en": "Look up local-first visual regression for AI agents: verdicts, diff images, explainsnapshot.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@testivai/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@testivai/mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.testiv/mcp",
+  "subfolder": "packages/mcp"
+}

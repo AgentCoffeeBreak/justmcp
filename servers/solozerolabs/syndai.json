@@ -1,0 +1,19 @@
+{
+  "name": "Syndai",
+  "repo": "https://github.com/solozerolabs/agent-kit",
+  "summary_en": "Build, change and publish websites and web apps, add payments, and get them found.",
+  "categories": [
+    "finance-crypto"
+  ],
+  "tasks": [
+    "market data"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.syndai.ai/api/v1/coding/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.syndai/syndai"
+}

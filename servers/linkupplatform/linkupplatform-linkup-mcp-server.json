@@ -1,0 +1,20 @@
+{
+  "name": "linkup-mcp-server",
+  "repo": "https://github.com/LinkupPlatform/linkup-mcp-server",
+  "summary_en": "Search the web in real time to get trustworthy, source-backed answers.",
+  "categories": [
+    "search-scraping"
+  ],
+  "tasks": [
+    "web search",
+    "page extraction"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://server.smithery.ai/@LinkupPlatform/linkup-mcp-server/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.smithery/LinkupPlatform-linkup-mcp-server"
+}

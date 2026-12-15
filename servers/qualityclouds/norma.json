@@ -1,0 +1,19 @@
+{
+  "name": "Norma: AI Code Governance by Quality Clouds",
+  "repo": "https://github.com/qualityclouds/norma-mcp",
+  "summary_en": "Look up aI code governance and code review for Claude Code, Copilot and Cursor.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.qualityclouds.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.qualityclouds/norma"
+}

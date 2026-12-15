@@ -1,0 +1,19 @@
+{
+  "name": "Quillm",
+  "repo": "https://github.com/streamfog/quillm-plugin",
+  "summary_en": "Look up dashboards, trackers and docs your agents build and keep current.",
+  "categories": [
+    "research-knowledge"
+  ],
+  "tasks": [
+    "reference lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://quillm.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.quillm/quillm"
+}

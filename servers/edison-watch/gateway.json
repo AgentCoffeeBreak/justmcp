@@ -1,0 +1,19 @@
+{
+  "name": "sealgate-mcp",
+  "repo": "https://github.com/Edison-Watch/sealgate-mcp",
+  "summary_en": "Look up mCP gateway with runtime security policy, tool-call-level control, and audit of agent actions.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.sealgate.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sealgate/gateway"
+}

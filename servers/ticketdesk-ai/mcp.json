@@ -1,0 +1,19 @@
+{
+  "name": "Ticketdesk AI",
+  "repo": "https://github.com/ticketdesk-ai/ticketdesk-chatbot",
+  "summary_en": "Manage Ticketdesk AI support tickets: create, reply, add notes, assign, tag, prioritize and close.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.ticketdesk.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.ticketdesk/mcp"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Starithm Toolkit",
+  "repo": "https://github.com/Starithm/starithm-toolkit",
+  "summary_en": "Look up astronomy & astrophysics: GRB afterglow and light-curve fits, extinction, k-corrections, plots.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "starithm-toolkit",
+    "command": "uvx",
+    "args": [
+      "starithm-toolkit"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.starithm/toolkit"
+}

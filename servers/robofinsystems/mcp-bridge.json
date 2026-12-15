@@ -1,0 +1,24 @@
+{
+  "name": "RoboSystems MCP Bridge",
+  "repo": "https://github.com/RoboFinSystems/robosystems-mcp-bridge",
+  "summary_en": "Look up one local connection for every RoboSystems graph an API key covers: books, SEC filings, subgraphs.",
+  "categories": [
+    "finance-crypto"
+  ],
+  "tasks": [
+    "market data"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@robosystems/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@robosystems/mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.robosystems/mcp-bridge"
+}

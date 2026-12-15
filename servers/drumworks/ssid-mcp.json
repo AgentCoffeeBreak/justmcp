@@ -1,0 +1,24 @@
+{
+  "name": "ssid-mcp",
+  "repo": "https://github.com/Drumworks/ssid-mcp",
+  "summary_en": "Look up router default logins, compliance index, MAC/OUI lookup.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "ssid-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "ssid-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.ssid/ssid-mcp"
+}

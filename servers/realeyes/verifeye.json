@@ -1,0 +1,19 @@
+{
+  "name": "VerifEye",
+  "repo": "https://github.com/Realeyes/VerifEye-Mcp-Server",
+  "summary_en": "Look up verifEye Face API: Identify (apparent age, emotions, attention), Onboard and Compare faces.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://verifeye-mcp-server.realeyes.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.realeyes/verifeye"
+}

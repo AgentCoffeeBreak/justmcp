@@ -1,0 +1,24 @@
+{
+  "name": "starsinger-mcp",
+  "repo": "https://github.com/jupiterspins/starsinger-mcp",
+  "summary_en": "Look up make a finished AI song with real vocals from a brief, or search and stream StarSinger's AI catalog.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "starsinger-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "starsinger-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.starsinger/starsinger-mcp"
+}

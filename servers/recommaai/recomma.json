@@ -1,0 +1,19 @@
+{
+  "name": "Recomma",
+  "repo": "https://github.com/RecommaAI/recomma",
+  "summary_en": "Look up what ChatGPT, Gemini and Google AI Overviews say about your brand, and which sources they cite.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.recomma.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.recomma/recomma"
+}

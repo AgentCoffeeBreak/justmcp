@@ -1,0 +1,19 @@
+{
+  "name": "Taskaid",
+  "repo": "https://github.com/satriahq/taskaid-plugins",
+  "summary_en": "Manage task management between you and your agents.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://taskaid.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.taskaid/taskaid"
+}

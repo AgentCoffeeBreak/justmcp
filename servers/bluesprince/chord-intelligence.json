@@ -1,0 +1,24 @@
+{
+  "name": "THIRI Chord Intelligence",
+  "repo": "https://github.com/BluesPrince/thiri-mcp",
+  "summary_en": "Look up deterministic music theory for agents: analyze, voice, reharmonize, conduct — computed, not guessed.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@bluesprincemedia/thiri-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@bluesprincemedia/thiri-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.thiri/chord-intelligence"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Send4",
+  "repo": "https://github.com/send4ai/send4-mcp-server",
+  "summary_en": "Look up ask about and change your Send4 flows, campaigns, conversations, leads and calendar.",
+  "categories": [
+    "leads-companies-jobs"
+  ],
+  "tasks": [
+    "company research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.send4.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.send4/mcp"
+}

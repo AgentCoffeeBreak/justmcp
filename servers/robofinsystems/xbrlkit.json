@@ -1,0 +1,23 @@
+{
+  "name": "xbrlkit",
+  "repo": "https://github.com/RoboFinSystems/xbrlkit",
+  "summary_en": "Read SEC EDGAR and XBRL filings with an AI: 23 tools over the filing itself.",
+  "categories": [
+    "finance-crypto"
+  ],
+  "tasks": [
+    "market data"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "xbrlkit",
+    "command": "uvx",
+    "args": [
+      "xbrlkit"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.robosystems/xbrlkit"
+}

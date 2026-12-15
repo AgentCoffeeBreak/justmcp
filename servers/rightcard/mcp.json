@@ -1,0 +1,24 @@
+{
+  "name": "RightCard",
+  "repo": "https://github.com/rightcard/rightcard-mcp",
+  "summary_en": "Look up which of your credit cards to use at any store, from verified bank data.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "rightcard-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "rightcard-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.rightcard/mcp"
+}

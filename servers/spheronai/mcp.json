@@ -1,0 +1,19 @@
+{
+  "name": "Spheron",
+  "repo": "https://github.com/spheronai/spheron-mcp",
+  "summary_en": "Deploy and manage GPU VMs and the Agent GPU Sandbox on Spheron, with per-connection spend limits.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://connect.spheron.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.spheron/mcp"
+}

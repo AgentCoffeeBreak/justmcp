@@ -1,0 +1,19 @@
+{
+  "name": "Selda",
+  "repo": "https://github.com/Selda-AI/Selda-mcp-docs",
+  "summary_en": "Find customers, research each one and draft the outreach.",
+  "categories": [
+    "leads-companies-jobs"
+  ],
+  "tasks": [
+    "company research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.selda.ai/api/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.selda/selda"
+}

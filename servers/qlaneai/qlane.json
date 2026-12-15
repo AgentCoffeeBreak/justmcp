@@ -1,0 +1,19 @@
+{
+  "name": "Qlane",
+  "repo": "https://github.com/qlaneai/agent-plugin",
+  "summary_en": "Control aI QA that runs your app in a browser on every pull request: projects, test targets, test cases.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.qlane.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.qlane/qlane"
+}

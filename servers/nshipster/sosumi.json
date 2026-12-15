@@ -1,0 +1,24 @@
+{
+  "name": "Sosumi",
+  "repo": "https://github.com/NSHipster/sosumi.ai",
+  "summary_en": "Search and read Apple developer documentation, HIG, and WWDC transcripts as Markdown.",
+  "categories": [
+    "research-knowledge"
+  ],
+  "tasks": [
+    "reference lookup"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@nshipster/sosumi",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@nshipster/sosumi"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sosumi/sosumi"
+}

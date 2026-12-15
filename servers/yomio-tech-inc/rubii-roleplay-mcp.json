@@ -1,0 +1,19 @@
+{
+  "name": "Rubii Story Worldbuilder & Roleplay MCP",
+  "repo": "https://github.com/YoMio-Tech-Inc/rubii-roleplay-mcp",
+  "summary_en": "Look up interactive fiction worldbuilder, Character Card V2/V3 audit, 24K memory budget & Styles/Regex MCP.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.rubii.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.rubii/rubii-roleplay-mcp"
+}

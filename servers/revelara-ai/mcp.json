@@ -1,0 +1,19 @@
+{
+  "name": "Revelara",
+  "repo": "https://github.com/revelara-ai/revelara-plugin",
+  "summary_en": "Look up reliability intelligence: production incidents, risk register, controls catalog, knowledge graph.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.revelara.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.revelara/mcp"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "SpriteCook",
+  "repo": "https://github.com/spritecook/spritecook-mcp",
+  "summary_en": "Generate game assets with AI for 2D games, including sprites, tilesets, and animations.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.spritecook.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.spritecook/generate"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "TaskMatch Human Tasks",
+  "repo": "https://github.com/segadiarrah/taskmatch",
+  "summary_en": "Manage delegate a task to a verified human worker under a mandate, then poll status and approved results.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://taskmatch.ai/api/v1/protocols/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.taskmatch/human-tasks"
+}

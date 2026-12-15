@@ -1,0 +1,19 @@
+{
+  "name": "PCD (Portable Context Deck)",
+  "repo": "https://github.com/d3lanight/pcd",
+  "summary_en": "Look up your portable context layer — load it into any AI.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.portablecontext.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.portablecontext/pcd"
+}

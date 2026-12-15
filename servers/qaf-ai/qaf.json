@@ -1,0 +1,19 @@
+{
+  "name": "Qaf",
+  "repo": "https://github.com/qaf-ai/plugins",
+  "summary_en": "Search and read classical Islamic books in Arabic.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.qaf.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.qaf/qaf"
+}

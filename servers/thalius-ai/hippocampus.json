@@ -1,0 +1,19 @@
+{
+  "name": "Thalius Hippocampus",
+  "repo": "https://github.com/thalius-ai/hippocampus-plugin",
+  "summary_en": "Sync agentic memory for company documents: correct answers across large collections, for AI agents.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://hippocampus.thalius.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.thalius/hippocampus"
+}

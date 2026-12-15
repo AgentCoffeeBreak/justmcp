@@ -1,0 +1,23 @@
+{
+  "name": "SwarmCNS",
+  "repo": "https://github.com/swarmcns/swarmcns",
+  "summary_en": "Look up agentic nervous system: Git-native coordination layer and MCP server for AI agents and swarms.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "swarmcns",
+    "command": "uvx",
+    "args": [
+      "swarmcns"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.swarmcns/swarmcns"
+}

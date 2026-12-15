@@ -1,0 +1,19 @@
+{
+  "name": "StealAds",
+  "repo": "https://github.com/TheMattBerman/ads-mcp",
+  "summary_en": "Search competitor Meta ads, find winning and longest-running ads, and adapt one for your brand.",
+  "categories": [
+    "social-content"
+  ],
+  "tasks": [
+    "social content research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.stealads.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.stealads/stealads"
+}

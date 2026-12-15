@@ -1,0 +1,24 @@
+{
+  "name": "snapdiff-mcp",
+  "repo": "https://github.com/corralimited/snapdiff-mcp",
+  "summary_en": "Look up visual-diff & change-detection tools that catch agentic UI drift for coding agents.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@corralimited/snapdiff-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@corralimited/snapdiff-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.snapdiff/mcp"
+}

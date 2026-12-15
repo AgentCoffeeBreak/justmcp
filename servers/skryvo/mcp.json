@@ -1,0 +1,19 @@
+{
+  "name": "Skryvo",
+  "repo": "https://github.com/Skryvo/agent",
+  "summary_en": "Write, design and schedule social posts in your brand's voice, plus articles, emails and ads.",
+  "categories": [
+    "social-content"
+  ],
+  "tasks": [
+    "social content research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.skryvo.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.skryvo/mcp"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Rokha",
+  "repo": "https://github.com/aetherBytes/rokha-sdk",
+  "summary_en": "Search a registry of agent skills and MCP servers, then run them for real.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://rokha.ai/mcp/jsonrpc"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.rokha/rokha"
+}

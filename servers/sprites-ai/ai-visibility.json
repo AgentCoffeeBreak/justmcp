@@ -1,0 +1,19 @@
+{
+  "name": "AI Visibility (AEO / GEO) by Sprites",
+  "repo": "https://github.com/sprites-ai/ai-visibility-mcp-server",
+  "summary_en": "Look up aEO / GEO for AI agents: who ChatGPT and Perplexity cite, and answer pages that change it.",
+  "categories": [
+    "seo-keywords"
+  ],
+  "tasks": [
+    "keyword research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.sprites.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sprites/ai-visibility"
+}

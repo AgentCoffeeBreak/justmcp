@@ -1,0 +1,19 @@
+{
+  "name": "Easy!Appointments",
+  "repo": "https://github.com/qiyuanlabs-ai/easyappointments-mcp",
+  "summary_en": "Find open slots, book, move and cancel Easy!Appointments bookings, with OAuth and a call log.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://ea-mcp-demo.qiyuanlabs.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.qiyuanlabs/easyappointments"
+}

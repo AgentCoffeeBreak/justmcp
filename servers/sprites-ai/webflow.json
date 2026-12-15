@@ -1,0 +1,19 @@
+{
+  "name": "Webflow by Sprites",
+  "repo": "https://github.com/sprites-ai/webflow-mcp-server",
+  "summary_en": "Look up webflow for AI agents: researched CMS posts, page metadata and copy edits, each approved.",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.sprites.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sprites/webflow"
+}

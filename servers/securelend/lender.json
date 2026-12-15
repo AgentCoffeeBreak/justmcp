@@ -1,0 +1,19 @@
+{
+  "name": "SecureLend Underwriting",
+  "repo": "https://github.com/SecureLend/mcp-underwriting",
+  "summary_en": "Open a credit file, chase gaps, screen sanctions, draft a cited memo.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.securelend.ai/v1/lender/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.securelend/lender"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "box by Simular",
+  "repo": "https://github.com/simular-ai/box-plugin",
+  "summary_en": "Look up cloud Linux desktop for your AI: browse, click, type, read the screen and run commands.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.box.simular.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.simular/box"
+}

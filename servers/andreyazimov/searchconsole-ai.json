@@ -1,0 +1,19 @@
+{
+  "name": "SearchConsole.ai",
+  "repo": "https://github.com/AndreyAzimov/searchconsole-ai",
+  "summary_en": "Read-only Search Console analytics, URL inspection, indexing diagnostics, and sitemaps.",
+  "categories": [
+    "seo-keywords"
+  ],
+  "tasks": [
+    "keyword research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://searchconsole.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.searchconsole/searchconsole-ai"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "quran.ai",
+  "repo": "https://github.com/quran/quran-mcp",
+  "summary_en": "Look up official MCP server for Quran, translation, tafsir, grammar and interactive AI reader from quran.com.",
+  "categories": [
+    "research-knowledge"
+  ],
+  "tasks": [
+    "reference lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://quran.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.quran/mcp"
+}

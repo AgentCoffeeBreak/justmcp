@@ -1,0 +1,20 @@
+{
+  "name": "PubFi MCP",
+  "repo": "https://github.com/helixbox/pubfi-docs",
+  "summary_en": "Look up use MCP 2026-07-28 discovery or 2025-11-25 initialize to list and execute PubFi routes.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.pubfi.ai"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.pubfi/mcp",
+  "subfolder": "examples/agents/pubfi-route-tools-mcp"
+}

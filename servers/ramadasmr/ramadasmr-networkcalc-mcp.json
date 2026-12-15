@@ -1,0 +1,19 @@
+{
+  "name": "networkcalc-mcp",
+  "repo": "https://github.com/ramadasmr/networkcalc-mcp",
+  "summary_en": "Look up DNS information for any domain to troubleshoot issues and gather insights.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://server.smithery.ai/@ramadasmr/networkcalc-mcp/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.smithery/ramadasmr-networkcalc-mcp"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "ISZ Shiwake AI (Japanese tax & accounting)",
+  "repo": "https://github.com/iszgroup/shiwake-ai-mcp",
+  "summary_en": "Look up japanese tax & accounting: year-end adjustment, account titles, invoice numbers, consumption tax.",
+  "categories": [
+    "finance-crypto"
+  ],
+  "tasks": [
+    "market data"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "shiwake-ai-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "shiwake-ai-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.shiwake/mcp"
+}

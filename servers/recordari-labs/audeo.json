@@ -1,0 +1,20 @@
+{
+  "name": "Audeo by Recordari",
+  "repo": "https://github.com/recordari-labs/recordari-mcp",
+  "summary_en": "Look up transcribes calls, meetings and messages, and delivers structured conversation data over MCP.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.recordari.ai/api/v1/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.recordari/audeo",
+  "subfolder": "audeo"
+}

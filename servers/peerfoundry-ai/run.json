@@ -1,0 +1,25 @@
+{
+  "name": "PeerFoundry Run",
+  "repo": "https://github.com/peerfoundry-ai/run-workspace",
+  "summary_en": "Look up persistent Python and JS workspace for agents.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@peerfoundry/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@peerfoundry/mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.peerfoundry/run",
+  "subfolder": "packages/mcp"
+}

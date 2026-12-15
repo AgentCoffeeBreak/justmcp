@@ -1,0 +1,19 @@
+{
+  "name": "SkillSafe",
+  "repo": "https://github.com/skillsafe/skillsafe-plugin",
+  "summary_en": "Search the SkillSafe registry of security-scanned agent skills and scan skill files for risks.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.skillsafe.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.skillsafe/skillsafe"
+}

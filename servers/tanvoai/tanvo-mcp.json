@@ -1,0 +1,24 @@
+{
+  "name": "Tanvo",
+  "repo": "https://github.com/tanvoai/tanvo-mcp",
+  "summary_en": "Generate aI photo, video and song apps plus image, video and music generation on Tanvo (tanvo.ai).",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "media lookup"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "tanvo-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "tanvo-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.tanvo/tanvo-mcp"
+}

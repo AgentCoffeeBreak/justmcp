@@ -1,0 +1,23 @@
+{
+  "name": "engrava-mcp",
+  "repo": "https://github.com/sovantica/engrava-mcp",
+  "summary_en": "Look up mindQL queries, hybrid search, and a thought graph - read/write memory for AI agents.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "engrava-mcp",
+    "command": "uvx",
+    "args": [
+      "engrava-mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sovantica/engrava"
+}

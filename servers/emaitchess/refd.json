@@ -1,0 +1,19 @@
+{
+  "name": "refd",
+  "repo": "https://github.com/emaitchess/refd",
+  "summary_en": "Read AI search visibility, competitors, and citations from refd; manage tracked prompts.",
+  "categories": [
+    "seo-keywords"
+  ],
+  "tasks": [
+    "keyword research"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.refd.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.refd/refd"
+}

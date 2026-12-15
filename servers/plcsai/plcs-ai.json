@@ -1,0 +1,19 @@
+{
+  "name": "PLCs.ai",
+  "repo": "https://github.com/PLCsai/plcs-ai-mcp",
+  "summary_en": "Query Allen-Bradley, Siemens and CODESYS V3 PLC projects, live tags and analyses in plain English.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.plcs.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.plcs/plcs-ai"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Swarmnest",
+  "repo": "https://github.com/swarmnest/swarmnest-mcp",
+  "summary_en": "Search AI agent tools, MCP servers and Skills.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://swarmnest.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.swarmnest/mcp"
+}

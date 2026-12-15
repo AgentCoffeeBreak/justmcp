@@ -1,0 +1,19 @@
+{
+  "name": "sharepa",
+  "repo": "https://github.com/kirnski/sharepa-mcp",
+  "summary_en": "Look up put chat-built pages online with your own address, forms, calendar bookings, password and stats.",
+  "categories": [
+    "productivity"
+  ],
+  "tasks": [
+    "documents and calendar"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://app.sharepa.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.sharepa/sharepa"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Rithmo",
+  "repo": "https://github.com/Rithmo-Inc/rithmo-mcp-examples",
+  "summary_en": "Look up aI agent governance with resolved business context, current decisions, provenance, and supersession.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://app.rithmo.ai/api/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.rithmo/rithmo"
+}

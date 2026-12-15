@@ -1,0 +1,19 @@
+{
+  "name": "yarrow",
+  "repo": "https://github.com/shaozhengkun123/yarrow",
+  "summary_en": "Look up contivo 占卜师：蓍草易经与塔罗解读服务。Sources first.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://contivo-oracle.supersubject.ai/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.supersubject/contivo-oracle"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "PostHero",
+  "repo": "https://github.com/a007mr/posthero-mcp",
+  "summary_en": "Look up postHero MCP server — schedule and publish social media posts from any MCP-compatible AI tool.",
+  "categories": [
+    "other"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@posthero/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@posthero/mcp"
+    ]
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.posthero/posthero"
+}

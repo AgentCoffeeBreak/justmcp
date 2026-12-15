@@ -1,0 +1,19 @@
+{
+  "name": "SlashML (/ ml) Embodied Robotics Trajectory Memory",
+  "repo": "https://github.com/slashml-ai/slashml-robotics",
+  "summary_en": "Sync sub-millisecond 7-DoF trajectory episode memory and kinematic safety gates for robotics.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "developer tools"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://api.slashml.ai/robotics/mcp"
+  },
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-15",
+  "registry_name": "ai.slashml/slashml-robotics"
+}
