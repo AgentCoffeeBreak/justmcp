@@ -14,6 +14,8 @@ import { alternativePath, categoryPath, collectionPath, comparePath, guidePath, 
 import { relatedSkillsForListing } from "../content/skill-mcp-links.ts";
 import { compactJsonLd, faqJsonLd, howToJsonLd, softwareAppJsonLd } from "../lib/jsonld.ts";
 import { TAVILY_DOC_TOOLS, TAVILY_DOCS, TAVILY_LOCAL, TAVILY_RELATED_IDS, TAVILY_REMOTE, TAVILY_REMOTE_COMMANDS } from "../content/tavily-page.ts";
+import { FETCH_DOCKER, FETCH_PIP, FETCH_PYTHON, FETCH_README, FETCH_RELATED_IDS, FETCH_UVX, FETCH_UVX_CONFIG } from "../content/fetch-page.ts";
+import { SONGWRITER_DOCS, SONGWRITER_README, SONGWRITER_REGISTRY, SONGWRITER_URL } from "../content/songwriter.ts";
 import { fetchLead, metaDescription, serverAnswer, serverPageDescription, serverPageHeading, serverPageLead, serverPageTitle } from "../lib/titles.ts";
 import { siteCollections } from "../content/collections.ts";
 import { GUIDES } from "../content/guides.ts";
@@ -175,6 +177,14 @@ const taskLinks = siteCollections().filter((collection) => collection.members.so
 const sameCategory = related.filter((item) => item.owner !== server.owner || item.slug !== server.slug).slice(0, 4);
 const hubLinks = hubsForServer(server);
 const tavilyPage = server.owner === "tavily-ai" && server.slug === "tavily-mcp";
+const songwriterPage = server.owner === "onkasolutions" && server.slug === "songwriter";
+const fetchRelated = fetchPage
+  ? FETCH_RELATED_IDS.flatMap((id) => {
+      const [owner, slug] = id.split("/");
+      const match = allListings().find((item) => item.owner === owner && item.slug === slug && item.indexable);
+      return match ? [match] : [];
+    })
+  : [];
 const tavilyRelated = tavilyPage
   ? TAVILY_RELATED_IDS.flatMap((id) => {
       const [owner, slug] = id.split("/");
@@ -213,6 +223,54 @@ const tavilyRelated = tavilyPage
     </p>
   ) : (
     <p class="lede">{answer}</p>
+  )}
+  {fetchPage && (
+    <section>
+      <h2>{zh ? "README 里的安装" : "Install from the README"}</h2>
+      <p>
+        {zh
+          ? `modelcontextprotocol/servers 的 src/fetch/README.md 把 uvx 列为推荐方式：${FETCH_UVX}。也可以 ${FETCH_PIP}，然后运行 ${FETCH_PYTHON}。Docker 镜像的启动命令是 ${FETCH_DOCKER}。README 要求 Python 3.11.5 或更高版本；uvx 会自己准备解释器。本目录没有运行过这台服务器。`
+          : `The src/fetch/README.md in modelcontextprotocol/servers recommends ${FETCH_UVX}. You can also ${FETCH_PIP} and then run ${FETCH_PYTHON}. The Docker image starts with ${FETCH_DOCKER}. The README requires Python 3.11.5 or newer; uvx fetches an interpreter itself. This directory has not run the server.`}
+      </p>
+      <pre><code>{FETCH_UVX_CONFIG}</code></pre>
+      <p>
+        {zh
+          ? "README 写明：默认遵守 robots.txt，可用 --ignore-robots-txt 关掉；默认拒绝私有地址，可用 --allow-private-ips 关掉。fetch 工具把一个 URL 提取成 markdown，start_index 从长页面的后文继续读。"
+          : "The README says the server follows robots.txt unless started with --ignore-robots-txt, and it refuses private addresses unless started with --allow-private-ips. The fetch tool extracts one URL as markdown, and start_index continues further into a long page."}
+      </p>
+      <p>
+        <a href={FETCH_README}>{FETCH_README.replace("https://", "")}</a>
+        {" · "}
+        <a href={categoryPath(locale, "search-scraping")}>{zh ? "搜索与网页抓取" : "Search and web scraping"}</a>
+        {" · "}
+        <a href={collectionPath(locale, "web-search")}>{zh ? "网页搜索" : "Web search"}</a>
+        {" · "}
+        <a href={guidePath(locale, "codex")}>Codex</a>
+        {" · "}
+        <a href={guidePath(locale, "claude-code")}>Claude Code</a>
+        {" · "}
+        <a href={guidePath(locale, "vscode")}>VS Code</a>
+        {fetchRelated.map((item) => (
+          <>
+            {" · "}
+            <a href={serverPath(locale, item)}>{displayName(item, locale)}</a>
+          </>
+        ))}
+      </p>
+    </section>
+  )}
+  {songwriterPage && (
+    <p>
+      {zh
+        ? `onkasolutions/onmusic-mcp 的 README 把这个地址和 ${SONGWRITER_REGISTRY} 标成 Songwriter：免费、无需登录、只返回文本。同一份 README 里的写歌、翻唱和分轨属于另一个地址 https://mcp.onmusic.ai/mcp。本目录没有调用过这台服务器。`
+        : `The onkasolutions/onmusic-mcp README lists this URL and ${SONGWRITER_REGISTRY} as Songwriter: free, no sign-in, and text only. Song creation, voice covers, and stems in that same README belong to https://mcp.onmusic.ai/mcp. This directory has not called the server.`}
+      {" "}
+      <a href={SONGWRITER_README}>github.com/onkasolutions/onmusic-mcp</a>
+      {" · "}
+      <a href={SONGWRITER_DOCS}>onmusic.ai/songwriter</a>
+      {" · "}
+      <a href={SONGWRITER_URL}>{SONGWRITER_URL.replace("https://", "")}</a>
+    </p>
   )}
   {compareLinks.map((pair) => {
     const otherId = pair.left === listingId ? pair.right : pair.left;

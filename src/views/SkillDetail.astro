@@ -7,6 +7,7 @@ import { compactJsonLd, faqJsonLd, howToJsonLd, sourceCodeJsonLd } from "../lib/
 import WorktreeAnswer from "../components/WorktreeAnswer.astro";
 import ReactPractices from "../components/ReactPractices.astro";
 import { worktreeAnswer, worktreeFaqs } from "../content/git-worktree.ts";
+import { WORKTREE_SKILL_SOURCE } from "../content/worktree-skill.ts";
 import { SPEC_INSTALL_COPY, SPEC_INSTALL_NPX, SPEC_RELATED, specUseCases } from "../content/spec-skill.ts";
 import { skillIntro, skillPageDescription, skillPageHeading, skillPageLead, skillPageTitle, skillTitlePlain } from "../lib/titles.ts";
 import { relatedMcpForSkill } from "../content/skill-mcp-links.ts";
@@ -84,7 +85,7 @@ const stripeServer = relatedMcp.find((item) => item.owner === "stripe" && item.s
 const showStripeCallout = skill.slug === "stripe-docs" && Boolean(stripeServer);
 const reactPage = skill.slug === "react-best-practices";
 const specPage = skill.slug === "spec-driven-development";
-const embedEnglishDoc = !(zh && reactPage);
+const embedEnglishDoc = !(zh && (reactPage || Boolean(worktree)));
 const specCases = specPage ? specUseCases(locale) : [];
 const specSiblings = specPage ? SPEC_RELATED.filter((slug) => slug !== skill.slug && SKILLS.some((item) => item.slug === slug)) : [];
 const stripeSiblings = showStripeCallout
@@ -165,6 +166,11 @@ const hubLinks = hubsForSkill(skill);
     <h1>{skillPageHeading(skill.slug, skill.name, locale)}</h1>
   </div>
   <p class="lede">{lead}</p>
+  {worktree && (
+    <p>
+      <a href={WORKTREE_SKILL_SOURCE}>{zh ? "技能原文 SKILL.md" : "SKILL.md source"}</a>
+    </p>
+  )}
   {showStripeCallout && stripeServer && (
     <section>
       <h2>{zh ? "Stripe MCP 服务器" : "Stripe MCP server"}</h2>
@@ -292,7 +298,7 @@ const hubLinks = hubsForSkill(skill);
       </table>
     </div>
   </section>
-  {outline.length > 0 && !reactPage && (
+  {outline.length > 0 && !reactPage && !(zh && worktree) && (
     <section>
       <h2>{zh ? "这一份涵盖" : "What this skill covers"}</h2>
       <ul class="list">

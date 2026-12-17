@@ -1,3 +1,6 @@
+import { SONGWRITER_LEAD } from "../content/songwriter.ts";
+import { worktreeSkillLead, worktreeSkillMeta } from "../content/worktree-skill.ts";
+
 /** Document titles and citation-ready answers. No catalog totals. */
 
 const BRAND = " | JustMCP";
@@ -116,7 +119,13 @@ const EN_QUERY_TITLES: Record<string, { titles: string[]; description?: string }
       "Tavily MCP server (tavily-mcp): web search and page extraction for agents. Needs TAVILY_API_KEY. Setup for Claude Code, Cursor, Codex, VS Code and more.",
   },
   "modelcontextprotocol/fetch": {
-    titles: [`Fetch MCP Server (mcp-server-fetch): Setup${BRAND}`],
+    titles: [`Fetch MCP Server: uvx mcp-server-fetch${BRAND}`],
+    description:
+      "Fetch MCP Server. It fetches one URL and returns markdown. Run uvx mcp-server-fetch. The PyPI package is mcp-server-fetch.",
+  },
+  "onkasolutions/songwriter": {
+    titles: [`OnMusic Songwriter MCP (Free, No Sign-in)${BRAND}`],
+    description: SONGWRITER_LEAD,
   },
 };
 
@@ -163,12 +172,11 @@ export function serverTitle(name: string, locale: "en" | "zh", listingText = "")
   ]);
 }
 
-/** First paragraph for the Fetch listing, using only fields that listing already has. */
+/** First paragraph for the Fetch listing. The command and package are the listing's install fields. */
 export function fetchLead(input: { summary: string; command: string; pypi?: string }): string {
-  const summary = input.summary.replace(/\s+/g, " ").trim();
   const command = input.command.replace(/\s+/g, " ").trim();
   const pkg = input.pypi ? ` The PyPI package is ${input.pypi}.` : "";
-  return `Fetch MCP Server. ${summary} Run ${command}.${pkg}`;
+  return `Fetch MCP Server. It fetches one URL and returns markdown. Run ${command}.${pkg}`;
 }
 
 export function skillTitle(name: string, locale: "en" | "zh"): string {
@@ -202,9 +210,8 @@ const ZH_SKILL_QUERY: Record<string, { title: string; describe: (summary: string
     },
   },
   "using-git-worktrees": {
-    title: `Using Git Worktrees：单独的 git worktree${BRAND}`,
-    describe: (summary) =>
-      `Using Git Worktrees. git worktree add, git worktree list, git worktree remove, git worktree prune. ${summary}`,
+    title: `列出并使用 git worktree${BRAND}`,
+    describe: () => worktreeSkillMeta("zh"),
   },
   "stripe-docs": {
     title: `Stripe Docs：用 CLI 查 Stripe 文档${BRAND}`,
@@ -239,11 +246,10 @@ const EN_SKILL_QUERY: Record<string, { titles: string[]; description: string }> 
   },
   "using-git-worktrees": {
     titles: [
-      `Git Worktree Commands & Agent Skill (Using Git Worktrees)${BRAND}`,
-      `Git Worktree: add, list, remove (Agent Skill)${BRAND}`,
+      `Git List Worktrees: Using Git Worktrees Skill${BRAND}`,
+      `List and Use Git Worktrees Skill${BRAND}`,
     ],
-    description:
-      "git worktree add, list, remove and prune explained, plus the 'already used by worktree' error. An Agent Skill that keeps the main checkout untouched.",
+    description: worktreeSkillMeta("en"),
   },
   "frameworks-on-cloudflare": {
     titles: [`Frameworks on Cloudflare Workers Agent Skill${BRAND}`],
@@ -274,7 +280,7 @@ const EN_SKILL_QUERY: Record<string, { titles: string[]; description: string }> 
 
 const EN_SKILL_HEADING: Record<string, string> = {
   "react-best-practices": "React best practices for React and Next.js",
-  "using-git-worktrees": "Git worktree: Using Git Worktrees skill",
+  "using-git-worktrees": "List and use git worktrees",
   "stripe-docs": "Stripe docs skill",
   "expo-native-ui": "Expo Native UI",
   "spec-driven-development": "Spec-driven development for AI agents",
@@ -284,6 +290,7 @@ const EN_SKILL_HEADING: Record<string, string> = {
 
 const ZH_SKILL_HEADING: Record<string, string> = {
   "react-best-practices": "React 与 Next.js 性能约定",
+  "using-git-worktrees": "列出并使用 git worktree",
   "stripe-docs": "Stripe docs：查阅 Stripe 文档",
   "expo-native-ui": "Expo Native UI：原生界面",
   "spec-driven-development": "Spec-driven development：先写规格",
@@ -339,6 +346,7 @@ const SKILL_LEADS = new Set([
 
 /** First paragraph for a skill page when the summary alone does not answer the query. */
 export function skillPageLead(slug: string, locale: "en" | "zh"): string | undefined {
+  if (slug === "using-git-worktrees") return worktreeSkillLead(locale);
   if (!SKILL_LEADS.has(slug)) return undefined;
   if (locale === "zh") return ZH_SKILL_QUERY[slug]?.describe("");
   return EN_SKILL_QUERY[slug]?.description || undefined;
@@ -368,6 +376,7 @@ export function serverPageLead(input: {
   if (id === "midasai/finvector" && input.locale === "en") {
     return `FinVector searches SEC filings by meaning and cites each result on sec.gov. Connect at ${command}. It does not mention Finviz.`;
   }
+  if (id === "onkasolutions/songwriter" && input.locale === "en") return SONGWRITER_LEAD;
   return undefined;
 }
 

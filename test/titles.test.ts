@@ -127,13 +127,14 @@ test("react Chinese copy stays Chinese while the English title answers the query
   assert.equal(react.startsWith("React Best Practices"), false);
   assert.ok(react.length <= 60, react);
   const worktree = skillPageTitle("using-git-worktrees", "Using Git Worktrees", "zh");
-  assert.equal(worktree, "Using Git Worktrees：单独的 git worktree | JustMCP");
+  assert.equal(worktree, "列出并使用 git worktree | JustMCP");
+  assert.equal(worktree.startsWith("Using Git Worktrees"), false);
   assert.ok(worktree.length <= 60, worktree);
   const reactDesc = skillPageDescription("react-best-practices", reactSummary, "zh");
   const worktreeDesc = skillPageDescription("using-git-worktrees", worktreeSummary, "zh");
   assert.match(reactDesc, /^Vercel 的 React 与 Next\.js 性能约定/);
   assert.equal(/^React Best Practices/.test(reactDesc), false);
-  assert.match(worktreeDesc, /^Using Git Worktrees\./);
+  assert.equal(/^Using Git Worktrees/.test(worktreeDesc), false);
   assert.match(worktreeDesc, /git worktree add/);
   assert.ok(reactDesc.length <= 155, reactDesc);
   assert.ok(worktreeDesc.length <= 155, worktreeDesc);
@@ -201,7 +202,7 @@ test("query titles stay within 60 characters without totals or banned words", ()
     assert.equal(/\d/.test(title), false, title);
   }
   assert.equal(titles[0], "React Best Practices for React and Next.js | JustMCP");
-  assert.equal(titles[1], "Git Worktree: add, list, remove (Agent Skill) | JustMCP");
+  assert.equal(titles[1], "Git List Worktrees: Using Git Worktrees Skill | JustMCP");
   assert.equal(titles[3], "Stripe MCP Server (mcp.stripe.com): Setup & OAuth | JustMCP");
   assert.equal(titles[4], "Stack Overflow MCP: Search Questions by Tag | JustMCP");
   assert.equal(homeTitle("en"), "JustMCP (Just MCP): Find an MCP Server by Task");
@@ -266,7 +267,8 @@ test("skill outline drops numbering and document counts", () => {
   assert.equal(/\d/.test(intro), false);
   assert.equal(skillPageHeading("react-best-practices", "React best practices", "en"), "React best practices for React and Next.js");
   assert.equal(skillPageHeading("react-best-practices", "React best practices", "zh"), "React 与 Next.js 性能约定");
-  assert.equal(skillPageHeading("using-git-worktrees", "Using Git Worktrees", "en"), "Git worktree: Using Git Worktrees skill");
+  assert.equal(skillPageHeading("using-git-worktrees", "Using Git Worktrees", "en"), "List and use git worktrees");
+  assert.equal(skillPageHeading("using-git-worktrees", "Using Git Worktrees", "zh"), "列出并使用 git worktree");
 });
 
 test("skill to MCP links stay indexable and capped", () => {
