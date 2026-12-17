@@ -1,0 +1,27 @@
+{
+  "name": "Second Judge",
+  "repo": "https://github.com/xenstar/second-judge",
+  "summary_en": "Gives coding agents 12 typed judgment tools to verify claims, review diffs, screen untrusted content, and gate completion claims.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "verify claims against evidence",
+    "review code diffs",
+    "screen untrusted content",
+    "gate completion claims",
+    "evaluate agent trajectories"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "secondjudge-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "secondjudge-mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://xenstar.github.io/second-judge/",
+  "added": "2026-12-17"
+}
