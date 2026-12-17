@@ -1,7 +1,7 @@
 {
   "name": "Second Judge",
   "repo": "https://github.com/xenstar/second-judge",
-  "summary_en": "Gives coding agents 13 typed judgment tools to verify claims, review diffs, screen untrusted content, and gate completion claims.",
+  "summary_en": "Gives coding agents 12 typed judgment tools to verify claims, review diffs, screen untrusted content, and gate completion claims.",
   "categories": [
     "developer-tools"
   ],
