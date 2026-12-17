@@ -17034,8 +17034,8 @@
     "slug": "songwriter",
     "name": "OnMusic Songwriter",
     "repo": "https://github.com/onkasolutions/onmusic-mcp",
-    "summary_en": "Read OnMusic Songwriter output: free songwriting helper: song prompts, lyric checks, song structures, genre guides. No.",
-    "description_en": "OnMusic Songwriter is a community MCP server from the official MCP Registry. The registry says it covers free songwriting helper: song prompts, lyric checks, song structures, genre guides. No. JustMCP has not run it. Use the install snippet on this page, then read the repository before you trust a result.",
+    "summary_en": "Free, no-sign-in, text-only helper for song prompts, lyric checks, song structures, and genre guides.",
+    "description_en": "The onkasolutions/onmusic-mcp README lists OnMusic Songwriter at https://mcp.onmusic.ai/songwriter (registry name ai.onmusic/songwriter). It is free, needs no sign-in, and is text only: song prompts, lyric checks, song structures, and genre guides. Docs: https://onmusic.ai/songwriter. This directory has not called the server.",
     "categories": [
       "media-food-hobby"
     ],

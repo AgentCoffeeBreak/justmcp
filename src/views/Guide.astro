@@ -2,11 +2,23 @@
 import Base from "../layouts/Base.astro";
 import CodeBlock from "../components/CodeBlock.astro";
 import { GUIDES, type GuideDef } from "../content/guides.ts";
-import { collectionPath, guidePath, withLocale } from "../lib/paths.ts";
+import {
+  CODEX_DOCS,
+  CODEX_HTTP_TOML,
+  CODEX_JUSTMCP_ADD,
+  CODEX_JUSTMCP_TOML,
+  CODEX_LISTING_IDS,
+  CODEX_REMOTE_EXAMPLE,
+  CODEX_STDIO_ADD,
+  CODEX_STDIO_EXAMPLE,
+  CODEX_STDIO_TOML,
+} from "../content/codex-mcp.ts";
+import { collectionPath, guidePath, serverPath, withLocale } from "../lib/paths.ts";
 import { compactJsonLd, faqJsonLd, howToJsonLd } from "../lib/jsonld.ts";
 import { alternatesFor, canonicalFor, switchHref } from "../lib/seo.ts";
 import { clientTitle } from "../lib/titles.ts";
 import { forPages } from "../content/for-pages.ts";
+import { allListings, displayName } from "../lib/load.ts";
 import type { Locale } from "../site.config.ts";
 
 interface Props {
@@ -19,8 +31,8 @@ const path = guidePath("en", guide.slug);
 const heading =
   guide.slug === "codex"
     ? zh
-      ? "把 MCP 服务器加到 Codex（codex mcp add）"
-      : "Add an MCP server to Codex (codex mcp add)"
+      ? "把 MCP 加到 Codex（codex mcp add）"
+      : "Add MCP to Codex (codex mcp add)"
     : zh
       ? guide.title_zh
       : guide.title_en;
@@ -31,17 +43,25 @@ const steps = zh ? guide.steps_zh : guide.steps_en;
 const faqs = zh ? guide.faq_zh : guide.faq_en;
 const codexFaqs = zh
   ? [
-      { q: "怎么把 MCP 服务器加到 Codex？", a: "本地用 codex mcp add <名字> -- <命令>。远程地址用 codex mcp add <名字> --url <url>。官方文档把 --url 用于 Streamable HTTP 服务器。" },
-      { q: "Codex MCP 配置在哪里？", a: "默认文件是 ~/.codex/config.toml。受信任的项目也可以用 .codex/config.toml。来源：https://learn.chatgpt.com/docs/extend/mcp" },
-      { q: "Codex 能用远程 MCP 服务器吗？", a: "可以。远程地址用 --url，形式是 codex mcp add <名字> --url <url>。" },
-      { q: "怎么确认它连上了？", a: "运行 codex mcp list。在 codex TUI 里用 /mcp 看已启用的服务器。" },
+      { q: "怎么把 MCP 加到 Codex？", a: `本地 stdio 用 ${CODEX_STDIO_ADD}。文档里的例子是 ${CODEX_STDIO_EXAMPLE}。远程地址用 ${CODEX_REMOTE_EXAMPLE}。` },
+      { q: "Codex MCP 配置在哪里？", a: `默认文件是 ~/.codex/config.toml。受信任的项目也可以用 .codex/config.toml。表名是 [mcp_servers.<名字>]。来源：${CODEX_DOCS}` },
+      { q: "Codex MCP 服务器条目怎么写？", a: "stdio 写 command 和 args。Streamable HTTP 写 url。ChatGPT 桌面应用、Codex CLI 和 IDE 扩展共用这份文件。" },
+      { q: "怎么确认它连上了？", a: "运行 codex mcp list。在 codex TUI 里用 /mcp 看已启用的服务器，以及哪些需要 OAuth。" },
     ]
   : [
-      { q: "How do I add an MCP server to Codex?", a: "A local server uses codex mcp add <name> -- <command>. A remote address uses codex mcp add <name> --url <url>. The official docs use --url for a Streamable HTTP server." },
-      { q: "Where is the Codex MCP config?", a: "The default file is ~/.codex/config.toml. A trusted project can also use .codex/config.toml. Source: https://learn.chatgpt.com/docs/extend/mcp" },
-      { q: "Can Codex use remote MCP servers?", a: "Yes. A remote address uses --url, as in codex mcp add <name> --url <url>." },
-      { q: "How do I verify it works?", a: "Run codex mcp list. In the codex TUI, /mcp shows the servers that are enabled." },
+      { q: "How do I add MCP to Codex?", a: `A local stdio server uses ${CODEX_STDIO_ADD}. The docs' example is ${CODEX_STDIO_EXAMPLE}. A remote address uses ${CODEX_REMOTE_EXAMPLE}.` },
+      { q: "Where is the Codex MCP config?", a: `The default file is ~/.codex/config.toml. A trusted project can also use .codex/config.toml. Each server is a [mcp_servers.<name>] table. Source: ${CODEX_DOCS}` },
+      { q: "What does a Codex MCP server entry look like?", a: "A stdio server sets command and args. A Streamable HTTP server sets url. The ChatGPT desktop app, the Codex CLI, and the IDE extension share that file." },
+      { q: "How do I verify it works?", a: "Run codex mcp list. In the codex TUI, /mcp shows the servers that are enabled and which ones require OAuth." },
     ];
+const codexListings =
+  guide.slug === "codex"
+    ? CODEX_LISTING_IDS.flatMap((id) => {
+        const [owner, slug] = id.split("/");
+        const match = allListings().find((item) => item.owner === owner && item.slug === slug && item.indexable);
+        return match ? [match] : [];
+      })
+    : [];
 const jsonLd = compactJsonLd([
   faqJsonLd(guide.slug === "codex" ? codexFaqs : faqs),
   guide.slug === "codex"
@@ -51,16 +71,15 @@ const jsonLd = compactJsonLd([
           ? "用官方 CLI 或 config.toml 写入 JustMCP 的远程地址。"
           : "Add the JustMCP remote URL with the official CLI or config.toml.",
         steps: [
-          { name: zh ? "添加本地服务器" : "Add a local MCP server", text: "codex mcp add <name> -- <command>" },
-          { name: zh ? "添加远程服务器" : "Add a remote MCP server", text: "codex mcp add <name> --url <url>" },
-          { name: zh ? "或写入 config.toml" : "Or edit the Codex MCP config", text: "The default file is ~/.codex/config.toml. A trusted project can also use .codex/config.toml." },
+          { name: zh ? "添加本地服务器" : "Add a local MCP server", text: CODEX_STDIO_ADD },
+          { name: zh ? "添加远程服务器" : "Add a remote MCP server", text: CODEX_REMOTE_EXAMPLE },
+          { name: zh ? "或写入 config.toml" : "Or edit the Codex MCP config", text: "The default file is ~/.codex/config.toml. A stdio table sets command and args. A remote table sets url. The table name is mcp_servers." },
         ],
       })
     : null,
 ]);
-const codexCli = "codex mcp add justmcp --url https://justmcp.openany.si/mcp";
-const codexToml = `[mcp_servers.justmcp]
-url = "https://justmcp.openany.si/mcp"`;
+const codexCli = CODEX_JUSTMCP_ADD;
+const codexToml = CODEX_JUSTMCP_TOML;
 ---
 
 <Base
@@ -81,33 +100,34 @@ url = "https://justmcp.openany.si/mcp"`;
   {guide.slug === "codex" ? (
     <>
       <p class="lede">{lede}</p>
-      <CodeBlock id="codex-stdio" code="codex mcp add <name> -- <command>" zh={zh} />
-      <CodeBlock id="codex-remote" code="codex mcp add <name> --url <url>" zh={zh} />
+      <p>
+        {zh ? "来源：" : "Source: "}
+        <a href={CODEX_DOCS}>{CODEX_DOCS.replace("https://", "")}</a>
+      </p>
+      <h2>{zh ? "codex mcp add" : "codex mcp add"}</h2>
       <p>
         {zh
-          ? "默认配置文件是 ~/.codex/config.toml。受信任的项目也可以用 .codex/config.toml。"
-          : "The default config file is ~/.codex/config.toml. A trusted project can also use .codex/config.toml."}
-        {" "}
-        <a href="https://learn.chatgpt.com/docs/extend/mcp">learn.chatgpt.com/docs/extend/mcp</a>
+          ? "文档里的本地形式是把命令写在 -- 后面。远程 Streamable HTTP 用 --url。"
+          : "The docs put a local command after --. A Streamable HTTP address uses --url."}
+      </p>
+      <CodeBlock id="codex-stdio" code={CODEX_STDIO_ADD} zh={zh} />
+      <CodeBlock id="codex-stdio-example" code={CODEX_STDIO_EXAMPLE} zh={zh} />
+      <CodeBlock id="codex-remote" code={CODEX_REMOTE_EXAMPLE} zh={zh} />
+      <h2>{zh ? "Codex MCP 配置（config.toml）" : "Codex MCP config (config.toml)"}</h2>
+      <p>
+        {zh
+          ? "默认文件是 ~/.codex/config.toml。受信任的项目也可以用 .codex/config.toml。表名是 mcp_servers。stdio 写 command 和 args。远程地址写 url。ChatGPT 桌面应用、Codex CLI 和 IDE 扩展共用这份文件。"
+          : "The default file is ~/.codex/config.toml. A trusted project can also use .codex/config.toml. The table name is mcp_servers. A stdio server sets command and args. A remote server sets url. The ChatGPT desktop app, the Codex CLI, and the IDE extension share that file."}
+      </p>
+      <CodeBlock id="codex-stdio-toml" code={CODEX_STDIO_TOML} zh={zh} />
+      <CodeBlock id="codex-http-toml" code={CODEX_HTTP_TOML} zh={zh} />
+      <p>
+        {zh
+          ? "本目录的 HTTPS 端点用同一张表的 url 字段，不要把这个地址写在 stdio 的 -- 后面。"
+          : "This directory's HTTPS endpoint uses the same url field. Do not place that URL after -- as a stdio command."}
       </p>
       <CodeBlock id="codex-cli" code={codexCli} zh={zh} />
       <CodeBlock id="codex-toml" code={codexToml} zh={zh} />
-      <p>
-        {zh ? "来源：" : "Source: "}
-        <a href="https://learn.chatgpt.com/docs/extend/mcp">learn.chatgpt.com/docs/extend/mcp</a>
-      </p>
-      <h2>{zh ? "怎么把 MCP 服务器加到 Codex？" : "How do I add an MCP server to Codex?"}</h2>
-      <p>
-        {zh
-          ? "远程地址用 --url。本地 stdio 服务器仍用官方示例的形式：codex mcp add <名字> -- <命令>。JustMCP 目录端点是 HTTPS，所以用 --url，不要把这个地址塞进 stdio 的 -- 后面。"
-          : "A remote address uses --url. A local stdio server still uses the form in the official example: codex mcp add <name> -- <command>. The JustMCP directory endpoint is HTTPS, so use --url. Do not place that URL after -- as a stdio command."}
-      </p>
-      <h2>{zh ? "Codex MCP 配置在哪里？" : "Where is the Codex MCP config?"}</h2>
-      <p>
-        {zh
-          ? "默认文件是 ~/.codex/config.toml。受信任的项目也可以用 .codex/config.toml。ChatGPT 桌面应用、Codex CLI 和 IDE 扩展共用这份配置。表名必须是 mcp_servers。"
-          : "The default file is ~/.codex/config.toml. A trusted project can also use .codex/config.toml. The ChatGPT desktop app, the Codex CLI, and the IDE extension share that file. The table name is mcp_servers."}
-      </p>
       <h2>{zh ? "怎么确认它连上了？" : "How do I verify it works?"}</h2>
       <p>
         {zh
@@ -144,6 +164,17 @@ url = "https://justmcp.openany.si/mcp"`;
       <p>{item.a}</p>
     </div>
   ))}
+  {codexListings.length > 0 && (
+    <p>
+      {zh ? "可以用这两种形式接入的条目：" : "Listings that use one of those two forms: "}
+      {codexListings.map((item, index) => (
+        <>
+          {index > 0 && " · "}
+          <a href={serverPath(locale, item)}>{displayName(item, locale)}</a>
+        </>
+      ))}
+    </p>
+  )}
   <p>
     {zh ? "下一步：" : "Next: "}
     <a href={collectionPath(locale, "seo")}>{zh ? "看 SEO 任务" : "Browse SEO by task"}</a>
