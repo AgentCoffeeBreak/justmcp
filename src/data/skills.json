@@ -10779,5 +10779,112 @@
     "updated": "2026-12-14T07:32:09Z",
     "added": "2026-12-17",
     "indexable": false
+  },
+  {
+    "slug": "gestures",
+    "name": "Gestures",
+    "group": "design",
+    "summary_en": "Build drag, swipe, and sheet motion that follows the pointer and can be interrupted.",
+    "summary_zh": "做跟随指针、中途可以打断的拖拽、滑动和底部面板动画。",
+    "author": "emilkowalski",
+    "repo": "https://github.com/emilkowalski/skills",
+    "path": "skills/gestures/SKILL.md",
+    "source_url": "https://github.com/emilkowalski/skills/blob/main/skills/gestures/SKILL.md",
+    "license": "MIT",
+    "license_url": "https://github.com/emilkowalski/skills/blob/main/LICENSE",
+    "install": "mkdir -p ~/.claude/skills/gestures\ngit clone --depth 1 https://github.com/emilkowalski/skills.git /tmp/emilkowalski-skills\ncp -R /tmp/emilkowalski-skills/skills/gestures ~/.claude/skills/gestures\nRestart the client so it reads the new skill folder.",
+    "files": [
+      "SKILL.md"
+    ],
+    "install_command": "npx skills add https://github.com/emilkowalski/skills/tree/main/skills/gestures",
+    "updated": "2026-12-16T18:13:35Z",
+    "added": "2026-12-17",
+    "indexable": false
+  },
+  {
+    "slug": "animation-performance",
+    "name": "Animation performance",
+    "group": "design",
+    "summary_en": "Keep a web animation on composited properties and find why a motion drops frames.",
+    "summary_zh": "让网页动画走合成层属性，并查出动作掉帧的原因。",
+    "author": "emilkowalski",
+    "repo": "https://github.com/emilkowalski/skills",
+    "path": "skills/animation-performance/SKILL.md",
+    "source_url": "https://github.com/emilkowalski/skills/blob/main/skills/animation-performance/SKILL.md",
+    "license": "MIT",
+    "license_url": "https://github.com/emilkowalski/skills/blob/main/LICENSE",
+    "install": "mkdir -p ~/.claude/skills/animation-performance\ngit clone --depth 1 https://github.com/emilkowalski/skills.git /tmp/emilkowalski-skills\ncp -R /tmp/emilkowalski-skills/skills/animation-performance ~/.claude/skills/animation-performance\nRestart the client so it reads the new skill folder.",
+    "files": [
+      "SKILL.md"
+    ],
+    "install_command": "npx skills add https://github.com/emilkowalski/skills/tree/main/skills/animation-performance",
+    "updated": "2026-12-16T18:13:35Z",
+    "added": "2026-12-17",
+    "indexable": false
+  },
+  {
+    "slug": "gsap-react",
+    "name": "GSAP React",
+    "group": "design",
+    "summary_en": "Set up GSAP in React with the useGSAP hook, refs, and cleanup when the component unmounts.",
+    "summary_zh": "在 React 里用 useGSAP 挂钩接 GSAP，组件卸载时清理动画。",
+    "author": "greensock",
+    "repo": "https://github.com/greensock/gsap-skills",
+    "path": "skills/gsap-react/SKILL.md",
+    "source_url": "https://github.com/greensock/gsap-skills/blob/main/skills/gsap-react/SKILL.md",
+    "license": "MIT",
+    "license_url": "https://github.com/greensock/gsap-skills/blob/main/LICENSE",
+    "install": "mkdir -p ~/.claude/skills/gsap-react\ngit clone --depth 1 https://github.com/greensock/gsap-skills.git /tmp/gsap-skills\ncp -R /tmp/gsap-skills/skills/gsap-react ~/.claude/skills/gsap-react\nRestart the client so it reads the new skill folder.",
+    "files": [
+      "SKILL.md"
+    ],
+    "install_command": "npx skills add https://github.com/greensock/gsap-skills/tree/main/skills/gsap-react",
+    "updated": "2026-07-29T17:36:08Z",
+    "added": "2026-12-17",
+    "indexable": false
+  },
+  {
+    "slug": "gcd-skill",
+    "name": "Google Cloud Dedicated",
+    "group": "development",
+    "summary_en": "Apply Google Cloud Dedicated and S3NS rules when writing Terraform, IAM, or a review.",
+    "summary_zh": "按 Google Cloud Dedicated 和 S3NS 主权云的差异写 Terraform、身份或审查。",
+    "author": "romain-bailleul",
+    "repo": "https://github.com/romain-bailleul/gcd-skill",
+    "path": "SKILL.md",
+    "source_url": "https://github.com/romain-bailleul/gcd-skill/blob/main/SKILL.md",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/romain-bailleul/gcd-skill/blob/main/LICENSE",
+    "install": "mkdir -p ~/.claude/skills/gcd-skill\ngit clone --depth 1 https://github.com/romain-bailleul/gcd-skill.git /tmp/gcd-skill-src\ncp -R /tmp/gcd-skill-src/SKILL.md /tmp/gcd-skill-src/references /tmp/gcd-skill-src/scripts ~/.claude/skills/gcd-skill\nRestart the client so it reads the new skill folder.",
+    "files": [
+      "SKILL.md",
+      "references/",
+      "scripts/"
+    ],
+    "install_command": "npx skills add https://github.com/romain-bailleul/gcd-skill",
+    "updated": "2026-12-17T11:06:57Z",
+    "added": "2026-12-17",
+    "indexable": false
+  },
+  {
+    "slug": "firstpromoter-integrate",
+    "name": "FirstPromoter integrate",
+    "group": "development",
+    "summary_en": "Add FirstPromoter click, signup, and sale tracking, including a billing-provider connection.",
+    "summary_zh": "接入 FirstPromoter 的点击、注册和成交跟踪，并连上计费服务商。",
+    "author": "FirstPromoter",
+    "repo": "https://github.com/firstpromoter/skills",
+    "path": "skills/firstpromoter-integrate/SKILL.md",
+    "source_url": "https://github.com/firstpromoter/skills/blob/main/skills/firstpromoter-integrate/SKILL.md",
+    "license": "MIT",
+    "license_url": "https://github.com/firstpromoter/skills/blob/main/LICENSE.md",
+    "install": "mkdir -p ~/.claude/skills/firstpromoter-integrate\ngit clone --depth 1 https://github.com/firstpromoter/skills.git /tmp/firstpromoter-skills\ncp -R /tmp/firstpromoter-skills/skills/firstpromoter-integrate ~/.claude/skills/firstpromoter-integrate\nRestart the client so it reads the new skill folder.",
+    "files": [
+      "SKILL.md"
+    ],
+    "install_command": "npx skills add https://github.com/firstpromoter/skills/tree/main/skills/firstpromoter-integrate",
+    "updated": "2026-12-17T10:57:39Z",
+    "added": "2026-12-17",
+    "indexable": false
   }
 ]

@@ -1,0 +1,27 @@
+{
+  "name": "dbmcp",
+  "repo": "https://github.com/haymon-ai/dbmcp",
+  "summary_en": "Query SQL databases from a local MCP process without sending the database off the machine.",
+  "description_en": "The README launches the server with npx -y @haymon-ai/dbmcp, or with the dbmcp binary after a global install. The official registry id is ai.haymon/dbmcp. This directory has not run the server.",
+  "categories": [
+    "databases-analytics"
+  ],
+  "tasks": [
+    "query a local SQL database"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@haymon-ai/dbmcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@haymon-ai/dbmcp"
+    ]
+  },
+  "license": "MIT",
+  "registry_name": "ai.haymon/dbmcp",
+  "docs_url": "https://github.com/haymon-ai/dbmcp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-17"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "WhyIQ",
+  "repo": "https://github.com/block9team/whyiq-plugin",
+  "summary_en": "Connect a coding agent to a WhyIQ account over the remote MCP endpoint.",
+  "description_en": "The README adds the server over HTTP at the WhyIQ MCP URL. Sign-in uses OAuth on that host. The official registry id is ai.whyiq.www/whyiq, and the published npm package name is whyiq-mcp.",
+  "categories": [
+    "seo-keywords"
+  ],
+  "tasks": [
+    "pull a WhyIQ account audit"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "npm": "whyiq-mcp",
+    "url": "https://www.whyiq.ai/api/mcp"
+  },
+  "license": "MIT",
+  "registry_name": "ai.whyiq.www/whyiq",
+  "docs_url": "https://github.com/block9team/whyiq-plugin",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-17"
+}

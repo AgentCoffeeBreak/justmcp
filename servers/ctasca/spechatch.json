@@ -1,0 +1,26 @@
+{
+  "name": "SpecHatch",
+  "repo": "https://github.com/ctasca/spechatch",
+  "summary_en": "Read a repo spec constitution and allocate spec IDs from the local spechatch MCP server.",
+  "description_en": "The README installs the PyPI extra with uv tool install of spechatch[mcp], or pip install of the same extra, then runs spechatch mcp. That process exposes the spec tools over stdio.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "read the spec constitution",
+    "allocate a spec id"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "spechatch",
+    "command": "spechatch",
+    "args": [
+      "mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/ctasca/spechatch",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-17"
+}

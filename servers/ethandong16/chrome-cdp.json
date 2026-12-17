@@ -1,0 +1,28 @@
+{
+  "name": "chrome-cdp",
+  "repo": "https://github.com/ethandong16/chrome-cdp",
+  "summary_en": "Drive a local Chrome window over the DevTools protocol and return a compressed accessibility snapshot.",
+  "description_en": "The README's MCP entry is chrome-cdp mcp --native, which starts the stdio server with the twelve built-in tools. chrome-cdp mcp --slim keeps four of them. The package is on PyPI as chrome-cdp and also installs with uv tool install chrome-cdp. It needs Python 3.10 or newer and a local Chrome, Chromium, Brave, or Edge binary.",
+  "categories": [
+    "browser-automation"
+  ],
+  "tasks": [
+    "open a page in local Chrome",
+    "read an accessibility snapshot",
+    "click a snapshot ref"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "chrome-cdp",
+    "command": "chrome-cdp",
+    "args": [
+      "mcp",
+      "--native"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/ethandong16/chrome-cdp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-17"
+}

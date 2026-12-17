@@ -1,0 +1,40 @@
+{
+  "name": "EngineWire",
+  "repo": "https://github.com/ChiR24/Unreal_mcp",
+  "summary_en": "Call the Unreal Editor through one local MCP tool that searches and runs editor actions.",
+  "description_en": "The README's local config runs npx -y unreal-engine-mcp-server and sets UE_PROJECT_PATH to the project folder or .uproject file. The proxy uses that path to find the editor capability token. The editor plugin must already be running.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "search Unreal editor actions",
+    "run an editor action"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "unreal-engine-mcp-server",
+    "command": "npx",
+    "args": [
+      "-y",
+      "unreal-engine-mcp-server"
+    ],
+    "env": [
+      {
+        "name": "UE_PROJECT_PATH",
+        "required": true,
+        "description": "Unreal project folder or .uproject path. The proxy uses it to find the editor capability token."
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "unreal",
+      "description": "One tool with search and call operations for editor capabilities, as the README describes."
+    }
+  ],
+  "license": "MIT",
+  "docs_url": "https://github.com/ChiR24/Unreal_mcp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-17"
+}

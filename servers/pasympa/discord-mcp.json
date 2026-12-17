@@ -1,0 +1,36 @@
+{
+  "name": "discord-mcp",
+  "repo": "https://github.com/PaSympa/discord-mcp",
+  "summary_en": "Read and send Discord messages, and manage roles, channels, and events for an allow-listed guild.",
+  "description_en": "The README starts the server with npx -y @pasympa/discord-mcp and passes DISCORD_TOKEN. It targets Node.js 22 or newer. Guild access is limited to the allow-list in the server config.",
+  "categories": [
+    "social-content"
+  ],
+  "tasks": [
+    "read Discord messages",
+    "send a Discord message",
+    "manage roles and channels"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@pasympa/discord-mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@pasympa/discord-mcp"
+    ],
+    "env": [
+      {
+        "name": "DISCORD_TOKEN",
+        "secret": true,
+        "required": true,
+        "description": "Discord bot token. The README passes it as DISCORD_TOKEN for the bot that reads and sends messages."
+      }
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/PaSympa/discord-mcp",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-17"
+}
