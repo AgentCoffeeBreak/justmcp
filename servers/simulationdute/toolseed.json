@@ -1,0 +1,24 @@
+{
+  "name": "ToolSeed",
+  "repo": "https://github.com/SimulationDuTe/ToolSeed",
+  "summary_en": "Save a working agent procedure in a local library and recall it on a later task.",
+  "description_en": "The PyPI package toolseed registers the console script toolseed-mcp, which pyproject.toml points at toolseed.mcp_server:main. Install with pip install toolseed, then start that script. Records stay in a local SQLite library.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "save an agent procedure",
+    "recall a saved procedure"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "toolseed",
+    "command": "toolseed-mcp",
+    "args": []
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/SimulationDuTe/ToolSeed",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-17"
+}

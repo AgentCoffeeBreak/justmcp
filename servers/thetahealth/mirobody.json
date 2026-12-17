@@ -6,14 +6,19 @@
     "other"
   ],
   "tasks": [
-    "developer tools"
+    "map a lab result to a code",
+    "match a health-record unit"
   ],
   "transport": "stdio",
+  "description_en": "The README starts the offline name-and-unit engine as a stdio server with uvx --python 3.12 mirobody mcp. That command does not take an API key. The PyPI package is mirobody.",
   "install": {
     "pypi": "mirobody",
     "command": "uvx",
     "args": [
-      "mirobody"
+      "--python",
+      "3.12",
+      "mirobody",
+      "mcp"
     ]
   },
   "thin": true,

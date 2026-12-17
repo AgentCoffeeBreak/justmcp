@@ -1,0 +1,30 @@
+{
+  "name": "DOS Law",
+  "repo": "https://github.com/DOS/Luat",
+  "summary_en": "Search Vietnamese statutes through the DOS law remote MCP endpoint.",
+  "description_en": "The README says the beta host is the live MCP endpoint while the production host is still rolling out. Clients send a bearer token. The official registry id is ai.dos/law. The same repository also publishes Vietnamese legal skills and the npm package @dos.ai/law.",
+  "categories": [
+    "research-knowledge"
+  ],
+  "tasks": [
+    "search Vietnamese statutes"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://beta-api.dos.ai/mcp/law",
+    "env": [
+      {
+        "name": "DOS_API_KEY",
+        "secret": true,
+        "required": true,
+        "description": "Bearer token the README sends to the DOS law remote endpoint."
+      }
+    ]
+  },
+  "license": "Apache-2.0",
+  "registry_name": "ai.dos/law",
+  "docs_url": "https://github.com/DOS/Luat",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-17"
+}

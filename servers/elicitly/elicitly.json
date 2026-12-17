@@ -1,0 +1,27 @@
+{
+  "name": "Elicitly",
+  "repo": "https://github.com/elicitly/elicitly",
+  "summary_en": "Pause an agent prompt on this machine so a person can answer before the run continues.",
+  "description_en": "The free edition README starts a local stdio server with npx -y elicitly. Claude Code can add it with claude mcp add elicitly -- npx -y elicitly. The official registry id is ai.elicitly/elicitly.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "ask a person mid-prompt"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "elicitly",
+    "command": "npx",
+    "args": [
+      "-y",
+      "elicitly"
+    ]
+  },
+  "license": "Apache-2.0",
+  "registry_name": "ai.elicitly/elicitly",
+  "docs_url": "https://github.com/elicitly/elicitly",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-17"
+}

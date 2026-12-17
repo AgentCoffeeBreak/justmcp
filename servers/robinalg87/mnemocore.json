@@ -1,0 +1,28 @@
+{
+  "name": "MnemoCore",
+  "repo": "https://github.com/RobinALG87/MnemoCore-Persistent-Cognitive-Ai-Memory",
+  "summary_en": "Read and write agent memory in a local SQLite file through the MnemoCore MCP server.",
+  "description_en": "The README installs the PyPI package mnemocore and starts the stdio server with uvx --from mnemocore mnemocore-mcp. That server is read-only unless the client config changes it. Data stays in a local SQLite file.",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "read local agent memory",
+    "store a memory note"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "mnemocore",
+    "command": "uvx",
+    "args": [
+      "--from",
+      "mnemocore",
+      "mnemocore-mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/RobinALG87/MnemoCore-Persistent-Cognitive-Ai-Memory",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-17"
+}

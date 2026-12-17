@@ -2,18 +2,20 @@
   "name": "SkillTotal",
   "repo": "https://github.com/pezhik/skilltotal",
   "summary_en": "Read static security scan of npm and PyPI packages, MCP servers, agent skills and VS Code extensions.",
+  "description_en": "The README says skilltotal mcp runs the scanner as a stdio server so an agent can check a package before installing it. The PyPI package is skilltotal.",
   "categories": [
     "developer-tools"
   ],
   "tasks": [
-    "developer tools"
+    "scan a package before install"
   ],
   "transport": "stdio",
   "install": {
     "pypi": "skilltotal",
     "command": "uvx",
     "args": [
-      "skilltotal"
+      "skilltotal",
+      "mcp"
     ]
   },
   "registry_name": "ai.skilltotal/skilltotal",
