@@ -106,6 +106,7 @@
   "license": "Apache-2.0",
   "registry_name": "ai.dos/law",
   "docs_url": "https://github.com/DOS/Luat",
+  "thin": true,
   "status": "active",
   "added": "2026-12-17"
 }

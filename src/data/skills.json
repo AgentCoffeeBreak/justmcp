@@ -11024,7 +11024,8 @@
     "install_command": "npx skills add https://github.com/mattpocock/skills/tree/main/skills/in-progress/perfect-docs",
     "updated": "2026-12-17T12:00:34Z",
     "added": "2026-12-18",
-    "logo_source": "https://github.com/mattpocock.png?size=128"
+    "logo_source": "https://github.com/mattpocock.png?size=128",
+    "indexable": false
   },
   {
     "slug": "software-factory",
@@ -11050,7 +11051,8 @@
     "install_command": "npx skills add https://github.com/mattpocock/skills/tree/main/skills/in-progress/software-factory",
     "updated": "2026-12-17T12:00:34Z",
     "added": "2026-12-18",
-    "logo_source": "https://github.com/mattpocock.png?size=128"
+    "logo_source": "https://github.com/mattpocock.png?size=128",
+    "indexable": false
   },
   {
     "slug": "research-for-me",
