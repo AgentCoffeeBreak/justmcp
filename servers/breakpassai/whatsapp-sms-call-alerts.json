@@ -1,19 +1,87 @@
 {
-  "name": "BreakPass: WhatsApp, SMS and Call Alerts",
+  "name": "BreakPass alerts",
+  "name_zh": "BreakPass 提醒",
   "repo": "https://github.com/breakpassai/breakpass-plugin",
-  "summary_en": "Look up your AI agents reach you with alerts by WhatsApp, SMS and call.",
+  "summary_en": "Send a WhatsApp, SMS, or phone call from an agent and wait until it is acknowledged.",
+  "summary_zh": "让 Agent 发送 WhatsApp、短信或电话，并等到对方确认收到。",
+  "description_en": "This repository holds client plugin files. The server is the hosted Streamable HTTP endpoint, with OAuth sign-in. The README lists get_setup_status, list_workflows, send_whatsapp, send_sms, make_call, start_workflow, get_alert_status, and cancel_alert. start_workflow runs Inform, Acknowledge, or Escalate. A paid plan is required to send alerts. The README says the product is not for emergency use and that an acknowledgement is not permission for the agent to act. This directory has not called the server.",
+  "description_zh": "这个仓库存放客户端插件文件。服务器是托管的 Streamable HTTP 端点，通过 OAuth 登录。README 列出 get_setup_status、list_workflows、send_whatsapp、send_sms、make_call、start_workflow、get_alert_status 和 cancel_alert。start_workflow 运行 Inform、Acknowledge 或 Escalate。发送提醒需要付费套餐。README 说该产品不用于紧急情况，确认收到也不等于允许 Agent 采取行动。本目录没有调用过这个服务器。",
   "categories": [
     "productivity"
   ],
   "tasks": [
-    "documents and calendar"
+    "send an alert",
+    "check alert status"
   ],
   "transport": "streamable-http",
   "install": {
     "url": "https://mcp.breakpass.ai/mcp"
   },
-  "thin": true,
+  "tools": [
+    {
+      "name": "get_setup_status",
+      "description": "Show which channels work and what setup remains.",
+      "description_zh": "显示哪些渠道可用，以及还要完成哪些设置。"
+    },
+    {
+      "name": "list_workflows",
+      "description": "List Inform, Acknowledge, and Escalate with their steps.",
+      "description_zh": "列出 Inform、Acknowledge 和 Escalate 及其步骤。"
+    },
+    {
+      "name": "send_whatsapp",
+      "description": "Send one WhatsApp message to the verified number.",
+      "description_zh": "向已验证的号码发送一条 WhatsApp。"
+    },
+    {
+      "name": "send_sms",
+      "description": "Send one SMS to the verified number.",
+      "description_zh": "向已验证的号码发送一条短信。"
+    },
+    {
+      "name": "make_call",
+      "description": "Call the verified number and read the message aloud.",
+      "description_zh": "拨打已验证的号码并朗读消息。"
+    },
+    {
+      "name": "start_workflow",
+      "description": "Start Inform, Acknowledge, or Escalate. Acknowledge retries until confirmed.",
+      "description_zh": "启动 Inform、Acknowledge 或 Escalate。Acknowledge 会重试直到确认。"
+    },
+    {
+      "name": "get_alert_status",
+      "description": "Report whether an alert was delivered, answered, and acknowledged.",
+      "description_zh": "报告一条提醒是否送达、接听和确认。"
+    },
+    {
+      "name": "cancel_alert",
+      "description": "Stop an alert that is no longer needed.",
+      "description_zh": "停止一条不再需要的提醒。"
+    }
+  ],
+  "example_prompts": [
+    "Show which alert channels are set up on my account.",
+    "Send me a WhatsApp when the report file is ready.",
+    "Check whether the last alert was acknowledged, and cancel it if it is still running."
+  ],
+  "example_prompts_zh": [
+    "显示我的账户已经设好哪些提醒渠道。",
+    "报告文件准备好时，给我发一条 WhatsApp。",
+    "查看上一条提醒是否已确认；如果还在进行，就取消它。"
+  ],
+  "limits_en": [
+    "JustMCP has not called this server.",
+    "Sending an alert needs a BreakPass account and a paid plan, per the README.",
+    "The README says a phone number is not returned in a tool result."
+  ],
+  "limits_zh": [
+    "JustMCP 没有调用过这个服务器。",
+    "按 README，发送提醒需要 BreakPass 账户和付费套餐。",
+    "README 说工具结果里不会返回电话号码。"
+  ],
+  "license": "MIT",
+  "registry_name": "ai.breakpass/whatsapp-sms-call-alerts",
+  "docs_url": "https://github.com/breakpassai/breakpass-plugin",
   "status": "active",
-  "added": "2026-12-15",
-  "registry_name": "ai.breakpass/whatsapp-sms-call-alerts"
+  "added": "2026-12-15"
 }

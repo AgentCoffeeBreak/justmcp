@@ -1,0 +1,132 @@
+{
+  "name": "Live Tennis API",
+  "name_zh": "Live Tennis API",
+  "repo": "https://github.com/livetennisapi/livetennisapi-mcp",
+  "summary_en": "Read live tennis scores, players, fixtures, and rankings from the Live Tennis API.",
+  "summary_zh": "从 Live Tennis API 读取进行中的网球比分、球员、赛程和排名。",
+  "description_en": "The README launches the npm package livetennisapi-mcp over stdio with LIVETENNISAPI_KEY, and also publishes a hosted Streamable HTTP endpoint. The tool table splits calls by plan: live matches, upcoming matches, match detail, score, player search, player profile, fixtures, and tournaments on the unpaid plan; archive and recent results on a higher plan; events, odds, rankings, and charting on the plans the README marks PRO or ULTRA. Calling a tool needs the key. This directory has not called the server.",
+  "description_zh": "README 用 npm 包 livetennisapi-mcp 通过 stdio 启动，并需要 LIVETENNISAPI_KEY，同时也提供托管的 Streamable HTTP 端点。工具表按套餐划分：未付费套餐包含进行中的比赛、即将开始的比赛、比赛详情、比分、球员搜索、球员资料、赛程和赛事；更高套餐包含存档和最近赛果；README 标为 PRO 或 ULTRA 的包括事件、赔率、排名和逐球数据。调用工具需要密钥。本目录没有调用过这个服务器。",
+  "categories": [
+    "media-food-hobby"
+  ],
+  "tasks": [
+    "live tennis scores",
+    "player and ranking lookup"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "npm": "livetennisapi-mcp",
+    "url": "https://mcp.livetennisapi.com/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "livetennisapi-mcp"
+    ],
+    "env": [
+      {
+        "name": "LIVETENNISAPI_KEY",
+        "secret": true,
+        "required": true,
+        "description": "Live Tennis API key. The README sends it as LIVETENNISAPI_KEY for the stdio process and as a bearer token for the hosted endpoint.",
+        "description_zh": "Live Tennis API 密钥。README 在 stdio 进程里使用 LIVETENNISAPI_KEY，在托管端点上作为 bearer token。"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "get_live_matches",
+      "description": "Matches in progress, with live scores. README marks this unpaid.",
+      "description_zh": "进行中的比赛和即时比分。README 标为未付费可用。"
+    },
+    {
+      "name": "get_upcoming_matches",
+      "description": "Matches starting soon. README marks this unpaid.",
+      "description_zh": "即将开始的比赛。README 标为未付费可用。"
+    },
+    {
+      "name": "get_match",
+      "description": "Full detail for one match. README marks this unpaid.",
+      "description_zh": "一场比赛的完整详情。README 标为未付费可用。"
+    },
+    {
+      "name": "get_match_score",
+      "description": "Current score for one match. README marks this unpaid.",
+      "description_zh": "一场比赛的当前比分。README 标为未付费可用。"
+    },
+    {
+      "name": "search_players",
+      "description": "Find players by name. README marks this unpaid.",
+      "description_zh": "按名字查找球员。README 标为未付费可用。"
+    },
+    {
+      "name": "get_player",
+      "description": "Profile, ranking, country, and handedness. README marks this unpaid.",
+      "description_zh": "资料、排名、国家和持拍手。README 标为未付费可用。"
+    },
+    {
+      "name": "get_fixtures",
+      "description": "Forward schedule. README marks this unpaid.",
+      "description_zh": "未来赛程。README 标为未付费可用。"
+    },
+    {
+      "name": "search_tournaments",
+      "description": "Tournament catalogue: surface, location, and category.",
+      "description_zh": "赛事目录：场地、地点和类别。"
+    },
+    {
+      "name": "get_tournament",
+      "description": "One tournament by its stable id.",
+      "description_zh": "按稳定 id 读取一项赛事。"
+    },
+    {
+      "name": "get_recent_results",
+      "description": "Completed matches and winners. README marks this as a paid plan.",
+      "description_zh": "已结束的比赛和胜者。README 标为付费套餐。"
+    },
+    {
+      "name": "search_archive_matches",
+      "description": "Historical results from the archive the README dates as 1968 to 2022.",
+      "description_zh": "README 所写 1968 到 2022 年存档中的历史赛果。"
+    },
+    {
+      "name": "get_rankings",
+      "description": "A published ranking table. README marks this PRO.",
+      "description_zh": "一份已发布的排名表。README 标为 PRO。"
+    },
+    {
+      "name": "get_match_odds",
+      "description": "Match-winner prices. README marks this PRO.",
+      "description_zh": "比赛胜负价格。README 标为 PRO。"
+    },
+    {
+      "name": "check_api_status",
+      "description": "Report whether the API answers and which plan the key is on.",
+      "description_zh": "报告 API 是否有响应，以及密钥属于哪个套餐。"
+    }
+  ],
+  "example_prompts": [
+    "Which tennis matches are in progress right now?",
+    "Find the player profile for Iga Swiatek.",
+    "Show the upcoming fixtures and say which plan my key is on."
+  ],
+  "example_prompts_zh": [
+    "现在有哪些网球比赛正在进行？",
+    "查 Iga Swiatek 的球员资料。",
+    "列出即将开始的赛程，并说明我的密钥属于哪个套餐。"
+  ],
+  "limits_en": [
+    "JustMCP has not called this server.",
+    "The README says tools can be listed without a key, and calling one needs LIVETENNISAPI_KEY.",
+    "Archive, odds, rankings, and charting tools are marked as paid plans in the README."
+  ],
+  "limits_zh": [
+    "JustMCP 没有调用过这个服务器。",
+    "README 说列出工具不需要密钥，调用工具需要 LIVETENNISAPI_KEY。",
+    "存档、赔率、排名和逐球工具在 README 里标为付费套餐。"
+  ],
+  "license": "MIT",
+  "registry_name": "io.github.livetennisapi/livetennisapi-mcp",
+  "docs_url": "https://github.com/livetennisapi/livetennisapi-mcp",
+  "status": "active",
+  "added": "2026-12-18"
+}

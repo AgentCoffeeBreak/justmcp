@@ -1,0 +1,25 @@
+{
+  "name": "Buivo",
+  "name_zh": "Buivo",
+  "repo": "https://github.com/Buivo/buivo-plugins",
+  "summary_en": "Connect a coding agent to Buivo's remote server for shared drawings and build tasks.",
+  "summary_zh": "把编程 Agent 接到 Buivo 的远程服务器，处理共享画布和构建任务。",
+  "description_en": "This repository holds client plugins. The README's remote MCP address is the Streamable HTTP endpoint below, with OAuth. The plugin README says skills for build, draw, work orders, and the company Brain are served by that endpoint for clients that load skills from the server. Tool names are not listed in the README, so this page stays a short record until they are copied from a live tool list.",
+  "description_zh": "这个仓库存放客户端插件。README 的远程 MCP 地址是下面的 Streamable HTTP 端点，使用 OAuth。插件说明说，构建、绘图、工单和公司 Brain 的技能由该端点提供给能从服务器加载技能的客户端。README 没有列出工具名，因此本页先保留为简短记录，直到有一份实际的工具清单。",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "shared design canvas"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "url": "https://mcp.buivo.ai/mcp"
+  },
+  "license": "Apache-2.0",
+  "registry_name": "ai.buivo/buivo",
+  "docs_url": "https://github.com/Buivo/buivo-plugins",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-18"
+}

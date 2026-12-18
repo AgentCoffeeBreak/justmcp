@@ -1,0 +1,25 @@
+{
+  "name": "RocketRide",
+  "name_zh": "RocketRide",
+  "repo": "https://github.com/rocketride-org/rocketride-server",
+  "summary_en": "Build and run agent pipelines on RocketRide through its hosted MCP endpoint.",
+  "summary_zh": "通过 RocketRide 的托管 MCP 端点构建并运行 Agent 流水线。",
+  "description_en": "The README connects Claude Code to the hosted Streamable HTTP endpoint and also documents pip install rocketride for the CLI. Pipelines are .pipe files. The README names an experimental agent tool, agent_rocketride, and says a coding agent builds and runs pipelines over the built-in MCP server. Individual tool names beyond that are not listed in the README, so this page stays a short record.",
+  "description_zh": "README 让 Claude Code 连接托管的 Streamable HTTP 端点，并用 pip install rocketride 安装 CLI。流水线是 .pipe 文件。README 提到一个实验性工具 agent_rocketride，并说编程 Agent 通过内置 MCP 服务器构建和运行流水线。除此之外的具体工具名没有列在 README 里，因此本页先保留为简短记录。",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "build an agent pipeline"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "pypi": "rocketride",
+    "url": "https://api.rocketride.ai/mcp"
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/rocketride-org/rocketride-server",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-18"
+}

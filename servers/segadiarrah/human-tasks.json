@@ -13,7 +13,9 @@
     "url": "https://taskmatch.ai/api/v1/protocols/mcp"
   },
   "thin": true,
-  "status": "active",
+  "status": "deprecated",
+  "description_en": "The GitHub repository named in this listing no longer exists. The hosted endpoint may still answer, but the source cannot be checked, so the listing is deprecated.",
+  "description_zh": "这条收录里的 GitHub 仓库已经不存在。托管端点也许仍有响应，但源码无法核对，因此标为废弃。",
   "added": "2026-12-15",
   "registry_name": "ai.taskmatch/human-tasks"
 }

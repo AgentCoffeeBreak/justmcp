@@ -1,0 +1,78 @@
+{
+  "name": "Cross-Code Organizer",
+  "name_zh": "跨工具配置整理",
+  "repo": "https://github.com/mcpware/cross-code-organizer",
+  "summary_en": "Scan, move, and delete AI coding-harness configs, and audit MCP tool text.",
+  "summary_zh": "扫描、移动和删除 AI 编程工具的配置，并检查 MCP 工具说明。",
+  "description_en": "The npm package @mcpware/cross-code-organizer starts its stdio MCP server with --mcp. The server source registers five tools: scan_inventory, move_item, delete_item, list_destinations, and audit_security. A scan covers the harness adapter in use, including memories, skills, commands, and MCP server entries. move_item and delete_item change files on disk. audit_security connects to configured MCP servers and runs the package's static checks on their tool definitions. This directory has not run the server.",
+  "description_zh": "npm 包 @mcpware/cross-code-organizer 加上 --mcp 会启动 stdio MCP 服务器。源码注册了五个工具：scan_inventory、move_item、delete_item、list_destinations 和 audit_security。扫描覆盖当前适配器里的记忆、技能、命令和 MCP 服务器条目。move_item 和 delete_item 会改磁盘上的文件。audit_security 会连接已配置的 MCP 服务器，并对工具定义做该包自带的静态检查。本目录没有实际运行过这个服务器。",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "scan harness config",
+    "audit MCP tool text"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@mcpware/cross-code-organizer",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@mcpware/cross-code-organizer",
+      "--mcp"
+    ]
+  },
+  "tools": [
+    {
+      "name": "scan_inventory",
+      "description": "Scan the active harness and return configs, file paths, and metadata.",
+      "description_zh": "扫描当前编程工具，返回配置、文件路径和元数据。"
+    },
+    {
+      "name": "move_item",
+      "description": "Move one scanned item from one scope to another. Run scan_inventory first.",
+      "description_zh": "把一条已扫描的配置从一个范围移到另一个范围。先运行 scan_inventory。"
+    },
+    {
+      "name": "delete_item",
+      "description": "Delete one scanned configuration item. Run scan_inventory first.",
+      "description_zh": "删除一条已扫描的配置。先运行 scan_inventory。"
+    },
+    {
+      "name": "list_destinations",
+      "description": "List scopes an item can be moved to.",
+      "description_zh": "列出一条配置可以移动到的范围。"
+    },
+    {
+      "name": "audit_security",
+      "description": "Connect to configured MCP servers and check their tool definitions for risky patterns.",
+      "description_zh": "连接已配置的 MCP 服务器，检查工具定义里的风险模式。"
+    }
+  ],
+  "example_prompts": [
+    "Scan this machine's coding-agent config and list the MCP servers it loads.",
+    "Show where the project skill named review can be moved.",
+    "Audit the MCP servers in the scan and report any tool text that asks for secrets."
+  ],
+  "example_prompts_zh": [
+    "扫描这台机器上的编程 Agent 配置，列出它加载的 MCP 服务器。",
+    "名为 review 的项目技能可以移到哪些范围？",
+    "检查扫描结果里的 MCP 服务器，报告工具说明中索取密钥的内容。"
+  ],
+  "limits_en": [
+    "JustMCP has not run this server.",
+    "move_item and delete_item change local harness files.",
+    "audit_security opens connections to the MCP servers already configured on the machine."
+  ],
+  "limits_zh": [
+    "JustMCP 没有运行过这个服务器。",
+    "move_item 和 delete_item 会修改本机的编程工具文件。",
+    "audit_security 会连接这台机器上已经配置的 MCP 服务器。"
+  ],
+  "license": "MIT",
+  "registry_name": "io.github.mcpware/cross-code-organizer",
+  "docs_url": "https://github.com/mcpware/cross-code-organizer",
+  "status": "active",
+  "added": "2026-12-18"
+}

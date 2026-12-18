@@ -1,8 +1,11 @@
 {
   "name": "chrome-cdp",
+  "name_zh": "chrome-cdp",
   "repo": "https://github.com/ethandong16/chrome-cdp",
   "summary_en": "Drive a local Chrome window over the DevTools protocol and return a compressed accessibility snapshot.",
-  "description_en": "The README's MCP entry is chrome-cdp mcp --native, which starts the stdio server with the twelve built-in tools. chrome-cdp mcp --slim keeps four of them. The package is on PyPI as chrome-cdp and also installs with uv tool install chrome-cdp. It needs Python 3.10 or newer and a local Chrome, Chromium, Brave, or Edge binary.",
+  "summary_zh": "通过 DevTools 协议操作本机 Chrome，并返回压缩后的无障碍快照。",
+  "description_en": "The README's MCP entry is chrome-cdp mcp --native, which exposes the built-in tools over stdio. chrome-cdp mcp --slim keeps a smaller set. The package is on PyPI as chrome-cdp and installs with uv tool install chrome-cdp. It needs Python 3.10 or newer and a local Chrome, Chromium, Brave, or Edge binary. Tool descriptions below are paraphrased from the native server source. This directory has not run the server.",
+  "description_zh": "README 的 MCP 配置是 chrome-cdp mcp --native，通过 stdio 提供内置工具。chrome-cdp mcp --slim 保留更小的一组。PyPI 包名是 chrome-cdp，可用 uv tool install chrome-cdp 安装。需要 Python 3.10 或更新版本，以及本机的 Chrome、Chromium、Brave 或 Edge。下面的工具说明根据原生服务器源码改写。本目录没有实际运行过这个服务器。",
   "categories": [
     "browser-automation"
   ],
@@ -20,9 +23,90 @@
       "--native"
     ]
   },
+  "tools": [
+    {
+      "name": "browser_open",
+      "description": "Open a URL in the local Chrome window and optionally return an accessibility snapshot.",
+      "description_zh": "在本机 Chrome 中打开 URL，并可以返回无障碍快照。"
+    },
+    {
+      "name": "browser_snap",
+      "description": "Return a compressed accessibility snapshot with refs for later actions.",
+      "description_zh": "返回压缩的无障碍快照，并带上后续操作使用的引用。"
+    },
+    {
+      "name": "browser_act",
+      "description": "Click, type, or press keys, then return the snapshot diff.",
+      "description_zh": "点击、输入或按键，然后返回快照差异。"
+    },
+    {
+      "name": "browser_text",
+      "description": "Read the visible text of the page.",
+      "description_zh": "读取页面上可见的文字。"
+    },
+    {
+      "name": "browser_eval",
+      "description": "Run a JavaScript expression in the page.",
+      "description_zh": "在页面里运行一段 JavaScript。"
+    },
+    {
+      "name": "browser_wait",
+      "description": "Wait for text, a selector, a URL, or the network.",
+      "description_zh": "等待文字、选择器、URL 或网络状态。"
+    },
+    {
+      "name": "browser_shot",
+      "description": "Capture a screenshot of the current page.",
+      "description_zh": "截取当前页面。"
+    },
+    {
+      "name": "browser_tabs",
+      "description": "List, open, focus, or close tabs.",
+      "description_zh": "列出、打开、聚焦或关闭标签页。"
+    },
+    {
+      "name": "browser_run",
+      "description": "Run several browser steps in one call.",
+      "description_zh": "在一次调用里执行多个浏览器步骤。"
+    },
+    {
+      "name": "browser_handoff",
+      "description": "Pause so a person can complete a step in the live window, such as login.",
+      "description_zh": "暂停，让人在打开的窗口里完成一步，例如登录。"
+    },
+    {
+      "name": "browser_console",
+      "description": "Read console messages and page errors.",
+      "description_zh": "读取控制台消息和页面错误。"
+    },
+    {
+      "name": "browser_net",
+      "description": "Read recent network requests from the page.",
+      "description_zh": "读取页面最近的网络请求。"
+    }
+  ],
+  "example_prompts": [
+    "Open the project site in local Chrome and return an accessibility snapshot.",
+    "Click the sign-in ref from the last snapshot.",
+    "Read the console errors on the current tab."
+  ],
+  "example_prompts_zh": [
+    "在本机 Chrome 打开项目网站，并返回无障碍快照。",
+    "点击上一次快照里的登录引用。",
+    "读取当前标签页的控制台错误。"
+  ],
+  "limits_en": [
+    "JustMCP has not run this server.",
+    "The browser is local. A machine without Chrome, Chromium, Brave, or Edge has nothing to drive.",
+    "The README's --slim mode does not expose this full tool list."
+  ],
+  "limits_zh": [
+    "JustMCP 没有运行过这个服务器。",
+    "浏览器在本机。没有 Chrome、Chromium、Brave 或 Edge 的机器无法驱动。",
+    "README 的 --slim 模式不会提供这份完整工具列表。"
+  ],
   "license": "MIT",
   "docs_url": "https://github.com/ethandong16/chrome-cdp",
-  "thin": true,
   "status": "active",
   "added": "2026-12-17"
 }
