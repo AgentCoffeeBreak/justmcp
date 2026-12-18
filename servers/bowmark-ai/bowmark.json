@@ -1,31 +1,72 @@
 {
-  "name": "Bowmark web data: LinkedIn, Amazon, YouTube, Reddit",
+  "name": "Bowmark",
+  "name_zh": "Bowmark",
   "repo": "https://github.com/bowmark-ai/skill",
-  "summary_en": "Read web scraping and automation for AI agents: live prices, quotes, bookings, anything behind a login.",
+  "summary_en": "Read live site data by asking Bowmark for a function library and running a short script.",
+  "summary_zh": "向 Bowmark 读取函数库并运行一小段脚本，获取网站上的实时数据。",
+  "description_en": "The README connects clients to the hosted Streamable HTTP endpoint and also publishes @bowmark/mcp on npm and bowmark-mcp on PyPI. Three tools are listed: get_library reads a typed function library for a task or a site and does not touch the site; run executes a short async JavaScript script and returns ok, result, logs, error, and ms; report records feedback about a run. The README says a new account includes 10 dollars of usage. This directory has not called the server.",
+  "description_zh": "README 让客户端连接托管的 Streamable HTTP 端点，同时在 npm 发布 @bowmark/mcp，在 PyPI 发布 bowmark-mcp。列出三个工具：get_library 读取某个任务或网站的类型化函数库，并不访问网站；run 执行一小段异步 JavaScript，并返回 ok、result、logs、error 和 ms；report 记录对某次运行的反馈。README 说新账户包含 10 美元用量。本目录没有调用过这个服务器。",
   "categories": [
     "search-scraping"
   ],
   "tasks": [
-    "web search",
-    "page extraction"
+    "read live site data",
+    "run a site script"
   ],
-  "transport": "stdio",
+  "transport": "streamable-http",
   "install": {
+    "npm": "@bowmark/mcp",
     "pypi": "bowmark-mcp",
-    "command": "uvx",
-    "args": [
-      "bowmark-mcp"
-    ],
+    "url": "https://api.bowmark.ai/mcp",
     "env": [
       {
         "name": "BOWMARK_API_KEY",
         "secret": true,
-        "description": "Required. Your Bowmark API key. Sign up at then create a key at Your first $10 of usage is free."
+        "description": "Bowmark API key for the local packages. The README's hosted endpoint signs the user in.",
+        "description_zh": "本地包使用的 Bowmark API 密钥。README 的托管端点通过登录连接。"
       }
     ]
   },
+  "tools": [
+    {
+      "name": "get_library",
+      "description": "Read the typed function library for a task or a site. The README says this call does not touch the site.",
+      "description_zh": "读取某个任务或网站的类型化函数库。README 说这次调用不访问网站。"
+    },
+    {
+      "name": "run",
+      "description": "Run a short async JavaScript script against live sites and return the result, logs, and timing.",
+      "description_zh": "对实时网站运行一小段异步 JavaScript，并返回结果、日志和耗时。"
+    },
+    {
+      "name": "report",
+      "description": "Record feedback when a run could not do the task or came back wrong.",
+      "description_zh": "当一次运行做不到任务或结果不对时，记录反馈。"
+    }
+  ],
+  "example_prompts": [
+    "Load the function library for shipping rates, then compare two carriers for a 3 lb box.",
+    "Read the library for a product page and return the current price fields.",
+    "Report that the last run returned an empty price."
+  ],
+  "example_prompts_zh": [
+    "加载运费函数库，然后比较两家承运商寄一个 3 磅包裹的价格。",
+    "读取商品页的函数库，并返回当前价格字段。",
+    "报告上一次运行返回了空的价格。"
+  ],
+  "limits_en": [
+    "JustMCP has not called this server.",
+    "The README says get_library does not contact the target site.",
+    "run executes script against live sites and needs an account."
+  ],
+  "limits_zh": [
+    "JustMCP 没有调用过这个服务器。",
+    "README 说 get_library 不会联系目标网站。",
+    "run 会对实时网站执行脚本，并且需要账户。"
+  ],
+  "license": "MIT",
   "registry_name": "ai.bowmark/bowmark",
-  "thin": true,
+  "docs_url": "https://github.com/bowmark-ai/skill",
   "status": "active",
   "added": "2026-12-09"
 }

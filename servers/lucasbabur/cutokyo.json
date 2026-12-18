@@ -1,0 +1,68 @@
+{
+  "name": "Cutokyo",
+  "name_zh": "Cutokyo",
+  "repo": "https://github.com/lucasbabur/cutokyo",
+  "summary_en": "Search saved Claude Code, Codex, and OpenCode sessions on this machine.",
+  "summary_zh": "在本机检索已保存的 Claude Code、Codex 和 OpenCode 会话。",
+  "description_en": "The npm package cutokyo installs a native CLI. The README's MCP command is npx -y cutokyo mcp serve. On first start it copies history the agents already keep into a local database. The README names session search and details, usage, coverage, inventory, resume targets, cutokyo_agent_metrics, cutokyo_inline_programs, and cutokyo_sql_query. It says the tools do not write the session store. This directory has not run the server.",
+  "description_zh": "npm 包 cutokyo 安装一个本机 CLI。README 的 MCP 命令是 npx -y cutokyo mcp serve。首次启动时，它把 Agent 已经保存的历史复制进本地数据库。README 写了会话搜索和详情、用量、覆盖、清单、可恢复的位置、cutokyo_agent_metrics、cutokyo_inline_programs 和 cutokyo_sql_query。它说这些工具不写入会话库。本目录没有实际运行过这个服务器。",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "search agent sessions",
+    "session usage"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "cutokyo",
+    "command": "npx",
+    "args": [
+      "-y",
+      "cutokyo",
+      "mcp",
+      "serve"
+    ]
+  },
+  "tools": [
+    {
+      "name": "cutokyo_agent_metrics",
+      "description": "Return the usage numbers the README says match the Metrics page.",
+      "description_zh": "返回 README 所说与指标页一致的用量数字。"
+    },
+    {
+      "name": "cutokyo_inline_programs",
+      "description": "Find throwaway scripts the README says agents write into shell commands.",
+      "description_zh": "查找 README 所说 Agent 写进 shell 命令里的临时脚本。"
+    },
+    {
+      "name": "cutokyo_sql_query",
+      "description": "Run SQL over local sessions, messages, and tool calls.",
+      "description_zh": "对本地会话、消息和工具调用运行 SQL。"
+    }
+  ],
+  "example_prompts": [
+    "Find the session where we fixed the migration.",
+    "Show usage across Claude Code and Codex for this project.",
+    "Query local sessions for messages that mention the billing module."
+  ],
+  "example_prompts_zh": [
+    "找出我们修复迁移的那次会话。",
+    "显示这个项目在 Claude Code 和 Codex 上的用量。",
+    "在本地会话里查询提到计费模块的消息。"
+  ],
+  "limits_en": [
+    "JustMCP has not run this server.",
+    "The README says the MCP tools do not modify the captured history.",
+    "The npm package covers Linux x64, Windows x64, and macOS, per the README."
+  ],
+  "limits_zh": [
+    "JustMCP 没有运行过这个服务器。",
+    "README 说 MCP 工具不会修改已捕获的历史。",
+    "按 README，npm 包覆盖 Linux x64、Windows x64 和 macOS。"
+  ],
+  "license": "Apache-2.0",
+  "docs_url": "https://github.com/lucasbabur/cutokyo",
+  "status": "active",
+  "added": "2026-12-18"
+}

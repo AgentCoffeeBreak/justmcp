@@ -1,0 +1,78 @@
+{
+  "name": "Nodewright MCP Registry",
+  "name_zh": "Nodewright MCP Registry",
+  "repo": "https://github.com/nodewright-llc/mcp-registry",
+  "summary_en": "Search the MCP Registry and check whether a listed remote endpoint answers.",
+  "summary_zh": "检索 MCP Registry，并检查其中登记的远程端点是否有响应。",
+  "description_en": "nodewright-mcp-registry is a read-oriented MCP server for the official MCP Registry. The README documents a hosted Streamable HTTP endpoint and a local stdio fallback via npx -y nodewright-mcp-registry. Tools are search_servers, get_server, list_server_versions, list_servers, and check_server_health. check_server_health probes remotes already stored on a registry entry. The README says it does not accept a caller-supplied URL. This directory has not called the server.",
+  "description_zh": "nodewright-mcp-registry 是面向官方 MCP Registry 的只读向 MCP 服务器。README 写了托管的 Streamable HTTP 端点，以及 npx -y nodewright-mcp-registry 的本地 stdio。工具是 search_servers、get_server、list_server_versions、list_servers 和 check_server_health。check_server_health 只探测登记条目里已经保存的远程地址。README 说它不接受调用者传入的 URL。本目录没有调用过这个服务器。",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "search MCP servers",
+    "check a remote endpoint"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "npm": "nodewright-mcp-registry",
+    "url": "https://mcp.nodewright.com/mcp",
+    "command": "npx",
+    "args": [
+      "-y",
+      "nodewright-mcp-registry"
+    ]
+  },
+  "tools": [
+    {
+      "name": "search_servers",
+      "description": "Find latest registry servers whose names match a substring.",
+      "description_zh": "按名称子串查找 Registry 里的最新服务器。"
+    },
+    {
+      "name": "get_server",
+      "description": "Read one server by its exact registry name. Version defaults to latest.",
+      "description_zh": "按精确的 Registry 名称读取一台服务器。版本默认最新。"
+    },
+    {
+      "name": "list_server_versions",
+      "description": "List published versions of one named server.",
+      "description_zh": "列出一台已命名服务器的已发布版本。"
+    },
+    {
+      "name": "list_servers",
+      "description": "Browse latest servers in registry name order, with no search query.",
+      "description_zh": "按 Registry 名称顺序浏览最新服务器，不带搜索词。"
+    },
+    {
+      "name": "check_server_health",
+      "description": "Probe the remote URLs stored on one registry entry. The README says it does not take a URL argument.",
+      "description_zh": "探测一条 Registry 记录里保存的远程 URL。README 说它不接受 URL 参数。"
+    }
+  ],
+  "example_prompts": [
+    "Search the MCP Registry for servers whose name contains github.",
+    "Show the latest record for one exact registry name.",
+    "Check whether that server's registered remote endpoint answers."
+  ],
+  "example_prompts_zh": [
+    "在 MCP Registry 里搜索名称包含 github 的服务器。",
+    "显示一个精确 Registry 名称的最新记录。",
+    "检查那台服务器登记的远程端点是否有响应。"
+  ],
+  "limits_en": [
+    "JustMCP has not called this server.",
+    "check_server_health does not call tools on the remote and does not read response bodies, per the README.",
+    "The local stdio package records nothing, per the README. The hosted endpoint records aggregate tool-call fields."
+  ],
+  "limits_zh": [
+    "JustMCP 没有调用过这个服务器。",
+    "按 README，check_server_health 不会调用远程工具，也不读取响应正文。",
+    "按 README，本地 stdio 包不记录数据。托管端点会记录汇总的工具调用字段。"
+  ],
+  "license": "MIT",
+  "registry_name": "io.github.nodewright-llc/mcp-registry",
+  "docs_url": "https://github.com/nodewright-llc/mcp-registry",
+  "status": "active",
+  "added": "2026-12-18"
+}

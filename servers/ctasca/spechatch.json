@@ -1,8 +1,11 @@
 {
   "name": "SpecHatch",
+  "name_zh": "SpecHatch",
   "repo": "https://github.com/ctasca/spechatch",
-  "summary_en": "Read a repo spec constitution and allocate spec IDs from the local spechatch MCP server.",
-  "description_en": "The README installs the PyPI extra with uv tool install of spechatch[mcp], or pip install of the same extra, then runs spechatch mcp. That process exposes the spec tools over stdio.",
+  "summary_en": "Read a repo spec constitution, allocate spec ids, and check spec drift from MCP.",
+  "summary_zh": "通过 MCP 读取仓库规格章程、分配规格编号，并检查规格漂移。",
+  "description_en": "The README installs the PyPI extra with uv tool install of spechatch[mcp], or pip install of the same extra, then runs spechatch mcp. The server source defines spechatch_context, spechatch_new_spec, spechatch_clarify, spechatch_verify, spechatch_roadmap_sync, spechatch_spec_lifecycle, spechatch_epic, spechatch_doctor, spechatch_security, spechatch_test_run, and spechatch_version. The core profile exposes the first five. SPECHATCH_MCP_PROFILE selects core or full. This directory has not run the server.",
+  "description_zh": "README 用 uv tool install spechatch[mcp] 或同样的 pip extra 安装，然后运行 spechatch mcp。服务器源码定义了 spechatch_context、spechatch_new_spec、spechatch_clarify、spechatch_verify、spechatch_roadmap_sync、spechatch_spec_lifecycle、spechatch_epic、spechatch_doctor、spechatch_security、spechatch_test_run 和 spechatch_version。core 配置暴露前五个。SPECHATCH_MCP_PROFILE 选择 core 或 full。本目录没有实际运行过这个服务器。",
   "categories": [
     "developer-tools"
   ],
@@ -16,11 +19,94 @@
     "command": "spechatch",
     "args": [
       "mcp"
+    ],
+    "env": [
+      {
+        "name": "SPECHATCH_MCP_PROFILE",
+        "description": "core or full. The server source defaults to full when this is unset.",
+        "description_zh": "core 或 full。服务器源码在未设置时默认为 full。"
+      }
     ]
   },
+  "tools": [
+    {
+      "name": "spechatch_context",
+      "description": "Return the constitution and active decisions for a fresh agent session.",
+      "description_zh": "为新的 Agent 会话返回章程和仍然有效的决定。"
+    },
+    {
+      "name": "spechatch_new_spec",
+      "description": "Allocate the next spec id and create the spec files.",
+      "description_zh": "分配下一个规格编号并创建规格文件。"
+    },
+    {
+      "name": "spechatch_clarify",
+      "description": "Flag unresolved clarification markers in a spec.",
+      "description_zh": "标出规格里尚未解决的澄清标记。"
+    },
+    {
+      "name": "spechatch_verify",
+      "description": "Check the repository for spec drift.",
+      "description_zh": "检查仓库里的规格漂移。"
+    },
+    {
+      "name": "spechatch_roadmap_sync",
+      "description": "Update the roadmap from the current specs.",
+      "description_zh": "根据当前规格更新路线图。"
+    },
+    {
+      "name": "spechatch_spec_lifecycle",
+      "description": "Move a spec through its lifecycle.",
+      "description_zh": "推进一个规格的生命周期。"
+    },
+    {
+      "name": "spechatch_epic",
+      "description": "Read or update an epic that groups specs.",
+      "description_zh": "读取或更新把多个规格归在一起的 epic。"
+    },
+    {
+      "name": "spechatch_doctor",
+      "description": "Run the repository health checks.",
+      "description_zh": "运行仓库健康检查。"
+    },
+    {
+      "name": "spechatch_security",
+      "description": "Run the security audit named in the README.",
+      "description_zh": "运行 README 里提到的安全审计。"
+    },
+    {
+      "name": "spechatch_test_run",
+      "description": "Run the project's tests from the MCP server.",
+      "description_zh": "从 MCP 服务器运行项目测试。"
+    },
+    {
+      "name": "spechatch_version",
+      "description": "Read or bump the project version.",
+      "description_zh": "读取或提升项目版本。"
+    }
+  ],
+  "example_prompts": [
+    "Read the spec constitution and the active decisions for this repo.",
+    "Allocate a spec id for adding OAuth login.",
+    "Check the staged diff for spec drift before I commit."
+  ],
+  "example_prompts_zh": [
+    "读取这个仓库的规格章程和仍然有效的决定。",
+    "为添加 OAuth 登录分配一个规格编号。",
+    "在我提交之前，检查暂存差异里的规格漂移。"
+  ],
+  "limits_en": [
+    "JustMCP has not run the server.",
+    "The core profile hides every tool except the five named in MCP_CORE_TOOLS.",
+    "The PyPI extra spechatch[mcp] is what the README installs. The package name recorded here is spechatch."
+  ],
+  "limits_zh": [
+    "JustMCP 没有运行过这个服务器。",
+    "core 配置只保留 MCP_CORE_TOOLS 里的五个工具。",
+    "README 安装的是 PyPI extra spechatch[mcp]。这里记录的包名是 spechatch。"
+  ],
   "license": "MIT",
   "docs_url": "https://github.com/ctasca/spechatch",
-  "thin": true,
   "status": "active",
   "added": "2026-12-17"
 }

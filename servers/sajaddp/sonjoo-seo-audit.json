@@ -1,0 +1,130 @@
+{
+  "name": "Sonjoo SEO audit",
+  "name_zh": "Sonjoo SEO 审计",
+  "repo": "https://github.com/sajaddp/sonjoo-seo-audit",
+  "summary_en": "Run a local SEO audit and read findings, rules, and crawl evidence over stdio.",
+  "summary_zh": "在本机做 SEO 审计，并通过 stdio 读取发现、规则和抓取证据。",
+  "description_en": "Sonjoo is a local website crawler and technical SEO audit tool. The README's MCP entry is the installed sonjoo binary with the argument mcp. Install is a release download or cargo install from this repository. The MCP tool manifest names audit_url, audit_status, cancel_run, list_audits, get_audit, get_findings, get_rule_pages, compare_audits, list_rules, explain_rule, audit_config, manage_profile, manage_schedule, log_import, log_crawlers, and log_coverage. The README says core audits need no account and no third-party API key. This directory has not run the server.",
+  "description_zh": "Sonjoo 是本机网站爬虫和技术 SEO 审计工具。README 的 MCP 配置是已安装的 sonjoo 程序加上参数 mcp。安装方式是下载发布包，或在这个仓库里用 cargo 安装。MCP 工具清单包括 audit_url、audit_status、cancel_run、list_audits、get_audit、get_findings、get_rule_pages、compare_audits、list_rules、explain_rule、audit_config、manage_profile、manage_schedule、log_import、log_crawlers 和 log_coverage。README 说核心审计不需要账号，也不需要第三方 API 密钥。本目录没有实际运行过这个服务器。",
+  "categories": [
+    "seo-keywords"
+  ],
+  "tasks": [
+    "audit a page",
+    "read crawl findings"
+  ],
+  "transport": "stdio",
+  "install": {
+    "command": "sonjoo",
+    "args": [
+      "mcp"
+    ]
+  },
+  "tools": [
+    {
+      "name": "audit_url",
+      "description": "Start an audit of a URL the operator is allowed to inspect.",
+      "description_zh": "对操作者有权检查的 URL 开始一次审计。"
+    },
+    {
+      "name": "audit_status",
+      "description": "Read the status of a running audit.",
+      "description_zh": "查看一次正在进行的审计的状态。"
+    },
+    {
+      "name": "cancel_run",
+      "description": "Cancel a running audit.",
+      "description_zh": "取消一次正在进行的审计。"
+    },
+    {
+      "name": "list_audits",
+      "description": "List saved audits.",
+      "description_zh": "列出已保存的审计。"
+    },
+    {
+      "name": "get_audit",
+      "description": "Read one saved audit.",
+      "description_zh": "读取一次已保存的审计。"
+    },
+    {
+      "name": "get_findings",
+      "description": "Read findings for an audit, including affected URLs.",
+      "description_zh": "读取一次审计的发现，包括受影响的 URL。"
+    },
+    {
+      "name": "get_rule_pages",
+      "description": "Read the pages attached to one rule.",
+      "description_zh": "读取一条规则涉及的页面。"
+    },
+    {
+      "name": "compare_audits",
+      "description": "Compare two saved audits.",
+      "description_zh": "比较两次已保存的审计。"
+    },
+    {
+      "name": "list_rules",
+      "description": "List the audit rules in the installed copy. The README uses this to confirm discovery.",
+      "description_zh": "列出已安装副本里的审计规则。README 用它确认工具已被发现。"
+    },
+    {
+      "name": "explain_rule",
+      "description": "Explain one audit rule.",
+      "description_zh": "解释一条审计规则。"
+    },
+    {
+      "name": "audit_config",
+      "description": "Read or update audit configuration.",
+      "description_zh": "读取或更新审计配置。"
+    },
+    {
+      "name": "manage_profile",
+      "description": "Manage a saved site profile.",
+      "description_zh": "管理已保存的站点配置。"
+    },
+    {
+      "name": "manage_schedule",
+      "description": "Manage a scheduled audit.",
+      "description_zh": "管理一次排程审计。"
+    },
+    {
+      "name": "log_import",
+      "description": "Import a log into Sonjoo.",
+      "description_zh": "把一份日志导入 Sonjoo。"
+    },
+    {
+      "name": "log_crawlers",
+      "description": "Read crawler activity from imported logs.",
+      "description_zh": "从导入的日志读取爬虫活动。"
+    },
+    {
+      "name": "log_coverage",
+      "description": "Read coverage derived from imported logs.",
+      "description_zh": "读取由导入日志得出的覆盖情况。"
+    }
+  ],
+  "example_prompts": [
+    "List the audit rules this Sonjoo install knows.",
+    "Audit the site homepage as a single page and do not save it to history.",
+    "Show the findings from the latest saved audit."
+  ],
+  "example_prompts_zh": [
+    "列出这次 Sonjoo 安装认识的审计规则。",
+    "把网站首页当作单页审计，不要写入历史。",
+    "显示最近一次已保存审计的发现。"
+  ],
+  "limits_en": [
+    "JustMCP has not run this server.",
+    "The README says to audit a site you are authorized to inspect.",
+    "Browser measurements need a local Chromium. Without it, Sonjoo continues with HTTP checks."
+  ],
+  "limits_zh": [
+    "JustMCP 没有运行过这个服务器。",
+    "README 说应审计你有权检查的网站。",
+    "浏览器测量需要本机 Chromium。没有它时，Sonjoo 继续做 HTTP 检查。"
+  ],
+  "license": "MIT",
+  "registry_name": "io.github.sajaddp/sonjoo",
+  "docs_url": "https://github.com/sajaddp/sonjoo-seo-audit",
+  "status": "active",
+  "added": "2026-12-18"
+}

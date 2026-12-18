@@ -1,0 +1,111 @@
+{
+  "name": "SplashShell",
+  "name_zh": "SplashShell",
+  "repo": "https://github.com/yotsuda/SplashShell",
+  "summary_en": "Share one visible terminal with an agent: run commands, peek the screen, and send keystrokes.",
+  "summary_zh": "和 Agent 共用一个看得见的终端：执行命令、查看画面，并发送按键。",
+  "description_en": "The npm package splashshell starts a stdio MCP server. The README's client entry is npx -y splashshell. It opens a real terminal window and keeps that session across tool calls. Shell tools cover listing adapters, starting a console, running a pipeline, waiting, peeking at the screen, sending keystrokes to a busy console, and closing a window. File tools are read_file, write_file, edit_file, search_files, and find_files. Adapters include shells, language REPLs, and debuggers named in the README. This directory has not run the server.",
+  "description_zh": "npm 包 splashshell 启动一个 stdio MCP 服务器。README 的客户端配置是 npx -y splashshell。它打开一个真实的终端窗口，并在多次工具调用之间保持同一个会话。终端工具包括列出适配器、启动控制台、运行命令、等待、查看画面、向忙碌的控制台发送按键，以及关闭窗口。文件工具是 read_file、write_file、edit_file、search_files 和 find_files。README 列出的适配器包括 shell、语言 REPL 和调试器。本目录没有实际运行过这个服务器。",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "run a shell command",
+    "read a terminal screen"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "splashshell",
+    "command": "npx",
+    "args": [
+      "-y",
+      "splashshell"
+    ]
+  },
+  "tools": [
+    {
+      "name": "list_shells",
+      "description": "List adapters this build can start, including shells, REPLs, and debuggers.",
+      "description_zh": "列出这个版本能启动的适配器，包括 shell、REPL 和调试器。"
+    },
+    {
+      "name": "start_console",
+      "description": "Open a visible terminal for one adapter. The README accepts cwd, banner, and reason.",
+      "description_zh": "为一种适配器打开可见终端。README 接受 cwd、banner 和 reason。"
+    },
+    {
+      "name": "execute_command",
+      "description": "Run a pipeline in a console of the requested shell, starting one if needed.",
+      "description_zh": "在指定 shell 的控制台里运行一条命令，必要时自动启动控制台。"
+    },
+    {
+      "name": "wait_for_completion",
+      "description": "Wait for busy consoles and return cached output after a timeout.",
+      "description_zh": "等待忙碌的控制台，并在超时后返回缓存的输出。"
+    },
+    {
+      "name": "peek_console",
+      "description": "Read what a console is showing without sending input.",
+      "description_zh": "查看控制台当前画面，不发送输入。"
+    },
+    {
+      "name": "send_input",
+      "description": "Send keystrokes to a busy console. The README rejects this when the console is idle.",
+      "description_zh": "向忙碌的控制台发送按键。README 说控制台空闲时会拒绝。"
+    },
+    {
+      "name": "close_console",
+      "description": "Close a console window. A busy console needs force, per the README.",
+      "description_zh": "关闭控制台窗口。README 说忙碌的控制台需要 force。"
+    },
+    {
+      "name": "read_file",
+      "description": "Read a file. The README groups this with the file tools.",
+      "description_zh": "读取文件。README 把它归在文件工具里。"
+    },
+    {
+      "name": "write_file",
+      "description": "Write a file. The README groups this with the file tools.",
+      "description_zh": "写入文件。README 把它归在文件工具里。"
+    },
+    {
+      "name": "edit_file",
+      "description": "Edit a file. The README groups this with the file tools.",
+      "description_zh": "编辑文件。README 把它归在文件工具里。"
+    },
+    {
+      "name": "search_files",
+      "description": "Search file contents. The README groups this with the file tools.",
+      "description_zh": "搜索文件内容。README 把它归在文件工具里。"
+    },
+    {
+      "name": "find_files",
+      "description": "Find files by name. The README groups this with the file tools.",
+      "description_zh": "按名称查找文件。README 把它归在文件工具里。"
+    }
+  ],
+  "example_prompts": [
+    "List the shells this SplashShell build can start.",
+    "Open a bash console in this project and run the test command.",
+    "Peek at the console that is waiting for input and send Enter."
+  ],
+  "example_prompts_zh": [
+    "列出这个 SplashShell 版本能启动的 shell。",
+    "在这个项目里打开 bash，并运行测试命令。",
+    "查看正在等待输入的控制台，然后发送回车。"
+  ],
+  "limits_en": [
+    "JustMCP has not run this server.",
+    "The README says secrets typed in the visible window stay out of the agent's view.",
+    "send_input is limited to 256 characters and is refused while the console is idle."
+  ],
+  "limits_zh": [
+    "JustMCP 没有运行过这个服务器。",
+    "README 说在可见窗口里手工输入的密钥不会进入 Agent 的视野。",
+    "send_input 最多 256 个字符，控制台空闲时会被拒绝。"
+  ],
+  "license": "MIT",
+  "docs_url": "https://github.com/yotsuda/SplashShell",
+  "status": "active",
+  "added": "2026-12-18"
+}

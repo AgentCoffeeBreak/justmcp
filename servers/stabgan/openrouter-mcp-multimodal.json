@@ -1,0 +1,173 @@
+{
+  "name": "OpenRouter Multimodal",
+  "name_zh": "OpenRouter 多模态",
+  "repo": "https://github.com/stabgan/openrouter-mcp-multimodal",
+  "summary_en": "Call OpenRouter chat, image, audio, video, embedding, and rerank tools over stdio.",
+  "summary_zh": "通过 stdio 调用 OpenRouter 的对话、图像、音频、视频、嵌入和重排工具。",
+  "description_en": "The README's recommended launch is bunx with the npm package @stabgan/openrouter-mcp-multimodal. The same release is also on PyPI as mcp-server-openrouter-multimodal and on Docker Hub. The server speaks newline-delimited JSON-RPC over stdio. The README lists chat, vision, audio, video, model catalog, embedding, rerank, and decision tools. Local reads stay inside OPENROUTER_INPUT_DIR and writes inside OPENROUTER_OUTPUT_DIR. This directory has not run the server.",
+  "description_zh": "README 推荐用 bunx 启动 npm 包 @stabgan/openrouter-mcp-multimodal。同一版本也在 PyPI（mcp-server-openrouter-multimodal）和 Docker Hub。服务器通过 stdio 使用换行分隔的 JSON-RPC。README 列出对话、视觉、音频、视频、模型目录、嵌入、重排和决策工具。本地读取限制在 OPENROUTER_INPUT_DIR，写入限制在 OPENROUTER_OUTPUT_DIR。本目录没有实际运行过这个服务器。",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "chat completion",
+    "image and audio",
+    "embeddings"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "@stabgan/openrouter-mcp-multimodal",
+    "pypi": "mcp-server-openrouter-multimodal",
+    "docker": "stabgan/openrouter-mcp-multimodal",
+    "command": "bunx",
+    "args": [
+      "@stabgan/openrouter-mcp-multimodal"
+    ],
+    "env": [
+      {
+        "name": "OPENROUTER_API_KEY",
+        "secret": true,
+        "required": true,
+        "description": "OpenRouter API key. The README marks it required.",
+        "description_zh": "OpenRouter API 密钥。README 标明为必填。"
+      },
+      {
+        "name": "OPENROUTER_DEFAULT_MODEL",
+        "description": "Default chat and analysis model. The README default is openrouter/free.",
+        "description_zh": "默认的对话和分析模型。README 的默认值是 openrouter/free。"
+      },
+      {
+        "name": "OPENROUTER_OUTPUT_DIR",
+        "description": "Directory the server may write into. The README default is the working directory.",
+        "description_zh": "服务器允许写入的目录。README 的默认值是当前工作目录。"
+      },
+      {
+        "name": "OPENROUTER_INPUT_DIR",
+        "description": "Directory the server may read. The README default is the output directory.",
+        "description_zh": "服务器允许读取的目录。README 的默认值是输出目录。"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "chat_completion",
+      "description": "Send a chat completion. The README lists this under chat.",
+      "description_zh": "发送一次对话补全。README 把它列在对话类。"
+    },
+    {
+      "name": "start_chat_completion",
+      "description": "Start a chat completion that can finish later. Listed under chat.",
+      "description_zh": "启动一个可以稍后完成的对话补全。列在对话类。"
+    },
+    {
+      "name": "get_chat_completion_status",
+      "description": "Read the status of a chat completion started earlier.",
+      "description_zh": "查看先前启动的对话补全的状态。"
+    },
+    {
+      "name": "analyze_image",
+      "description": "Analyze an image from a sandboxed path, URL, or data URL.",
+      "description_zh": "分析沙箱路径、URL 或 data URL 中的图像。"
+    },
+    {
+      "name": "generate_image",
+      "description": "Generate an image. The README says generated media can use save_path.",
+      "description_zh": "生成图像。README 说生成的媒体可以用 save_path 保存。"
+    },
+    {
+      "name": "analyze_audio",
+      "description": "Analyze an audio file. Listed under audio in the README.",
+      "description_zh": "分析音频文件。README 列在音频类。"
+    },
+    {
+      "name": "generate_audio",
+      "description": "Generate speech audio. The README names a default TTS model and voice.",
+      "description_zh": "生成语音。README 写了默认的语音模型和音色。"
+    },
+    {
+      "name": "speech_to_text",
+      "description": "Transcribe speech. Listed under audio in the README.",
+      "description_zh": "把语音转成文字。README 列在音频类。"
+    },
+    {
+      "name": "analyze_video",
+      "description": "Analyze a video. Listed under video in the README.",
+      "description_zh": "分析视频。README 列在视频类。"
+    },
+    {
+      "name": "generate_video",
+      "description": "Start video generation. The README lists a separate status tool for the job.",
+      "description_zh": "开始生成视频。README 另有一个工具查看任务状态。"
+    },
+    {
+      "name": "get_video_status",
+      "description": "Read the status of a video generation job.",
+      "description_zh": "查看视频生成任务的状态。"
+    },
+    {
+      "name": "search_models",
+      "description": "Search the model catalog. Listed under catalog.",
+      "description_zh": "搜索模型目录。列在目录类。"
+    },
+    {
+      "name": "get_model_info",
+      "description": "Read one model record from the catalog.",
+      "description_zh": "读取目录中的一条模型记录。"
+    },
+    {
+      "name": "validate_model",
+      "description": "Check that a model id is accepted.",
+      "description_zh": "检查一个模型 id 是否可用。"
+    },
+    {
+      "name": "get_generation",
+      "description": "Read a generation record. Listed under catalog.",
+      "description_zh": "读取一条生成记录。列在目录类。"
+    },
+    {
+      "name": "health_check",
+      "description": "Check that the server can reach OpenRouter.",
+      "description_zh": "检查服务器能否连上 OpenRouter。"
+    },
+    {
+      "name": "embed_text",
+      "description": "Embed text. Listed under retrieval.",
+      "description_zh": "为文本生成嵌入。列在检索类。"
+    },
+    {
+      "name": "rerank_documents",
+      "description": "Rerank documents. Listed under retrieval.",
+      "description_zh": "对文档重新排序。列在检索类。"
+    },
+    {
+      "name": "decide",
+      "description": "Return a calibrated decision. The README mentions noul, choice, and score modes.",
+      "description_zh": "返回一个校准过的判断。README 提到 noul、choice 和 score 几种模式。"
+    }
+  ],
+  "example_prompts": [
+    "Use chat_completion with the default model to summarize this note.",
+    "Analyze the image in the input directory and name the objects you can see.",
+    "Search models that can transcribe speech, then call speech_to_text on the wav file."
+  ],
+  "example_prompts_zh": [
+    "用默认模型调用 chat_completion，给这段笔记写摘要。",
+    "分析输入目录里的这张图，说出你能看到的物体。",
+    "先搜索能转写语音的模型，再对这个 wav 文件调用 speech_to_text。"
+  ],
+  "limits_en": [
+    "JustMCP has not run this server.",
+    "The README says sandbox roots and limits are read from the process environment, not from a dotenv file.",
+    "Hidden aliases generate_image_dedicated, text_to_speech, and generate_video_from_image call the same tools as the public names."
+  ],
+  "limits_zh": [
+    "JustMCP 没有运行过这个服务器。",
+    "README 说沙箱目录和限额从进程环境读取，不从 dotenv 文件读取。",
+    "隐藏别名 generate_image_dedicated、text_to_speech、generate_video_from_image 调用的是同名公开工具。"
+  ],
+  "license": "Apache-2.0",
+  "registry_name": "io.github.stabgan/openrouter-multimodal",
+  "docs_url": "https://github.com/stabgan/openrouter-mcp-multimodal",
+  "status": "active",
+  "added": "2026-12-18"
+}

@@ -1,0 +1,109 @@
+{
+  "name": "Mnemo",
+  "name_zh": "Mnemo",
+  "repo": "https://github.com/n24q02m/mnemo",
+  "summary_en": "Store and search agent memory in a local SQLite database through the Mnemo MCP server.",
+  "summary_zh": "用 Mnemo MCP 服务器在本地 SQLite 里保存和检索 Agent 记忆。",
+  "description_en": "PyPI package n24q02m-mnemo. The README's stdio command is uvx --python 3.14 n24q02m-mnemo mcp. A bare launch serves Streamable HTTP on the local machine. Memory is a local SQLite database. The README's recommended tools are add_memory, search_memory, list_memories, update_memory, delete_memory, export_memories, import_memories, memory_stats, restore_memory, archived_memories, and consolidate_memories. A legacy memory dispatcher is marked deprecated. This directory has not run the server.",
+  "description_zh": "PyPI 包名是 n24q02m-mnemo。README 的 stdio 命令是 uvx --python 3.14 n24q02m-mnemo mcp。不带子命令启动时，会在本机提供 Streamable HTTP。记忆存在本地 SQLite。README 推荐的工具是 add_memory、search_memory、list_memories、update_memory、delete_memory、export_memories、import_memories、memory_stats、restore_memory、archived_memories 和 consolidate_memories。旧的 memory 分发工具被标为废弃。本目录没有实际运行过这个服务器。",
+  "categories": [
+    "research-knowledge"
+  ],
+  "tasks": [
+    "save agent memory",
+    "search memory"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "n24q02m-mnemo",
+    "command": "uvx",
+    "args": [
+      "--python",
+      "3.14",
+      "n24q02m-mnemo",
+      "mcp"
+    ]
+  },
+  "tools": [
+    {
+      "name": "add_memory",
+      "description": "Store one memory. The README lists this as a single-purpose tool.",
+      "description_zh": "保存一条记忆。README 把它列为单一用途工具。"
+    },
+    {
+      "name": "search_memory",
+      "description": "Search stored memories. The README describes hybrid search.",
+      "description_zh": "检索已保存的记忆。README 描述为混合搜索。"
+    },
+    {
+      "name": "list_memories",
+      "description": "List stored memories.",
+      "description_zh": "列出已保存的记忆。"
+    },
+    {
+      "name": "update_memory",
+      "description": "Update one stored memory.",
+      "description_zh": "更新一条已保存的记忆。"
+    },
+    {
+      "name": "delete_memory",
+      "description": "Delete one stored memory.",
+      "description_zh": "删除一条已保存的记忆。"
+    },
+    {
+      "name": "export_memories",
+      "description": "Export stored memories.",
+      "description_zh": "导出已保存的记忆。"
+    },
+    {
+      "name": "import_memories",
+      "description": "Import memories into the local store.",
+      "description_zh": "把记忆导入本地存储。"
+    },
+    {
+      "name": "memory_stats",
+      "description": "Return counts and stats for the memory store.",
+      "description_zh": "返回记忆库的数量和统计。"
+    },
+    {
+      "name": "restore_memory",
+      "description": "Restore a memory that was archived.",
+      "description_zh": "恢复一条已归档的记忆。"
+    },
+    {
+      "name": "archived_memories",
+      "description": "List archived memories.",
+      "description_zh": "列出已归档的记忆。"
+    },
+    {
+      "name": "consolidate_memories",
+      "description": "Consolidate memories. The README describes an LLM consolidation action.",
+      "description_zh": "合并记忆。README 把它描述为一次模型合并操作。"
+    }
+  ],
+  "example_prompts": [
+    "Save a memory that this repo uses uv and Python 3.14.",
+    "Search memory for the database migration we decided last week.",
+    "Export the current memories so I can back them up."
+  ],
+  "example_prompts_zh": [
+    "保存一条记忆：这个仓库使用 uv 和 Python 3.14。",
+    "在记忆里搜索我们上周决定的数据库迁移。",
+    "导出当前记忆，方便我备份。"
+  ],
+  "limits_en": [
+    "JustMCP has not run this server.",
+    "The README says the legacy memory tool is deprecated in favor of the single-purpose tools.",
+    "The stdio command in this listing passes --python 3.14, matching the README."
+  ],
+  "limits_zh": [
+    "JustMCP 没有运行过这个服务器。",
+    "README 说旧的 memory 工具已废弃，改用单一用途工具。",
+    "这条收录的 stdio 命令按 README 传入 --python 3.14。"
+  ],
+  "license": "Apache-2.0",
+  "registry_name": "io.github.n24q02m/mnemo",
+  "docs_url": "https://github.com/n24q02m/mnemo",
+  "status": "active",
+  "added": "2026-12-18"
+}

@@ -1,0 +1,129 @@
+{
+  "name": "austere-axi",
+  "name_zh": "austere-axi",
+  "repo": "https://github.com/MandalorianBatman/austere-axi",
+  "summary_en": "Review agent-written pages: validate a spec, open it, and wait for reviewer notes.",
+  "summary_zh": "审阅 Agent 写的页面：检查规格、打开页面，并等待审阅批注。",
+  "description_en": "The npm package austere-axi includes the stdio server austere-axi mcp. The install doc says each tool runs the CLI command of the same name. The review loop is spec, check, open, poll, and reply. poll waits for notes and returns status timeout after 50 seconds by default so the agent can poll again. Further tools read and restore page history, post cards, and publish a page when cloud features are on. This directory has not run the server.",
+  "description_zh": "npm 包 austere-axi 包含 stdio 服务器 austere-axi mcp。安装文档说每个工具对应同名 CLI 命令。审阅循环是 spec、check、open、poll 和 reply。poll 等待批注，默认 50 秒后返回 timeout，以便 Agent 再次轮询。其余工具读取和恢复页面历史、发送卡片，并在云功能打开时发布页面。本目录没有实际运行过这个服务器。",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "review a generated page",
+    "wait for review notes"
+  ],
+  "transport": "stdio",
+  "install": {
+    "npm": "austere-axi",
+    "command": "npx",
+    "args": [
+      "-y",
+      "austere-axi",
+      "mcp"
+    ],
+    "env": [
+      {
+        "name": "AUSTERE_AXI_NO_OPEN",
+        "description": "Set to 1 so open prints a link instead of opening a screen. Documented in the install notes.",
+        "description_zh": "设为 1 时，open 打印链接而不是打开屏幕。安装说明里有记载。"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "name": "spec",
+      "description": "Return the component reference. With no groups, the install doc says it also returns help.",
+      "description_zh": "返回组件参考。安装文档说不带 groups 时也会返回帮助。"
+    },
+    {
+      "name": "check",
+      "description": "Validate a page file.",
+      "description_zh": "校验一个页面文件。"
+    },
+    {
+      "name": "open",
+      "description": "Open a page for review.",
+      "description_zh": "打开一个页面供审阅。"
+    },
+    {
+      "name": "poll",
+      "description": "Wait for reviewer notes. The install doc says the default wait ends at 50 seconds.",
+      "description_zh": "等待审阅批注。安装文档说默认等待在 50 秒结束。"
+    },
+    {
+      "name": "reply",
+      "description": "Reply to a note from a poll.",
+      "description_zh": "回复一次 poll 带回的批注。"
+    },
+    {
+      "name": "patch",
+      "description": "Apply an edit to a page, including a copy from another page.",
+      "description_zh": "修改一个页面，也可以从另一个页面复制一部分。"
+    },
+    {
+      "name": "find",
+      "description": "Find a part of a page.",
+      "description_zh": "查找页面的一部分。"
+    },
+    {
+      "name": "outline",
+      "description": "List the structure of a page.",
+      "description_zh": "列出页面结构。"
+    },
+    {
+      "name": "show",
+      "description": "Show one part of a page.",
+      "description_zh": "显示页面的一部分。"
+    },
+    {
+      "name": "history",
+      "description": "List earlier revisions of a page.",
+      "description_zh": "列出页面的早期版本。"
+    },
+    {
+      "name": "restore",
+      "description": "Restore a revision.",
+      "description_zh": "恢复一个版本。"
+    },
+    {
+      "name": "changes",
+      "description": "Show what changed in a page.",
+      "description_zh": "显示页面改了什么。"
+    },
+    {
+      "name": "decisions",
+      "description": "Read recorded decisions on a page.",
+      "description_zh": "读取页面上记录的决定。"
+    },
+    {
+      "name": "components",
+      "description": "Search, show, list, or add a component pack. Add accepts an npm package name.",
+      "description_zh": "搜索、显示、列出或添加组件包。添加时接受 npm 包名。"
+    }
+  ],
+  "example_prompts": [
+    "Validate plan.html and open it for review.",
+    "Poll for reviewer notes on this checkout.",
+    "Show the outline of the page the reviewer just annotated."
+  ],
+  "example_prompts_zh": [
+    "校验 plan.html 并打开它供审阅。",
+    "轮询这个检出目录上的审阅批注。",
+    "显示审阅者刚刚批注的页面大纲。"
+  ],
+  "limits_en": [
+    "JustMCP has not run this server.",
+    "The install doc says publish tools are listed when cloud features are on and the machine is signed in.",
+    "Needs Node.js 22.18 or later, per the install doc."
+  ],
+  "limits_zh": [
+    "JustMCP 没有运行过这个服务器。",
+    "安装文档说，云功能打开并且本机已登录时，才会列出发布工具。",
+    "按安装文档，需要 Node.js 22.18 或更新版本。"
+  ],
+  "license": "MIT",
+  "docs_url": "https://github.com/MandalorianBatman/austere-axi",
+  "status": "active",
+  "added": "2026-12-18"
+}

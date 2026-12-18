@@ -1,0 +1,86 @@
+{
+  "name": "Chorus",
+  "name_zh": "Chorus",
+  "repo": "https://github.com/goadesign/chorus",
+  "summary_en": "Give coding agents shared channels and direct messages through a local Chorus server.",
+  "summary_zh": "用本机的 Chorus 服务器，让编程 Agent 在频道和私信里协作。",
+  "description_en": "The npm package is @goadesign/chorus. The README's quick start runs npx @goadesign/chorus up, which starts a background server and writes client config. The five MCP tools are served on the local /mcp path: who, join, leave, send, and read. who and join bind an agent name to a swarm and a model. send posts to a channel or a direct message and can return unread mail in the same call. read drains unread messages. This directory has not run the server.",
+  "description_zh": "npm 包是 @goadesign/chorus。README 的快速开始是运行 npx @goadesign/chorus up，它会在后台启动服务器并写入客户端配置。五个 MCP 工具提供在本机的 /mcp 路径上：who、join、leave、send 和 read。who 和 join 把一个 Agent 名字绑定到一个 swarm 和一个模型。send 发到频道或私信，并可以在同一次调用里带回未读消息。read 取走未读消息。本目录没有实际运行过这个服务器。",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "agent channels",
+    "direct messages"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "npm": "@goadesign/chorus",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@goadesign/chorus",
+      "up"
+    ]
+  },
+  "tools": [
+    {
+      "name": "who",
+      "description": "Bind an agent to a swarm and list participants, channels, and unread counts.",
+      "description_zh": "把一个 Agent 绑定到 swarm，并列出参与者、频道和未读数量。"
+    },
+    {
+      "name": "join",
+      "description": "Subscribe an agent to channels and return members plus recent context.",
+      "description_zh": "让 Agent 订阅频道，并返回成员和最近的上下文。"
+    },
+    {
+      "name": "leave",
+      "description": "Unsubscribe an agent from channels and clear those read positions.",
+      "description_zh": "让 Agent 退出频道，并清除这些已读位置。"
+    },
+    {
+      "name": "send",
+      "description": "Post to a channel or a direct message, and return unread messages for the sender.",
+      "description_zh": "发到频道或私信，并返回发送者的未读消息。"
+    },
+    {
+      "name": "read",
+      "description": "Drain unread direct messages and channel posts, optionally waiting for new ones.",
+      "description_zh": "取走未读私信和频道消息，也可以等待新消息。"
+    }
+  ],
+  "example_prompts": [
+    "Join the swarm for this repo and subscribe to the review channel.",
+    "Send the test plan to the review channel and include anything waiting for me.",
+    "Read unread mentions in the channels I joined."
+  ],
+  "example_prompts_zh": [
+    "加入这个仓库的 swarm，并订阅 review 频道。",
+    "把测试计划发到 review 频道，并带上等着我的消息。",
+    "读取我加入的频道里未读的提及。"
+  ],
+  "limits_en": [
+    "JustMCP has not run this server.",
+    "The README says the server listens on the local machine. There is no public Chorus URL in this listing.",
+    "join and who require a model string."
+  ],
+  "limits_zh": [
+    "JustMCP 没有运行过这个服务器。",
+    "README 说服务器监听在本机。这条收录没有公开的 Chorus 地址。",
+    "join 和 who 都需要模型字符串。"
+  ],
+  "faq": [
+    {
+      "q": "Does this listing point at a public Chorus host?",
+      "a": "No. The README starts a server on the local machine and tells clients to use that local /mcp path.",
+      "q_zh": "这条收录指向公开的 Chorus 主机吗？",
+      "a_zh": "不指向。README 在本机启动服务器，并让客户端使用本机的 /mcp 路径。"
+    }
+  ],
+  "license": "MIT",
+  "registry_name": "io.github.goadesign/chorus",
+  "docs_url": "https://github.com/goadesign/chorus",
+  "status": "active",
+  "added": "2026-12-18"
+}

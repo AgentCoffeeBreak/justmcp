@@ -1,0 +1,158 @@
+{
+  "name": "Computer Use Mini",
+  "name_zh": "Computer Use Mini",
+  "repo": "https://github.com/joenayer/computer-use-mini",
+  "summary_en": "Drive a local shell, files, signed-in Chrome, and desktop UI from one Rust binary.",
+  "summary_zh": "用一个 Rust 程序操作本机终端、文件、已登录的 Chrome 和桌面界面。",
+  "description_en": "The crate and command are mini-mcpd. The README installs it with cargo install mini-mcpd, Homebrew, Scoop, or the repository install script, then writes client config with mini-mcpd --mcp-config. Clients use a local Streamable HTTP endpoint. The README's tool table names system, shell, filesystem, browser, desktop, and batch tools. This directory has not run the server.",
+  "description_zh": "包和命令都叫 mini-mcpd。README 用 cargo install mini-mcpd、Homebrew、Scoop 或仓库里的安装脚本安装，再用 mini-mcpd --mcp-config 写入客户端配置。客户端使用本机的 Streamable HTTP 端点。README 的工具表包含系统、终端、文件系统、浏览器、桌面和 batch。本目录没有实际运行过这个服务器。",
+  "categories": [
+    "browser-automation"
+  ],
+  "tasks": [
+    "local browser control",
+    "local shell and files"
+  ],
+  "transport": "streamable-http",
+  "install": {
+    "command": "mini-mcpd",
+    "args": [
+      "--mcp-config",
+      "--client",
+      "cursor",
+      "--write"
+    ]
+  },
+  "tools": [
+    {
+      "name": "about_this_machine",
+      "description": "Describe this machine. The README groups it with system tools.",
+      "description_zh": "描述这台机器。README 把它归在系统工具。"
+    },
+    {
+      "name": "system_info",
+      "description": "Read CPU, memory, disks, and listening ports, as the README's system row describes.",
+      "description_zh": "读取 CPU、内存、磁盘和监听端口，如 README 的系统行所述。"
+    },
+    {
+      "name": "shell_exec",
+      "description": "Run a shell command. The README groups it with the shell tools.",
+      "description_zh": "运行一条 shell 命令。README 把它归在终端工具。"
+    },
+    {
+      "name": "pty_start",
+      "description": "Start a persistent terminal session.",
+      "description_zh": "启动一个持久的终端会话。"
+    },
+    {
+      "name": "pty_io",
+      "description": "Read and write a persistent terminal session.",
+      "description_zh": "读写一个持久的终端会话。"
+    },
+    {
+      "name": "pty_manage",
+      "description": "Manage a persistent terminal session.",
+      "description_zh": "管理一个持久的终端会话。"
+    },
+    {
+      "name": "fs_list",
+      "description": "List a directory. The README groups it with filesystem tools.",
+      "description_zh": "列出目录。README 把它归在文件系统工具。"
+    },
+    {
+      "name": "fs_read",
+      "description": "Read a file, including the document types named in the README.",
+      "description_zh": "读取文件，包括 README 点名的文档类型。"
+    },
+    {
+      "name": "fs_search",
+      "description": "Search files. The README mentions ripgrep.",
+      "description_zh": "搜索文件。README 提到 ripgrep。"
+    },
+    {
+      "name": "fs_write",
+      "description": "Write files. The README says writes can be atomic and rolled back.",
+      "description_zh": "写文件。README 说写入可以是原子的，并且可以回滚。"
+    },
+    {
+      "name": "fs_edit",
+      "description": "Edit files in place.",
+      "description_zh": "就地编辑文件。"
+    },
+    {
+      "name": "browser_tabs",
+      "description": "List or manage Chrome tabs through the extension bridge.",
+      "description_zh": "通过扩展桥列出或管理 Chrome 标签页。"
+    },
+    {
+      "name": "browser_snapshot",
+      "description": "Capture a snapshot of a signed-in Chrome tab.",
+      "description_zh": "抓取已登录 Chrome 标签页的快照。"
+    },
+    {
+      "name": "browser_act",
+      "description": "Act on a Chrome tab, such as a click, using the snapshot refs.",
+      "description_zh": "在 Chrome 标签页上操作，例如按快照引用点击。"
+    },
+    {
+      "name": "browser_eval",
+      "description": "Evaluate script in a Chrome tab.",
+      "description_zh": "在 Chrome 标签页里执行脚本。"
+    },
+    {
+      "name": "browser_inspect",
+      "description": "Inspect a Chrome tab. The README groups it with the browser tools.",
+      "description_zh": "检查一个 Chrome 标签页。README 把它归在浏览器工具。"
+    },
+    {
+      "name": "desktop_observe",
+      "description": "Observe desktop UI without stealing focus, per the README.",
+      "description_zh": "观察桌面界面。按 README，不抢占焦点。"
+    },
+    {
+      "name": "desktop_act",
+      "description": "Act on a desktop window after the title check the README describes.",
+      "description_zh": "在 README 描述的窗口标题核对之后操作桌面窗口。"
+    },
+    {
+      "name": "desktop_clipboard",
+      "description": "Read or write the system clipboard.",
+      "description_zh": "读取或写入系统剪贴板。"
+    },
+    {
+      "name": "desktop_advanced",
+      "description": "Further desktop actions listed in the README's desktop row.",
+      "description_zh": "README 桌面行里列出的其他桌面操作。"
+    },
+    {
+      "name": "batch",
+      "description": "Run several of the tools above in one call, sequentially or in parallel.",
+      "description_zh": "在一次调用里顺序或并行运行上面的多个工具。"
+    }
+  ],
+  "example_prompts": [
+    "List the Chrome tabs this machine already has open.",
+    "Read the project README from disk and quote the install command.",
+    "Show CPU and memory for this machine."
+  ],
+  "example_prompts_zh": [
+    "列出这台机器上已经打开的 Chrome 标签页。",
+    "从磁盘读取项目 README，并引用安装命令。",
+    "显示这台机器的 CPU 和内存。"
+  ],
+  "limits_en": [
+    "JustMCP has not run this server.",
+    "The server runs on the local machine. This listing has no public URL.",
+    "The README says filesystem and shell calls are limited by a permission set."
+  ],
+  "limits_zh": [
+    "JustMCP 没有运行过这个服务器。",
+    "服务器在本机运行。这条收录没有公开 URL。",
+    "README 说文件系统和终端调用受一组权限限制。"
+  ],
+  "license": "MIT",
+  "registry_name": "io.github.joenayer/computer-use-mini",
+  "docs_url": "https://github.com/joenayer/computer-use-mini",
+  "status": "active",
+  "added": "2026-12-18"
+}

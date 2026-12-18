@@ -1,0 +1,109 @@
+{
+  "name": "Maiyulao CAD",
+  "name_zh": "卖鱼佬看图王",
+  "repo": "https://github.com/daugf2527/maiyulao-cad",
+  "summary_en": "Open, measure, and edit DWG and DXF drawings from an agent without AutoCAD.",
+  "summary_zh": "不用 AutoCAD，让 Agent 打开、测量和编辑 DWG 与 DXF 图纸。",
+  "description_en": "The README's manual MCP entry is the command maiyulao-cad with the argument mcp. PyPI publishes maiyulao-cad. The Rust stdio server registers cad_inspect, cad_query, cad_loops, cad_crop, cad_svg, cad_pdf, cad_annotate, cad_stats, cad_measure, cad_render, cad_audit, and cad_search. The README says the tools read geometry, blocks, layers, and text, measure areas and lengths, count blocks, and audit drawings. This directory has not run the server.",
+  "description_zh": "README 的手动 MCP 配置是命令 maiyulao-cad，参数 mcp。PyPI 上的包名是 maiyulao-cad。Rust stdio 服务器注册了 cad_inspect、cad_query、cad_loops、cad_crop、cad_svg、cad_pdf、cad_annotate、cad_stats、cad_measure、cad_render、cad_audit 和 cad_search。README 说这些工具读取几何、图块、图层和文字，测量面积和长度，统计图块，并审计图纸。本目录没有实际运行过这个服务器。",
+  "categories": [
+    "developer-tools"
+  ],
+  "tasks": [
+    "measure a drawing",
+    "edit DWG and DXF"
+  ],
+  "transport": "stdio",
+  "install": {
+    "pypi": "maiyulao-cad",
+    "command": "maiyulao-cad",
+    "args": [
+      "mcp"
+    ]
+  },
+  "tools": [
+    {
+      "name": "cad_inspect",
+      "description": "Inspect geometry, layers, blocks, and text in a DWG or DXF file.",
+      "description_zh": "查看 DWG 或 DXF 里的几何、图层、图块和文字。"
+    },
+    {
+      "name": "cad_query",
+      "description": "Query entities in a drawing.",
+      "description_zh": "查询图纸中的图元。"
+    },
+    {
+      "name": "cad_loops",
+      "description": "Report closed loops in the drawing.",
+      "description_zh": "报告图纸中的闭合环。"
+    },
+    {
+      "name": "cad_crop",
+      "description": "Crop a region of the drawing.",
+      "description_zh": "裁剪图纸的一块区域。"
+    },
+    {
+      "name": "cad_svg",
+      "description": "Export the drawing as SVG.",
+      "description_zh": "把图纸导出为 SVG。"
+    },
+    {
+      "name": "cad_pdf",
+      "description": "Export the drawing as a vector PDF.",
+      "description_zh": "把图纸导出为矢量 PDF。"
+    },
+    {
+      "name": "cad_annotate",
+      "description": "Add annotations on the drawing.",
+      "description_zh": "在图纸上添加标注。"
+    },
+    {
+      "name": "cad_stats",
+      "description": "Summarize entity and block counts.",
+      "description_zh": "汇总图元和图块数量。"
+    },
+    {
+      "name": "cad_measure",
+      "description": "Measure lengths and areas from the drawing geometry.",
+      "description_zh": "根据图纸几何测量长度和面积。"
+    },
+    {
+      "name": "cad_render",
+      "description": "Render a view of the drawing.",
+      "description_zh": "渲染图纸的一个视图。"
+    },
+    {
+      "name": "cad_audit",
+      "description": "Audit the drawing for the checks described in the README.",
+      "description_zh": "按 README 描述的检查项审计图纸。"
+    },
+    {
+      "name": "cad_search",
+      "description": "Search text and blocks in the drawing.",
+      "description_zh": "在图纸中搜索文字和图块。"
+    }
+  ],
+  "example_prompts": [
+    "Inspect this DWG and list the layer names and block counts.",
+    "Measure the closed areas in the floor plan.",
+    "Export the current drawing to SVG."
+  ],
+  "example_prompts_zh": [
+    "查看这个 DWG，列出图层名和图块数量。",
+    "测量这张平面图里的闭合面积。",
+    "把当前图纸导出为 SVG。"
+  ],
+  "limits_en": [
+    "JustMCP has not run this server.",
+    "The README also documents an install script and platform packages besides the PyPI command."
+  ],
+  "limits_zh": [
+    "JustMCP 没有运行过这个服务器。",
+    "除了 PyPI 命令，README 还写了安装脚本和各平台安装包。"
+  ],
+  "license": "MIT",
+  "registry_name": "io.github.daugf2527/maiyulao-cad",
+  "docs_url": "https://github.com/daugf2527/maiyulao-cad",
+  "status": "active",
+  "added": "2026-12-18"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Wisp Study",
+  "name_zh": "Wisp Study",
+  "repo": "https://github.com/xuzhougeng/WispStudy",
+  "summary_en": "Read and update a local paper library from the wisp mcp command.",
+  "summary_zh": "用 wisp mcp 命令读取和更新本机的论文库。",
+  "description_en": "Wisp Study is a desktop app for paper libraries. The README says the bundled wisp command serves the same library tools over stdio as wisp mcp, and the app can also serve a local HTTP MCP endpoint. Install is a signed desktop package from the GitHub releases, not a package registry. Tool names live in the Chinese CLI document and are not repeated here yet, so this page stays a short record.",
+  "description_zh": "Wisp Study 是论文库桌面应用。README 说附带的 wisp 命令用 wisp mcp 通过 stdio 提供同一套文献库工具，应用本身也可以提供本机 HTTP MCP。安装方式是 GitHub 发布页上的桌面安装包，不是包注册表。工具名在中文 CLI 文档里，这里先不逐条列出，因此本页保留为简短记录。",
+  "categories": [
+    "research-knowledge"
+  ],
+  "tasks": [
+    "search a paper library"
+  ],
+  "transport": "stdio",
+  "install": {
+    "command": "wisp",
+    "args": [
+      "mcp"
+    ]
+  },
+  "license": "MIT",
+  "docs_url": "https://github.com/xuzhougeng/WispStudy",
+  "thin": true,
+  "status": "active",
+  "added": "2026-12-18"
+}

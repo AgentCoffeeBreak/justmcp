@@ -1,13 +1,17 @@
 {
   "name": "DOS Law",
+  "name_zh": "DOS 法律",
   "repo": "https://github.com/DOS/Luat",
-  "summary_en": "Search Vietnamese statutes through the DOS law remote MCP endpoint.",
-  "description_en": "The README says the beta host is the live MCP endpoint while the production host is still rolling out. Clients send a bearer token. The official registry id is ai.dos/law. The same repository also publishes Vietnamese legal skills and the npm package @dos.ai/law.",
+  "summary_en": "Search Vietnamese statutes and check whether a cited article is in force.",
+  "summary_zh": "检索越南法规，并核对被引用的条款是否仍然有效。",
+  "description_en": "The DOS law README lists 11 MCP tools for search, article text, point-in-time law, effectiveness, version compare, related laws, recent changes, wiki topics, citation checks, obligations, and change subscriptions. Clients send a bearer token. This listing keeps the beta Streamable HTTP endpoint, which answered; the README also names a production host that returned 404 during this intake. The registry id is ai.dos/law. The same repository publishes @dos.ai/law. This directory has not called the server.",
+  "description_zh": "DOS 法律 README 列出 11 个 MCP 工具，用于检索、条文、某一日期的法律文本、效力、版本比较、相关法律、近期变更、百科主题、引用核对、义务和变更订阅。客户端发送 bearer token。这条收录保留有响应的 beta Streamable HTTP 端点；README 还写了一个生产主机，本次收录检查时返回 404。Registry id 是 ai.dos/law。同一仓库发布 @dos.ai/law。本目录没有调用过这个服务器。",
   "categories": [
     "research-knowledge"
   ],
   "tasks": [
-    "search Vietnamese statutes"
+    "search Vietnamese statutes",
+    "check a citation"
   ],
   "transport": "streamable-http",
   "install": {
@@ -17,10 +21,88 @@
         "name": "DOS_API_KEY",
         "secret": true,
         "required": true,
-        "description": "Bearer token the README sends to the DOS law remote endpoint."
+        "description": "Bearer token sent to the DOS law endpoint.",
+        "description_zh": "发给 DOS 法律端点的 bearer token。"
       }
     ]
   },
+  "tools": [
+    {
+      "name": "search_laws",
+      "description": "Search statutes by query, with optional domain, date, and status filters.",
+      "description_zh": "按查询检索法规，可加领域、日期和状态过滤。"
+    },
+    {
+      "name": "get_article",
+      "description": "Read one article by its node URI.",
+      "description_zh": "按节点 URI 读取一条条文。"
+    },
+    {
+      "name": "get_law_as_of",
+      "description": "Read a law as it stood on a given date.",
+      "description_zh": "读取某部法律在指定日期的文本。"
+    },
+    {
+      "name": "check_effectiveness",
+      "description": "Check whether a document or article is in force on a date.",
+      "description_zh": "检查一份文件或条文在某个日期是否有效。"
+    },
+    {
+      "name": "compare_versions",
+      "description": "Compare one article at two dates.",
+      "description_zh": "比较一条条文在两个日期的文本。"
+    },
+    {
+      "name": "get_related_laws",
+      "description": "List laws related to a document.",
+      "description_zh": "列出与一份文件相关的法律。"
+    },
+    {
+      "name": "get_recent_changes",
+      "description": "List changes since a date, with optional domain and impact filters.",
+      "description_zh": "列出某个日期之后的变更，可按领域和影响过滤。"
+    },
+    {
+      "name": "get_wiki_topic",
+      "description": "Read a wiki topic by slug or query.",
+      "description_zh": "按 slug 或查询读取一个百科主题。"
+    },
+    {
+      "name": "verify_citation",
+      "description": "Check a claim against a cited document number and optional article.",
+      "description_zh": "对照被引用的文号和可选条文核对一段主张。"
+    },
+    {
+      "name": "check_obligations",
+      "description": "Check obligations for an entity profile and a year-month period.",
+      "description_zh": "按主体资料和年月期间检查义务。"
+    },
+    {
+      "name": "subscribe_changes",
+      "description": "Subscribe to changes. The README says the webhook URL must be HTTPS and is checked for private addresses.",
+      "description_zh": "订阅变更。README 说 webhook URL 必须是 HTTPS，并会检查私有地址。"
+    }
+  ],
+  "example_prompts": [
+    "Search Vietnamese labor statutes for overtime rules.",
+    "Check whether the cited article was in force on 1 January 2024.",
+    "Compare that article on two dates and summarize what changed."
+  ],
+  "example_prompts_zh": [
+    "检索越南劳动法里关于加班的条文。",
+    "核对被引用的条款在 2024 年 1 月 1 日是否有效。",
+    "比较该条文在两个日期的文本，并概括改了什么。"
+  ],
+  "limits_en": [
+    "JustMCP has not called this server.",
+    "This listing uses the beta host because the production host named in the README did not answer.",
+    "subscribe_changes does not accept a tenant id from the caller. The README says it comes from the verified token."
+  ],
+  "limits_zh": [
+    "JustMCP 没有调用过这个服务器。",
+    "这条收录使用 beta 主机，因为 README 里的生产主机没有响应。",
+    "subscribe_changes 不接受调用者传入的租户 id。README 说它来自已验证的令牌。"
+  ],
   "license": "Apache-2.0",
   "registry_name": "ai.dos/law",
   "docs_url": "https://github.com/DOS/Luat",
