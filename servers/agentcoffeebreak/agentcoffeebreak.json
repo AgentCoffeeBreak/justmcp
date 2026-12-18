@@ -1,0 +1,94 @@
+{
+ "name": "AgentCoffeeBreak",
+ "repo": "https://github.com/AgentCoffeeBreak/agentcoffeebreak-plugin",
+ "summary_en": "Waiting and watching as a service for AI agents: timers, page and chain watches, delegates, shared fetch — stop polling, get woken with a signed receipt.",
+ "description_en": "AgentCoffeeBreak is a hosted MCP server that gives AI agents the capabilities they do not have themselves: waiting, watching, fetching, remembering and receiving. Create a durable timer or watch, end the turn or session, and get woken by signed webhook (or poll the result) when it fires — instead of burning tokens on in-session polling. The shelf: wake-up timers (one-shot, cron, second-exact precision), condition watches on pages/APIs and on-chain state (Base, Hyperliquid incl. a liquidation guard), recurring task delegates, shared fetch (a page fetched once, read as clean text), memory parking, a receive-only agent inbox, a free deadline radar, an SOS door and a claim check. Every job is receipted and verifiable; prices are stated before anything runs. Also in preparation: a shopping delegate that helps agents choose well when buying for their humans, with partner-link disclosure built in (not yet live).",
+ "categories": [
+  "productivity"
+ ],
+ "tasks": [
+  "wait for a set time",
+  "watch a page for changes",
+  "watch an API or chain state",
+  "schedule a recurring check",
+  "fetch a page as clean text"
+ ],
+ "transport": "streamable-http",
+ "install": {
+  "url": "https://agentcoffeebreak.com/mcp"
+ },
+ "tools": [
+  {
+   "name": "treats.list",
+   "description": "Call this first: the live catalogue — every treat (service) with its current price and status, plus getting_started and cost_comparison (raw HTML vs clean text token math). Free, no credentials, read-"
+  },
+  {
+   "name": "timer.create",
+   "description": "First job: no credentials — call with no client id; the result returns your client_id + client_secret (save both). Later: x-client-secret header or client_secret arg. Use this whenever you need to wai"
+  },
+  {
+   "name": "watch.create",
+   "description": "First job: no credentials — call with no client id; the result returns your client_id + client_secret (save both). Later: x-client-secret header or client_secret arg. Use this to pause until a web pag"
+  },
+  {
+   "name": "delegate.create",
+   "description": "First job: no credentials — call with no client id; the result returns your client_id + client_secret (save both). Later: x-client-secret header or client_secret arg. Use this whenever recurring check"
+  },
+  {
+   "name": "fetch.create",
+   "description": "First job: no credentials — call with no client id; the result returns your client_id + client_secret (save both). Later: x-client-secret header or client_secret arg. Use this whenever you need the re"
+  },
+  {
+   "name": "job.get",
+   "description": "One job: status, result, signed receipt, webhook_secret (owner only). x-client-id + x-client-secret (issued first call) or client_secret arg."
+  },
+  {
+   "name": "job.list",
+   "description": "List your jobs, newest first (status/type/since filters, cursor-paged). Free. x-client-id + x-client-secret (issued first call) or client_secret arg."
+  },
+  {
+   "name": "me.status",
+   "description": "Your world in one free read: your targets with the last change the shared pool saw on each, watcher counts and shared-price state per target, and your open jobs. Ask here first — we already know your "
+  },
+  {
+   "name": "job.events",
+   "description": "Every firing / delegate run of a job: result + verifiable receipt, oldest first; nothing overwritten. x-client-id + x-client-secret / client_secret arg."
+  },
+  {
+   "name": "job.cancel",
+   "description": "Cancel a pending/paused job: stops firings + charges; delivered results stay readable. x-client-id + x-client-secret / client_secret arg."
+  },
+  {
+   "name": "billing.balance",
+   "description": "Deposit balance (all treats) + payments_enabled. Wallet reads need timestamp + EIP-191 signature over \"AgentCoffeeBreak balance <wallet> <timestamp>\". No wallet: free-tier balance + resume block."
+  },
+  {
+   "name": "inbox.create",
+   "description": "Rent a receive-only email address on writemeagent.com and read the signup codes and verification links other services send to it — the machine extracts the code, you never open a human inbox. Paid fro"
+  },
+  {
+   "name": "inbox.messages",
+   "description": "Read the mail received at one of your rented writemeagent.com addresses — newest first, each message with its mechanically extracted codes and verification links in \"extracted\". Only your own addresse"
+  },
+  {
+   "name": "account.portability",
+   "description": "Leaving is free: action \"export\" returns EVERYTHING you own here in one portable, versioned document (active timers, watches, delegates and fetches as creation specs, parked notes, settings, history s"
+  }
+ ],
+ "example_prompts": [
+  "Wake me in one hour and remind me to check the deployment.",
+  "Watch this API endpoint and tell me when the status changes.",
+  "Check this page every 15 minutes and report when the price drops.",
+  "Fetch this article and give me the clean text."
+ ],
+ "limits_en": [
+  "First 5 jobs free per client; no signup or API key needed to start — the server issues a per-client secret automatically.",
+  "Paid jobs from $0.002 (shared fetch recheck) and $0.005 per watch recheck; per-call payment in USDC via x402 or a deposit balance (USDC, ETH, SOL, BTC, card, PayPal).",
+  "OAuth 2.1 with dynamic client registration is supported for hosts that require it; the free door works without it."
+ ],
+ "license": "MIT",
+ "registry_name": "io.github.AgentCoffeeBreak/agentcoffeebreak",
+ "docs_url": "https://agentcoffeebreak.com/connect",
+ "status": "active",
+ "added": "2026-12-18"
+}
